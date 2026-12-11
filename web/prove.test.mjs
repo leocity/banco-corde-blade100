@@ -82,7 +82,7 @@ test('schede e collegamenti viaggiano in documenti propri (f-*, x-prove) e torna
 });
 
 // ---------- sincronia con Oggi e con la scorta vera ----------
-import { inferPlan, planOfLife as pOL, hybridCandidates, livePlan, stockHalves, OFF_PLAN } from './prove.js';
+import { inferPlan, planOfLife as pOL, hybridCandidates, livePlan, stockHalves, OFF_PLAN, nextToDo, nextPlanRow as nextRow } from './prove.js';
 const ROWS = [
   { id: 'full-tour', prio: 1, kind: 'full', main: 'tour', cross: 'tour', kg_piano: [22, 21], from: ['casa', 'casa'] },
   { id: 'full-snap', prio: 2, kind: 'full', main: 'snap', cross: 'snap', kg_piano: [22, 21], from: ['casa', 'casa'] },
@@ -154,4 +154,18 @@ test('id_alias: scorta, preferite e vite delle corde tolte passano al record che
   assert.equal(state.lives[0].id, 'tour');
   // senza alias le corde sconosciute continuano a cadere, come prima
   assert.equal(sanitizeState(raw, DEFAULTS, KNOWN.concat('slap')).state.stock.some((x) => x.id === 'gone'), false);
+});
+
+test('prossima prova: salta le righe senza le corde in casa, ma se non è pronta nessuna vale la prima da fare', () => {
+  const s = { ...mountedTour(), stock: [{ id: 'snap', size: 'intera', n: 1 }] };
+  const live = livePlan(s, ROWS, null);
+  assert.equal(nextToDo(s, ROWS, null).id, 'full-snap'); // senza «live» vale l'ordine
+  assert.equal(nextToDo(s, ROWS, live).id, 'full-snap'); // la Snap c'è: pronta
+  const none = { ...mountedTour(), stock: [] };
+  assert.equal(nextToDo(none, ROWS, livePlan(none, ROWS, null)).id, 'full-snap'); // niente è pronto: la prima da fare
+  const some = { ...mountedTour(), stock: [{ id: 'snap', size: 'mezza', n: 2 }, { id: 'octa', size: 'mezza', n: 1 }] };
+  assert.equal(nextRow(some, ROWS, livePlan(some, ROWS, null)).id, 'full-tour'); // la montata viene prima
+  const order = { key: 'ord-2', halves: { snap: 1, octa: 1 } };
+  const got = receiveOrder(base(), order); // ordine arrivato: le mezze sono in casa, le due full non hanno abbastanza mezze
+  assert.equal(nextToDo(got, ROWS, livePlan(got, ROWS, order)).id, 'ib-snap-octa');
 });

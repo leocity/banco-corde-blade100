@@ -54,8 +54,9 @@ test('Oggi: la prossima prova sta sotto la montata e un tocco apre il dialogo pe
   const { page, ctx, errors } = await openPage({ storage: MOUNTED_TOUR });
   const box = page.locator('#oggi .nextplan');
   const t = await box.innerText();
-  assert.match(t, /PROSSIMA PROVA · N° 2/i);
-  assert.match(t, /Head Lynx Tour 1,25, full bed/);
+  assert.match(t, /PROSSIMA PROVA · N° 3/i); // la n° 2 (Lynx) non è in casa: si salta alla prima pronta
+  assert.match(t, /O-Toro Octa 1,25, full bed/);
+  assert.doesNotMatch(t, /Lynx/);
   assert.match(t, /Chiudi questa e monta/);
   assert.equal(await page.locator('#stock-box').evaluate((d) => d.open), false);
   assert.match(await page.locator('#stock-box summary').innerText(), /In casa\s+\d+ mezze · \d+ corde/);
@@ -63,8 +64,8 @@ test('Oggi: la prossima prova sta sotto la montata e un tocco apre il dialogo pe
   assert.ok((await page.locator('#quick-add').boundingBox()).y + 60 < 844); // «+ Uscita» resta in vista
   await box.locator('[data-next-plan]').click();
   await page.waitForSelector('#pick-dialog[open]');
-  assert.match(await page.locator('#pk-title').innerText(), /prova n° 2/);
-  assert.equal(await page.locator('#pk-kgv').inputValue(), '21,5');
+  assert.match(await page.locator('#pk-title').innerText(), /prova n° 3/);
+  assert.equal(await page.locator('#pk-kgv').inputValue(), '22,0');
   assert.deepEqual(errors, []);
   await ctx.close();
 });

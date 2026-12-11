@@ -3,7 +3,7 @@ import { $, esc, NF, fullName, fmtN } from './format.js';
 import { addSession, rateSession, removeSession, restoreSession, addPastLife, setEquippedKg, equippedHours, changeString, updateDiary, applyVerdict, addStock, setStockCount, SESSION_TAGS, parseHours, SIZE_LABEL, canStringFull } from './state.js';
 import { setVerdict } from './diary.js';
 import { tip, nameBtn, specLine, hasMeasures, itDate } from './ui.js';
-import { linkPlan, useHybridHalves, planOfLife, planUsage, planStatus } from './prove.js';
+import { linkPlan, useHybridHalves, planOfLife, planUsage, planStatus, nextToDo, livePlan } from './prove.js';
 
 const QUICK_HOURS = 1.5;
 const FACES = ['', '😖', '🙁', '😐', '🙂', '😄'];
@@ -100,7 +100,7 @@ export function renderToday(ctx) {
 function nextPlanBox(ctx, st) {
   const rows = ctx.DATA.plan ? ctx.DATA.plan.rows : null;
   if (!rows) return '';
-  const next = rows.find((r) => planStatus(st, r, rows).key === 'dafare');
+  const next = nextToDo(st, rows, livePlan(st, rows, ctx.DATA.plan.incoming));
   if (!next) return '';
   const cur = rows.find((r) => planStatus(st, r, rows).key === 'montata');
   const u = cur ? planUsage(st, cur.id, new Date(), rows) : null;

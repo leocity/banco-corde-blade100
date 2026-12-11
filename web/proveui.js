@@ -96,7 +96,7 @@ function pvAsk(ctx, rows, st) {
 }
 
 function pvHero(ctx, rows, st) {
-  const row = nextPlanRow(st, rows);
+  const row = nextPlanRow(st, rows, livePlan(st, rows, pvPlan(ctx).incoming));
   const done = rows.filter((r) => planStatus(st, r, rows).key === 'fatta').length;
   const cur = rows.find((r) => planStatus(st, r, rows).key === 'montata');
   const bar = `<div class="pv-bar" role="img" aria-label="${done} prove fatte su ${rows.length}"><span style="width:${Math.round((done / rows.length) * 100)}%"></span></div>

@@ -159,9 +159,15 @@ export function planStatus(state, row, rows = null) {
   if (u.ended || verdict) return { key: 'fatta', word: 'fatta', cls: '', usage: u };
   return { key: 'dafare', word: 'da fare', cls: 'est', usage: u };
 }
-export function nextPlanRow(state, rows) {
-  const cur = rows.find((r) => planStatus(state, r, rows).key === 'montata');
-  return cur || rows.find((r) => planStatus(state, r, rows).key === 'dafare') || null;
+// La prova in corso, altrimenti la prima da fare; con `live` (livePlan) salta quelle a cui mancano mezze da comprare o da trovare:
+// non ha senso proporre «monta la Lynx» se la Lynx non è in casa. Se non è pronta nessuna, vale la prima da fare.
+export function nextToDo(state, rows, live = null) {
+  const todo = rows.filter((r) => planStatus(state, r, rows).key === 'dafare');
+  const ready = live ? todo.find((r) => live.ready.has(r.id)) : null;
+  return ready || todo[0] || null;
+}
+export function nextPlanRow(state, rows, live = null) {
+  return rows.find((r) => planStatus(state, r, rows).key === 'montata') || nextToDo(state, rows, live);
 }
 
 // ---------- scorta vera contro piano ----------
@@ -187,11 +193,20 @@ export function livePlan(state, rows, order = null) {
       missing[id] = (missing[id] || 0) + 1; return 'manca';
     });
   }
+  // «Pronta» = si può montare adesso: tutte le mezze sono in casa (o già arrivate). Si assegna per ordine ma una prova che non si può
+  // fare non blocca le mezze alle altre (a differenza del bilancio sopra, dove tengono il posto in attesa di comprarle).
+  const pool = stockHalves(state), ready = new Set();
+  for (const r of todo) {
+    const sd = r.from;
+    if (sd.some((o) => o === 'da_comprare' || (o === 'in_arrivo' && !received))) continue;
+    const need = {}; for (const id of [r.main, r.cross]) need[id] = (need[id] || 0) + 1;
+    if (Object.entries(need).every(([id, n]) => (pool[id] || 0) >= n)) { for (const [id, n] of Object.entries(need)) pool[id] -= n; ready.add(r.id); }
+  }
   const involved = new Set([...Object.keys(need), ...Object.keys((order && order.halves) || {})]);
   const left = Object.fromEntries([...involved].filter((id) => stock[id] > 0).map((id) => [id, stock[id]]));
   const buy = Object.fromEntries(Object.entries(toBuy).map(([id, n]) => [id, { mezze: n, matassine: Math.ceil(n / 2) }]));
   const cartTotal = Object.values((order && order.halves) || {}).reduce((a, b) => a + b, 0);
-  return { sides, todo: todo.length, missing, toBuy: buy, left, received, cartTotal, cartLeft: Object.values(cart).reduce((a, b) => a + b, 0) };
+  return { sides, ready, todo: todo.length, missing, toBuy: buy, left, received, cartTotal, cartLeft: Object.values(cart).reduce((a, b) => a + b, 0) };
 }
 
 // ---------- ordine in arrivo ----------
