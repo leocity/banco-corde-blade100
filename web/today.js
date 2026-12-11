@@ -95,9 +95,9 @@ export function renderToday(ctx) {
 }
 // La montata fa parte del piano di prove? Riga con l'ibrido (le orizzontali) e le ore contro l'ipotesi del piano.
 function planLine(ctx, st) {
-  const pid = planOfLife(st, st.equipped.since), row = pid && ctx.DATA.plan ? ctx.DATA.plan.rows.find((r) => r.id === pid) : null;
+  const rows = ctx.DATA.plan ? ctx.DATA.plan.rows : null, pid = rows && planOfLife(st, st.equipped.since, rows), row = pid ? rows.find((r) => r.id === pid) : null;
   if (!row) return '';
-  const u = planUsage(st, row.id);
+  const u = planUsage(st, row.id, new Date(), rows);
   const cross = row.kind === 'hybrid' && ctx.BY_ID[row.cross] ? ` · ibrido, orizzontali ${nameBtn(ctx.BY_ID[row.cross])}` : '';
   return `<p class="small"><span class="tag ok">prova n° ${row.prio} del piano</span>${cross}${row.ore_ipotesi ? ` · ${hoursTxt(u.hours)} su ${row.ore_ipotesi[0]}–${row.ore_ipotesi[1]} h previste` : ''} <button type="button" class="btn ghost" data-goto="prove">Scheda di campo</button></p>`;
 }

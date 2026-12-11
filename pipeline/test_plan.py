@@ -60,18 +60,38 @@ def validate(plan, strings):
     return problems
 
 
+def mounted_row(plan, inventory):
+    """Id della prova già montata: una full bed con la corda e le tensioni della corda montata (come fa la pagina). Nessuna se ce n'è 0 o più di una."""
+    eq = (inventory or {}).get("equipped") or {}
+    kg = eq.get("kg") or []
+    m = [e["id"] for e in plan.get("plan", []) if e.get("kind") == "full" and e.get("main") == eq.get("id") == e.get("cross")
+         and len(kg) == 2 and all(abs(a - b) < 0.05 for a, b in zip(e.get("kg_piano", []), kg))]
+    return m[0] if len(m) == 1 else None
+
+
 def budget(plan, inventory):
     """Bilancio delle mezze. Ogni metà viene dall'origine dichiarata: casa = scorta, in_arrivo = carrello, da_comprare = da procurarsi.
-    Un full usa 2 mezze della stessa corda, un ibrido 1 + 1. Restituisce per corda disponibili/servite/avanzi e le mancanze."""
+    Un full usa 2 mezze della stessa corda, un ibrido 1 + 1. La prova già montata non prende mezze (sono già state usate).
+    Con l'ordine `arrivato` le mezze del carrello sono già nella scorta: «in_arrivo» si prende dalla scorta e non si contano due volte.
+    Restituisce per corda disponibili/servite/avanzi e le mancanze."""
     stock = halves_of((inventory or {}).get("stock"))
     cart = incoming_halves(inventory)
+    arrived = ((inventory or {}).get("incoming") or {}).get("status") == "arrivato"
+    done = mounted_row(plan, inventory)
     need = {"casa": {}, "in_arrivo": {}, "da_comprare": {}}
+    planned = {}  # mezze che il piano vuole dall'ordine, arrivato o no
     for e in plan.get("plan", []):
+        if e["id"] == done:
+            continue
         for sid, origin in ((e["main"], e["from"][0]), (e["cross"], e["from"][1])):
+            if origin == "in_arrivo":
+                planned[sid] = planned.get(sid, 0) + 1
+                if arrived:
+                    origin = "casa"
             need[origin][sid] = need[origin].get(sid, 0) + 1  # una mezza per lato: il full bed usa la stessa corda due volte
     rows, short, left_cart = [], [], 0
     for sid in sorted(set(stock) | set(cart) | {s for d in need.values() for s in d}):
-        r = {"id": sid, "stock": stock.get(sid, 0), "cart": cart.get(sid, 0), "need_stock": need["casa"].get(sid, 0),
+        r = {"id": sid, "stock": stock.get(sid, 0), "cart": 0 if arrived else cart.get(sid, 0), "need_stock": need["casa"].get(sid, 0),
              "need_cart": need["in_arrivo"].get(sid, 0), "to_buy": need["da_comprare"].get(sid, 0)}
         r["stock_left"] = r["stock"] - r["need_stock"]
         r["cart_left"] = r["cart"] - r["need_cart"]
@@ -79,12 +99,12 @@ def budget(plan, inventory):
             short.append(f"{sid}: servono {r['need_stock']} mezze dalla scorta, ce ne sono {r['stock']}")
         if r["cart_left"] < 0:
             short.append(f"{sid}: servono {r['need_cart']} mezze dal carrello, ce ne sono {r['cart']}")
-        if r["cart"]:
-            left_cart += max(r["cart_left"], 0)
-        if r["need_stock"] or r["need_cart"] or r["to_buy"] or r["cart"]:
+        if cart.get(sid):
+            left_cart += max(cart[sid] - planned.get(sid, 0), 0)  # dell'ordine avanza ciò che il piano non gli chiede
+        if r["need_stock"] or r["need_cart"] or r["to_buy"] or r["cart"] or (arrived and cart.get(sid)):
             rows.append(r)
     return {"rows": rows, "short": short, "cart_halves": sum(cart.values()), "cart_halves_used": sum(cart.values()) - left_cart,
-            "cart_halves_left": left_cart, "zero_leftovers": left_cart == 0 and not short,
+            "cart_halves_left": left_cart, "zero_leftovers": left_cart == 0 and not short, "order_arrived": arrived, "mounted_plan": done,
             "to_buy": {s: {"mezze": n, "matassine": -(-n // 2)} for s, n in need["da_comprare"].items()}}
 
 

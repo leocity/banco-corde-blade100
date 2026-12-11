@@ -1,7 +1,7 @@
 {
  "generated_from": {
   "strings": 120,
-  "inventory_items": 10,
+  "inventory_items": 16,
   "w_main": 0.457,
   "w_range": [
    0.457,
@@ -83,29 +83,29 @@
     {
      "key": "kNow",
      "label": "Appena montata",
-     "dir": null,
-     "word": "simile",
-     "level": "simile",
-     "diff": -0.1,
-     "est": "ricavata"
+     "dir": "meno",
+     "word": "più morbida",
+     "level": "un po'",
+     "diff": -10.7,
+     "est": null
     },
     {
      "key": "kAfter",
      "label": "Dopo il calo di tensione",
-     "dir": null,
-     "word": "simile",
-     "level": "simile",
-     "diff": 3.6,
-     "est": "dalla fisica"
+     "dir": "meno",
+     "word": "si ammorbidisce di più",
+     "level": "nettamente",
+     "diff": -15.5,
+     "est": null
     },
     {
      "key": "launch",
      "label": "Lancio della palla",
-     "dir": null,
-     "word": "simile",
-     "level": "simile",
-     "diff": 3.6,
-     "est": "dalla fisica"
+     "dir": "più",
+     "word": "più alta",
+     "level": "nettamente",
+     "diff": -15.5,
+     "est": null
     },
     {
      "key": "spin",
@@ -113,17 +113,17 @@
      "dir": "più",
      "word": "più spin",
      "level": "un po'",
-     "diff": 0.5,
-     "est": "dalla fisica"
+     "diff": 0.7,
+     "est": null
     },
     {
      "key": "loss",
      "label": "Tenuta della tensione",
-     "dir": "meno",
-     "word": "tiene di più",
-     "level": "un po'",
-     "diff": -5.5,
-     "est": "dalla fisica"
+     "dir": "più",
+     "word": "perde di più",
+     "level": "nettamente",
+     "diff": 10.5,
+     "est": null
     }
    ],
    "flags": [],
@@ -215,29 +215,29 @@
     {
      "key": "kNow",
      "label": "Appena montata",
-     "dir": null,
-     "word": "simile",
-     "level": "simile",
-     "diff": -3.7,
+     "dir": "meno",
+     "word": "più morbida",
+     "level": "un po'",
+     "diff": -13.9,
      "est": "ricavata"
     },
     {
      "key": "kAfter",
      "label": "Dopo il calo di tensione",
-     "dir": null,
-     "word": "simile",
-     "level": "simile",
-     "diff": 0.5,
-     "est": "dalla fisica"
+     "dir": "meno",
+     "word": "si ammorbidisce di più",
+     "level": "nettamente",
+     "diff": -18.0,
+     "est": "ricavata"
     },
     {
      "key": "launch",
      "label": "Lancio della palla",
-     "dir": null,
-     "word": "simile",
-     "level": "simile",
-     "diff": 0.5,
-     "est": "dalla fisica"
+     "dir": "più",
+     "word": "più alta",
+     "level": "nettamente",
+     "diff": -18.0,
+     "est": "ricavata"
     },
     {
      "key": "spin",
@@ -245,17 +245,17 @@
      "dir": null,
      "word": "simile",
      "level": "simile",
-     "diff": -0.2,
-     "est": "dalla fisica"
+     "diff": -0.1,
+     "est": "ricavata"
     },
     {
      "key": "loss",
      "label": "Tenuta della tensione",
-     "dir": "meno",
-     "word": "tiene di più",
+     "dir": "più",
+     "word": "perde di più",
      "level": "un po'",
-     "diff": -6.7,
-     "est": "dalla fisica"
+     "diff": 9.3,
+     "est": "ricavata"
     }
    ],
    "flags": [],
@@ -269,79 +269,60 @@
  "suggested_from_stock": {
   "same": [
    {
-    "main": "solinco-confidential-17",
-    "cross": "toroline-o-toro-17",
+    "main": "toroline-caviar-17l",
+    "cross": "toroline-o-toro-tour-17",
     "kg": [
      22,
      21
     ],
     "stiffness": {
      "w_main": 0.457,
-     "k51": 182.3,
-     "k_now": 176.0,
-     "k_after": 148.1,
+     "k51": 212.3,
+     "k_now": 204.7,
+     "k_after": 174.2,
      "range_k_now": [
-      176.0,
-      183.5
+      203.9,
+      204.7
      ],
-     "delta_k51": 36.3,
-     "delta_k51_pct": 21.9,
+     "delta_k51": -9.3,
+     "delta_k51_pct": -4.3,
      "main": "ricavata",
      "cross": "misurata",
      "reliability": "ricavata",
      "source": "TWU (misura o ricavata senza TWU contestato)"
     },
     "spin": 7.6,
-    "spin_reliability": "ricavata",
-    "loss": 34.3,
+    "spin_reliability": "dalla fisica",
+    "loss": 31.0,
     "geometry": {
-     "main_shape": "SQ",
+     "main_shape": "HEX",
      "cross_shape": "HEX",
-     "main_class": "sagomata",
+     "main_class": "media",
      "cross_class": "media",
      "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
-     "tag": "classica",
-     "note": "verticale più sagomata dell'orizzontale: morso sulla palla in verticale e poco attrito tra le corde in orizzontale, favorisce lo snapback"
+     "tag": "uniforme",
+     "note": "stessa classe di forma: nessun vantaggio di scorrimento particolare"
     },
     "holding": {
-     "twu": {
-      "main": 22.2,
-      "cross": 44.4,
-      "delta": -22.2,
-      "level": "nettamente",
-      "weaker": "cross",
-      "est": "ricavata"
-     },
-     "excel": {
-      "metrics": {
-       "creep24": {
-        "main": 0.25,
-        "cross": 0.32,
-        "delta": -0.07,
-        "flag": false,
-        "weaker": null
-       }
-      },
-      "weaker": null,
-      "flagged": []
-     },
-     "verdict": "sbilanciata",
-     "weaker": "cross",
-     "note": "secondo TWU cede prima l'orizzontale (22 punti di perdita in più)"
+     "twu": null,
+     "excel": null,
+     "verdict": "non valutabile",
+     "weaker": null,
+     "note": "nessuna misura di tenuta in comune"
     },
     "tension": {
      "kg": [
-      22.5,
-      21.5
+      22.0,
+      21.0
      ],
      "differential": 1.0,
      "per_string": [
       22.0,
-      22.0
+      21.0
      ],
      "anchor": "solinco-confidential-16l",
      "flags": [],
-     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,5 kg per la rigidità equivalente dell'ibrido"
+     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido"
     },
     "vs_reference": [
      {
@@ -350,7 +331,7 @@
       "dir": null,
       "word": "simile",
       "level": "simile",
-      "diff": -5.8,
+      "diff": -2.0,
       "est": "ricavata"
      },
      {
@@ -359,7 +340,7 @@
       "dir": null,
       "word": "simile",
       "level": "simile",
-      "diff": -1.2,
+      "diff": -5.2,
       "est": "dalla fisica"
      },
      {
@@ -368,7 +349,7 @@
       "dir": null,
       "word": "simile",
       "level": "simile",
-      "diff": -1.2,
+      "diff": -5.2,
       "est": "dalla fisica"
      },
      {
@@ -377,28 +358,145 @@
       "dir": null,
       "word": "simile",
       "level": "simile",
-      "diff": -0.2,
+      "diff": -0.1,
       "est": "dalla fisica"
      },
      {
       "key": "loss",
       "label": "Tenuta della tensione",
-      "dir": "meno",
-      "word": "tiene di più",
+      "dir": "più",
+      "word": "perde di più",
       "level": "un po'",
-      "diff": -6.7,
+      "diff": 6.0,
       "est": "dalla fisica"
      }
     ],
     "flags": [],
-    "score": -1.2,
+    "score": -0.9,
     "from_stock": [
      true,
      true
     ]
    },
    {
-    "main": "luxilon-eco-power-17",
+    "main": "toroline-o-toro-tour-17",
+    "cross": "grapplesnake-tour-m8-17",
+    "kg": [
+     22,
+     21
+    ],
+    "stiffness": {
+     "w_main": 0.457,
+     "k51": 213.2,
+     "k_now": 205.6,
+     "k_after": 176.0,
+     "range_k_now": [
+      205.6,
+      207.7
+     ],
+     "delta_k51": 6.3,
+     "delta_k51_pct": 3.0,
+     "main": "misurata",
+     "cross": "misurata",
+     "reliability": "misurata",
+     "source": "TWU (misura o ricavata senza TWU contestato)"
+    },
+    "spin": 7.9,
+    "spin_reliability": "misurata",
+    "loss": 30.0,
+    "geometry": {
+     "main_shape": "HEX",
+     "cross_shape": "OCT",
+     "main_class": "media",
+     "cross_class": "media",
+     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
+     "tag": "uniforme",
+     "note": "stessa classe di forma: nessun vantaggio di scorrimento particolare"
+    },
+    "holding": {
+     "twu": {
+      "main": 25.0,
+      "cross": 34.3,
+      "delta": -9.3,
+      "level": "un po'",
+      "weaker": "cross",
+      "est": "misurata"
+     },
+     "excel": null,
+     "verdict": "leggermente sbilanciata",
+     "weaker": "cross",
+     "note": "secondo TWU cede prima l'orizzontale (9 punti di perdita in più)"
+    },
+    "tension": {
+     "kg": [
+      22.0,
+      21.0
+     ],
+     "differential": 1.0,
+     "per_string": [
+      22.0,
+      21.0
+     ],
+     "anchor": "solinco-confidential-16l",
+     "flags": [],
+     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido"
+    },
+    "vs_reference": [
+     {
+      "key": "kNow",
+      "label": "Appena montata",
+      "dir": null,
+      "word": "simile",
+      "level": "simile",
+      "diff": -1.6,
+      "est": null
+     },
+     {
+      "key": "kAfter",
+      "label": "Dopo il calo di tensione",
+      "dir": null,
+      "word": "simile",
+      "level": "simile",
+      "diff": -4.2,
+      "est": null
+     },
+     {
+      "key": "launch",
+      "label": "Lancio della palla",
+      "dir": null,
+      "word": "simile",
+      "level": "simile",
+      "diff": -4.2,
+      "est": null
+     },
+     {
+      "key": "spin",
+      "label": "Spin",
+      "dir": null,
+      "word": "simile",
+      "level": "simile",
+      "diff": 0.2,
+      "est": null
+     },
+     {
+      "key": "loss",
+      "label": "Tenuta della tensione",
+      "dir": "più",
+      "word": "perde di più",
+      "level": "un po'",
+      "diff": 5.0,
+      "est": null
+     }
+    ],
+    "flags": [],
+    "score": -0.98,
+    "from_stock": [
+     true,
+     true
+    ]
+   },
+   {
+    "main": "toroline-o-toro-tour-17",
     "cross": "solinco-hyper-g-round-17",
     "kg": [
      22,
@@ -406,23 +504,23 @@
     ],
     "stiffness": {
      "w_main": 0.457,
-     "k51": 200.9,
-     "k_now": 193.7,
-     "k_after": 162.7,
+     "k51": 210.8,
+     "k_now": 203.4,
+     "k_after": 175.2,
      "range_k_now": [
-      192.5,
-      193.7
+      203.4,
+      206.3
      ],
-     "delta_k51": -11.1,
-     "delta_k51_pct": -5.4,
+     "delta_k51": 10.6,
+     "delta_k51_pct": 5.1,
      "main": "misurata",
      "cross": "ricavata",
      "reliability": "ricavata",
      "source": "TWU (misura o ricavata senza TWU contestato)"
     },
-    "spin": 7.9,
+    "spin": 7.5,
     "spin_reliability": "ricavata",
-    "loss": 33.3,
+    "loss": 29.0,
     "geometry": {
      "main_shape": "HEX",
      "cross_shape": "RND",
@@ -434,17 +532,17 @@
     },
     "holding": {
      "twu": {
-      "main": 34.5,
+      "main": 25.0,
       "cross": 32.3,
-      "delta": 2.2,
-      "level": "simile",
-      "weaker": null,
+      "delta": -7.3,
+      "level": "un po'",
+      "weaker": "cross",
       "est": "ricavata"
      },
      "excel": null,
-     "verdict": "bilanciata",
-     "weaker": null,
-     "note": ""
+     "verdict": "leggermente sbilanciata",
+     "weaker": "cross",
+     "note": "secondo TWU cede prima l'orizzontale (7 punti di perdita in più)"
     },
     "tension": {
      "kg": [
@@ -453,12 +551,12 @@
      ],
      "differential": 1.0,
      "per_string": [
-      22.5,
+      22.0,
       21.0
      ],
-     "anchor": "toroline-o-toro-17",
+     "anchor": "solinco-confidential-16l",
      "flags": [],
-     "note": "da toroline-o-toro-17 23/22 kg corretta di -1,0 kg per la rigidità equivalente dell'ibrido"
+     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido"
     },
     "vs_reference": [
      {
@@ -467,7 +565,7 @@
       "dir": null,
       "word": "simile",
       "level": "simile",
-      "diff": 3.7,
+      "diff": -2.6,
       "est": "ricavata"
      },
      {
@@ -476,7 +574,117 @@
       "dir": null,
       "word": "simile",
       "level": "simile",
-      "diff": 8.5,
+      "diff": -4.7,
+      "est": "ricavata"
+     },
+     {
+      "key": "launch",
+      "label": "Lancio della palla",
+      "dir": null,
+      "word": "simile",
+      "level": "simile",
+      "diff": -4.7,
+      "est": "ricavata"
+     },
+     {
+      "key": "spin",
+      "label": "Spin",
+      "dir": null,
+      "word": "simile",
+      "level": "simile",
+      "diff": -0.2,
+      "est": "ricavata"
+     },
+     {
+      "key": "loss",
+      "label": "Tenuta della tensione",
+      "dir": null,
+      "word": "simile",
+      "level": "simile",
+      "diff": 4.0,
+      "est": "ricavata"
+     }
+    ],
+    "flags": [],
+    "score": -1.05,
+    "from_stock": [
+     true,
+     true
+    ]
+   },
+   {
+    "main": "toroline-caviar-17l",
+    "cross": "toroline-o-toro-tour-1-20",
+    "kg": [
+     22,
+     21
+    ],
+    "stiffness": {
+     "w_main": 0.457,
+     "k51": 209.0,
+     "k_now": 201.6,
+     "k_after": 171.4,
+     "range_k_now": [
+      201.6,
+      201.9
+     ],
+     "delta_k51": -3.2,
+     "delta_k51_pct": -1.5,
+     "main": "ricavata",
+     "cross": "ricavata",
+     "reliability": "ricavata",
+     "source": "TWU (misura o ricavata senza TWU contestato)"
+    },
+    "spin": 7.6,
+    "spin_reliability": "dalla fisica",
+    "loss": 31.0,
+    "geometry": {
+     "main_shape": "HEX",
+     "cross_shape": "HEX",
+     "main_class": "media",
+     "cross_class": "media",
+     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
+     "tag": "uniforme",
+     "note": "stessa classe di forma: nessun vantaggio di scorrimento particolare"
+    },
+    "holding": {
+     "twu": null,
+     "excel": null,
+     "verdict": "non valutabile",
+     "weaker": null,
+     "note": "nessuna misura di tenuta in comune"
+    },
+    "tension": {
+     "kg": [
+      22.0,
+      21.0
+     ],
+     "differential": 1.0,
+     "per_string": [
+      22.0,
+      21.0
+     ],
+     "anchor": "solinco-confidential-16l",
+     "flags": [],
+     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido"
+    },
+    "vs_reference": [
+     {
+      "key": "kNow",
+      "label": "Appena montata",
+      "dir": null,
+      "word": "simile",
+      "level": "simile",
+      "diff": -3.5,
+      "est": "ricavata"
+     },
+     {
+      "key": "kAfter",
+      "label": "Dopo il calo di tensione",
+      "dir": null,
+      "word": "simile",
+      "level": "simile",
+      "diff": -6.7,
       "est": "dalla fisica"
      },
      {
@@ -485,7 +693,7 @@
       "dir": null,
       "word": "simile",
       "level": "simile",
-      "diff": 8.5,
+      "diff": -6.7,
       "est": "dalla fisica"
      },
      {
@@ -494,26 +702,145 @@
       "dir": null,
       "word": "simile",
       "level": "simile",
-      "diff": 0.1,
+      "diff": -0.1,
       "est": "dalla fisica"
      },
      {
       "key": "loss",
       "label": "Tenuta della tensione",
-      "dir": "meno",
-      "word": "tiene di più",
+      "dir": "più",
+      "word": "perde di più",
       "level": "un po'",
-      "diff": -7.7,
+      "diff": 6.0,
       "est": "dalla fisica"
      }
     ],
     "flags": [],
-    "score": -1.32,
+    "score": -1.2,
     "from_stock": [
      true,
      true
     ]
    },
+   {
+    "main": "toroline-o-toro-tour-1-20",
+    "cross": "grapplesnake-tour-m8-17",
+    "kg": [
+     22,
+     21
+    ],
+    "stiffness": {
+     "w_main": 0.457,
+     "k51": 210.4,
+     "k_now": 202.9,
+     "k_after": 173.7,
+     "range_k_now": [
+      202.9,
+      203.8
+     ],
+     "delta_k51": 0.2,
+     "delta_k51_pct": 0.1,
+     "main": "ricavata",
+     "cross": "misurata",
+     "reliability": "ricavata",
+     "source": "TWU (misura o ricavata senza TWU contestato)"
+    },
+    "spin": 7.9,
+    "spin_reliability": "ricavata",
+    "loss": 30.0,
+    "geometry": {
+     "main_shape": "HEX",
+     "cross_shape": "OCT",
+     "main_class": "media",
+     "cross_class": "media",
+     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
+     "tag": "uniforme",
+     "note": "stessa classe di forma: nessun vantaggio di scorrimento particolare"
+    },
+    "holding": {
+     "twu": {
+      "main": 25.0,
+      "cross": 34.3,
+      "delta": -9.3,
+      "level": "un po'",
+      "weaker": "cross",
+      "est": "ricavata"
+     },
+     "excel": null,
+     "verdict": "leggermente sbilanciata",
+     "weaker": "cross",
+     "note": "secondo TWU cede prima l'orizzontale (9 punti di perdita in più)"
+    },
+    "tension": {
+     "kg": [
+      22.0,
+      21.0
+     ],
+     "differential": 1.0,
+     "per_string": [
+      22.0,
+      21.0
+     ],
+     "anchor": "solinco-confidential-16l",
+     "flags": [],
+     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido"
+    },
+    "vs_reference": [
+     {
+      "key": "kNow",
+      "label": "Appena montata",
+      "dir": null,
+      "word": "simile",
+      "level": "simile",
+      "diff": -2.9,
+      "est": "ricavata"
+     },
+     {
+      "key": "kAfter",
+      "label": "Dopo il calo di tensione",
+      "dir": null,
+      "word": "simile",
+      "level": "simile",
+      "diff": -5.5,
+      "est": "ricavata"
+     },
+     {
+      "key": "launch",
+      "label": "Lancio della palla",
+      "dir": null,
+      "word": "simile",
+      "level": "simile",
+      "diff": -5.5,
+      "est": "ricavata"
+     },
+     {
+      "key": "spin",
+      "label": "Spin",
+      "dir": null,
+      "word": "simile",
+      "level": "simile",
+      "diff": 0.2,
+      "est": "ricavata"
+     },
+     {
+      "key": "loss",
+      "label": "Tenuta della tensione",
+      "dir": "più",
+      "word": "perde di più",
+      "level": "un po'",
+      "diff": 5.0,
+      "est": "ricavata"
+     }
+    ],
+    "flags": [],
+    "score": -1.24,
+    "from_stock": [
+     true,
+     true
+    ]
+   }
+  ],
+  "softer": [
    {
     "main": "solinco-hyper-g-round-17",
     "cross": "toroline-o-toro-17",
@@ -581,29 +908,29 @@
      {
       "key": "kNow",
       "label": "Appena montata",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -4.8,
+      "dir": "meno",
+      "word": "più morbida",
+      "level": "un po'",
+      "diff": -14.9,
       "est": "ricavata"
      },
      {
       "key": "kAfter",
       "label": "Dopo il calo di tensione",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -3.2,
-      "est": "dalla fisica"
+      "dir": "meno",
+      "word": "si ammorbidisce di più",
+      "level": "nettamente",
+      "diff": -21.0,
+      "est": "ricavata"
      },
      {
       "key": "launch",
       "label": "Lancio della palla",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -3.2,
-      "est": "dalla fisica"
+      "dir": "più",
+      "word": "più alta",
+      "level": "nettamente",
+      "diff": -21.0,
+      "est": "ricavata"
      },
      {
       "key": "spin",
@@ -611,275 +938,52 @@
       "dir": null,
       "word": "simile",
       "level": "simile",
-      "diff": 0.3,
-      "est": "dalla fisica"
+      "diff": 0.4,
+      "est": "ricavata"
      },
      {
       "key": "loss",
       "label": "Tenuta della tensione",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -2.1,
-      "est": "dalla fisica"
+      "dir": "più",
+      "word": "perde di più",
+      "level": "nettamente",
+      "diff": 13.9,
+      "est": "ricavata"
      }
     ],
     "flags": [],
-    "score": -1.38,
+    "score": -0.01,
     "from_stock": [
      true,
      true
     ]
    },
    {
-    "main": "luxilon-eco-power-17",
-    "cross": "toroline-wasabi-x-blue-17",
+    "main": "toroline-o-toro-octa-16l",
+    "cross": "toroline-o-toro-17",
     "kg": [
      22,
      21
     ],
     "stiffness": {
      "w_main": 0.457,
-     "k51": 198.2,
-     "k_now": 191.1,
-     "k_after": 156.9,
+     "k51": 184.3,
+     "k_now": 177.9,
+     "k_after": 142.6,
      "range_k_now": [
-      190.8,
-      191.1
+      177.9,
+      186.3
      ],
-     "delta_k51": -6.1,
-     "delta_k51_pct": -3.0,
-     "main": "misurata",
-     "cross": "dalla fisica",
+     "delta_k51": 40.6,
+     "delta_k51_pct": 24.5,
+     "main": "dalla fisica",
+     "cross": "misurata",
      "reliability": "dalla fisica",
-     "source": "TWU (misura o ricavata senza TWU contestato)"
-    },
-    "spin": 7.5,
-    "spin_reliability": "dalla fisica",
-    "loss": 37.2,
-    "geometry": {
-     "main_shape": "HEX",
-     "cross_shape": "RND",
-     "main_class": "media",
-     "cross_class": "liscia",
-     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
-     "tag": "classica",
-     "note": "verticale più sagomata dell'orizzontale: morso sulla palla in verticale e poco attrito tra le corde in orizzontale, favorisce lo snapback"
-    },
-    "holding": {
-     "twu": null,
-     "excel": null,
-     "verdict": "non valutabile",
-     "weaker": null,
-     "note": "nessuna misura di tenuta in comune"
-    },
-    "tension": {
-     "kg": [
-      22.5,
-      21.5
-     ],
-     "differential": 1.0,
-     "per_string": [
-      22.5,
-      21
-     ],
-     "anchor": "toroline-o-toro-17",
-     "flags": [],
-     "note": "da toroline-o-toro-17 23/22 kg corretta di -0,5 kg per la rigidità equivalente dell'ibrido"
-    },
-    "vs_reference": [
-     {
-      "key": "kNow",
-      "label": "Appena montata",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 2.3,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "kAfter",
-      "label": "Dopo il calo di tensione",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 4.7,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "launch",
-      "label": "Lancio della palla",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 4.7,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "spin",
-      "label": "Spin",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -0.4,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "loss",
-      "label": "Tenuta della tensione",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -3.8,
-      "est": "dalla fisica"
-     }
-    ],
-    "flags": [],
-    "score": -1.48,
-    "from_stock": [
-     true,
-     true
-    ]
-   },
-   {
-    "main": "luxilon-eco-power-17",
-    "cross": "toroline-wasabi-green-17",
-    "kg": [
-     22,
-     21
-    ],
-    "stiffness": {
-     "w_main": 0.457,
-     "k51": 200.2,
-     "k_now": 193.0,
-     "k_after": 158.8,
-     "range_k_now": [
-      192.0,
-      193.0
-     ],
-     "delta_k51": -9.7,
-     "delta_k51_pct": -4.7,
-     "main": "misurata",
-     "cross": "ricavata",
-     "reliability": "ricavata",
      "source": "TWU (misura o ricavata senza TWU contestato)"
     },
     "spin": 7.4,
     "spin_reliability": "dalla fisica",
-    "loss": 36.8,
-    "geometry": {
-     "main_shape": "HEX",
-     "cross_shape": "SQ",
-     "main_class": "media",
-     "cross_class": "sagomata",
-     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
-     "tag": "invertita",
-     "note": "orizzontale più sagomata della verticale: più attrito tra le corde proprio dove servirebbe scorrimento"
-    },
-    "holding": {
-     "twu": null,
-     "excel": null,
-     "verdict": "non valutabile",
-     "weaker": null,
-     "note": "nessuna misura di tenuta in comune"
-    },
-    "tension": {
-     "kg": [
-      22.5,
-      21.5
-     ],
-     "differential": 1.0,
-     "per_string": [
-      22.5,
-      21.0
-     ],
-     "anchor": "toroline-o-toro-17",
-     "flags": [],
-     "note": "da toroline-o-toro-17 23/22 kg corretta di -0,5 kg per la rigidità equivalente dell'ibrido"
-    },
-    "vs_reference": [
-     {
-      "key": "kNow",
-      "label": "Appena montata",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 3.3,
-      "est": "ricavata"
-     },
-     {
-      "key": "kAfter",
-      "label": "Dopo il calo di tensione",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 5.9,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "launch",
-      "label": "Lancio della palla",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 5.9,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "spin",
-      "label": "Spin",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -0.4,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "loss",
-      "label": "Tenuta della tensione",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -4.2,
-      "est": "dalla fisica"
-     }
-    ],
-    "flags": [],
-    "score": -1.77,
-    "from_stock": [
-     true,
-     true
-    ]
-   }
-  ],
-  "softer": [],
-  "stiffer": [
-   {
-    "main": "grapplesnake-tour-m8-17",
-    "cross": "toroline-o-toro-tour-17",
-    "kg": [
-     22,
-     21
-    ],
-    "stiffness": {
-     "w_main": 0.457,
-     "k51": 213.7,
-     "k_now": 206.1,
-     "k_after": 177.0,
-     "range_k_now": [
-      205.8,
-      206.1
-     ],
-     "delta_k51": -6.3,
-     "delta_k51_pct": -2.9,
-     "main": "misurata",
-     "cross": "misurata",
-     "reliability": "misurata",
-     "source": "TWU (misura o ricavata senza TWU contestato)"
-    },
-    "spin": 8.0,
-    "spin_reliability": "misurata",
-    "loss": 29.3,
+    "loss": 41.6,
     "geometry": {
      "main_shape": "OCT",
      "cross_shape": "HEX",
@@ -890,939 +994,11 @@
      "note": "stessa classe di forma: nessun vantaggio di scorrimento particolare"
     },
     "holding": {
-     "twu": {
-      "main": 34.3,
-      "cross": 25.0,
-      "delta": 9.3,
-      "level": "un po'",
-      "weaker": "main",
-      "est": "misurata"
-     },
-     "excel": null,
-     "verdict": "leggermente sbilanciata",
-     "weaker": "main",
-     "note": "secondo TWU cede prima la verticale (9 punti di perdita in più)"
-    },
-    "tension": {
-     "kg": [
-      22.0,
-      21.0
-     ],
-     "differential": 1.0,
-     "per_string": [
-      22.0,
-      21.0
-     ],
-     "anchor": "solinco-confidential-16l",
-     "flags": [],
-     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido"
-    },
-    "vs_reference": [
-     {
-      "key": "kNow",
-      "label": "Appena montata",
-      "dir": "più",
-      "word": "più rigida",
-      "level": "un po'",
-      "diff": 10.3,
-      "est": "ricavata"
-     },
-     {
-      "key": "kAfter",
-      "label": "Dopo il calo di tensione",
-      "dir": "più",
-      "word": "resta più rigida",
-      "level": "nettamente",
-      "diff": 18.1,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "launch",
-      "label": "Lancio della palla",
-      "dir": "meno",
-      "word": "più bassa",
-      "level": "nettamente",
-      "diff": 18.1,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "spin",
-      "label": "Spin",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 0.1,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "loss",
-      "label": "Tenuta della tensione",
-      "dir": "meno",
-      "word": "tiene di più",
-      "level": "nettamente",
-      "diff": -11.7,
-      "est": "dalla fisica"
-     }
-    ],
-    "flags": [],
-    "score": -0.47,
-    "from_stock": [
-     true,
-     true
-    ]
-   }
-  ],
-  "lower": [
-   {
-    "main": "toroline-o-toro-tour-17",
-    "cross": "toroline-o-toro-snap-16l",
-    "kg": [
-     22,
-     21
-    ],
-    "stiffness": {
-     "w_main": 0.457,
-     "k51": 211.0,
-     "k_now": 203.6,
-     "k_after": 172.3,
-     "range_k_now": [
-      203.6,
-      206.4
-     ],
-     "delta_k51": 10.3,
-     "delta_k51_pct": 5.0,
-     "main": "misurata",
-     "cross": "dalla fisica",
-     "reliability": "dalla fisica",
-     "source": "TWU (misura o ricavata senza TWU contestato)"
-    },
-    "spin": 7.1,
-    "spin_reliability": "dalla fisica",
-    "loss": 32.2,
-    "geometry": {
-     "main_shape": "HEX",
-     "cross_shape": "RND",
-     "main_class": "media",
-     "cross_class": "liscia",
-     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
-     "tag": "classica",
-     "note": "verticale più sagomata dell'orizzontale: morso sulla palla in verticale e poco attrito tra le corde in orizzontale, favorisce lo snapback"
-    },
-    "holding": {
      "twu": null,
      "excel": null,
      "verdict": "non valutabile",
      "weaker": null,
      "note": "nessuna misura di tenuta in comune"
-    },
-    "tension": {
-     "kg": [
-      22.0,
-      21.0
-     ],
-     "differential": 1.0,
-     "per_string": [
-      22.0,
-      21
-     ],
-     "anchor": "solinco-confidential-16l",
-     "flags": [],
-     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido"
-    },
-    "vs_reference": [
-     {
-      "key": "kNow",
-      "label": "Appena montata",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 9.0,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "kAfter",
-      "label": "Dopo il calo di tensione",
-      "dir": "più",
-      "word": "resta più rigida",
-      "level": "un po'",
-      "diff": 14.9,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "launch",
-      "label": "Lancio della palla",
-      "dir": "meno",
-      "word": "più bassa",
-      "level": "un po'",
-      "diff": 14.9,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "spin",
-      "label": "Spin",
-      "dir": "meno",
-      "word": "meno spin",
-      "level": "un po'",
-      "diff": -0.8,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "loss",
-      "label": "Tenuta della tensione",
-      "dir": "meno",
-      "word": "tiene di più",
-      "level": "un po'",
-      "diff": -8.8,
-      "est": "dalla fisica"
-     }
-    ],
-    "flags": [
-     "toroline-o-toro-snap-16l: dato TWU contestato (contestata), usati i valori senza TWU"
-    ],
-    "score": -0.01,
-    "from_stock": [
-     true,
-     true
-    ]
-   },
-   {
-    "main": "grapplesnake-tour-m8-17",
-    "cross": "solinco-confidential-17",
-    "kg": [
-     22,
-     21
-    ],
-    "stiffness": {
-     "w_main": 0.457,
-     "k51": 205.8,
-     "k_now": 198.5,
-     "k_after": 171.8,
-     "range_k_now": [
-      198.5,
-      200.9
-     ],
-     "delta_k51": 8.3,
-     "delta_k51_pct": 4.1,
-     "main": "misurata",
-     "cross": "ricavata",
-     "reliability": "ricavata",
-     "source": "TWU (misura o ricavata senza TWU contestato)"
-    },
-    "spin": 7.5,
-    "spin_reliability": "ricavata",
-    "loss": 27.7,
-    "geometry": {
-     "main_shape": "OCT",
-     "cross_shape": "SQ",
-     "main_class": "media",
-     "cross_class": "sagomata",
-     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
-     "tag": "invertita",
-     "note": "orizzontale più sagomata della verticale: più attrito tra le corde proprio dove servirebbe scorrimento"
-    },
-    "holding": {
-     "twu": {
-      "main": 34.3,
-      "cross": 22.2,
-      "delta": 12.1,
-      "level": "nettamente",
-      "weaker": "main",
-      "est": "ricavata"
-     },
-     "excel": null,
-     "verdict": "sbilanciata",
-     "weaker": "main",
-     "note": "secondo TWU cede prima la verticale (12 punti di perdita in più)"
-    },
-    "tension": {
-     "kg": [
-      22.0,
-      21.0
-     ],
-     "differential": 1.0,
-     "per_string": [
-      22.0,
-      21.0
-     ],
-     "anchor": "solinco-confidential-16l",
-     "flags": [],
-     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido"
-    },
-    "vs_reference": [
-     {
-      "key": "kNow",
-      "label": "Appena montata",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 6.3,
-      "est": "ricavata"
-     },
-     {
-      "key": "kAfter",
-      "label": "Dopo il calo di tensione",
-      "dir": "più",
-      "word": "resta più rigida",
-      "level": "un po'",
-      "diff": 14.6,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "launch",
-      "label": "Lancio della palla",
-      "dir": "meno",
-      "word": "più bassa",
-      "level": "un po'",
-      "diff": 14.6,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "spin",
-      "label": "Spin",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -0.4,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "loss",
-      "label": "Tenuta della tensione",
-      "dir": "meno",
-      "word": "tiene di più",
-      "level": "nettamente",
-      "diff": -13.3,
-      "est": "dalla fisica"
-     }
-    ],
-    "flags": [],
-    "score": -0.04,
-    "from_stock": [
-     true,
-     true
-    ]
-   },
-   {
-    "main": "toroline-o-toro-tour-17",
-    "cross": "toroline-wasabi-green-17",
-    "kg": [
-     22,
-     21
-    ],
-    "stiffness": {
-     "w_main": 0.457,
-     "k51": 210.1,
-     "k_now": 202.7,
-     "k_after": 171.4,
-     "range_k_now": [
-      202.7,
-      205.8
-     ],
-     "delta_k51": 12.0,
-     "delta_k51_pct": 5.9,
-     "main": "misurata",
-     "cross": "ricavata",
-     "reliability": "ricavata",
-     "source": "TWU (misura o ricavata senza TWU contestato)"
-    },
-    "spin": 7.1,
-    "spin_reliability": "dalla fisica",
-    "loss": 32.4,
-    "geometry": {
-     "main_shape": "HEX",
-     "cross_shape": "SQ",
-     "main_class": "media",
-     "cross_class": "sagomata",
-     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
-     "tag": "invertita",
-     "note": "orizzontale più sagomata della verticale: più attrito tra le corde proprio dove servirebbe scorrimento"
-    },
-    "holding": {
-     "twu": null,
-     "excel": null,
-     "verdict": "non valutabile",
-     "weaker": null,
-     "note": "nessuna misura di tenuta in comune"
-    },
-    "tension": {
-     "kg": [
-      22.0,
-      21.0
-     ],
-     "differential": 1.0,
-     "per_string": [
-      22.0,
-      21.0
-     ],
-     "anchor": "solinco-confidential-16l",
-     "flags": [],
-     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido"
-    },
-    "vs_reference": [
-     {
-      "key": "kNow",
-      "label": "Appena montata",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 8.5,
-      "est": "ricavata"
-     },
-     {
-      "key": "kAfter",
-      "label": "Dopo il calo di tensione",
-      "dir": "più",
-      "word": "resta più rigida",
-      "level": "un po'",
-      "diff": 14.3,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "launch",
-      "label": "Lancio della palla",
-      "dir": "meno",
-      "word": "più bassa",
-      "level": "un po'",
-      "diff": 14.3,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "spin",
-      "label": "Spin",
-      "dir": "meno",
-      "word": "meno spin",
-      "level": "un po'",
-      "diff": -0.8,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "loss",
-      "label": "Tenuta della tensione",
-      "dir": "meno",
-      "word": "tiene di più",
-      "level": "un po'",
-      "diff": -8.6,
-      "est": "dalla fisica"
-     }
-    ],
-    "flags": [],
-    "score": -0.07,
-    "from_stock": [
-     true,
-     true
-    ]
-   },
-   {
-    "main": "solinco-hyper-g-round-17",
-    "cross": "solinco-confidential-17",
-    "kg": [
-     22,
-     21
-    ],
-    "stiffness": {
-     "w_main": 0.457,
-     "k51": 203.8,
-     "k_now": 196.6,
-     "k_after": 171.1,
-     "range_k_now": [
-      196.6,
-      198.2
-     ],
-     "delta_k51": 4.0,
-     "delta_k51_pct": 2.0,
-     "main": "ricavata",
-     "cross": "ricavata",
-     "reliability": "ricavata",
-     "source": "TWU (misura o ricavata senza TWU contestato)"
-    },
-    "spin": 6.9,
-    "spin_reliability": "ricavata",
-    "loss": 26.8,
-    "geometry": {
-     "main_shape": "RND",
-     "cross_shape": "SQ",
-     "main_class": "liscia",
-     "cross_class": "sagomata",
-     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
-     "tag": "invertita",
-     "note": "orizzontale più sagomata della verticale: più attrito tra le corde proprio dove servirebbe scorrimento"
-    },
-    "holding": {
-     "twu": {
-      "main": 32.3,
-      "cross": 22.2,
-      "delta": 10.1,
-      "level": "nettamente",
-      "weaker": "main",
-      "est": "ricavata"
-     },
-     "excel": null,
-     "verdict": "sbilanciata",
-     "weaker": "main",
-     "note": "secondo TWU cede prima la verticale (10 punti di perdita in più)"
-    },
-    "tension": {
-     "kg": [
-      22.0,
-      21.0
-     ],
-     "differential": 1.0,
-     "per_string": [
-      22.0,
-      21.0
-     ],
-     "anchor": "solinco-confidential-16l",
-     "flags": [],
-     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido"
-    },
-    "vs_reference": [
-     {
-      "key": "kNow",
-      "label": "Appena montata",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 5.2,
-      "est": "ricavata"
-     },
-     {
-      "key": "kAfter",
-      "label": "Dopo il calo di tensione",
-      "dir": "più",
-      "word": "resta più rigida",
-      "level": "un po'",
-      "diff": 14.1,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "launch",
-      "label": "Lancio della palla",
-      "dir": "meno",
-      "word": "più bassa",
-      "level": "un po'",
-      "diff": 14.1,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "spin",
-      "label": "Spin",
-      "dir": "meno",
-      "word": "meno spin",
-      "level": "un po'",
-      "diff": -0.9,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "loss",
-      "label": "Tenuta della tensione",
-      "dir": "meno",
-      "word": "tiene di più",
-      "level": "nettamente",
-      "diff": -14.2,
-      "est": "dalla fisica"
-     }
-    ],
-    "flags": [],
-    "score": -0.09,
-    "from_stock": [
-     true,
-     true
-    ]
-   },
-   {
-    "main": "toroline-wasabi-x-blue-17",
-    "cross": "toroline-o-toro-tour-17",
-    "kg": [
-     22,
-     21
-    ],
-    "stiffness": {
-     "w_main": 0.457,
-     "k51": 209.5,
-     "k_now": 201.9,
-     "k_after": 171.3,
-     "range_k_now": [
-      199.9,
-      201.9
-     ],
-     "delta_k51": -15.6,
-     "delta_k51_pct": -7.2,
-     "main": "dalla fisica",
-     "cross": "misurata",
-     "reliability": "dalla fisica",
-     "source": "TWU (misura o ricavata senza TWU contestato)"
-    },
-    "spin": 6.8,
-    "spin_reliability": "dalla fisica",
-    "loss": 31.6,
-    "geometry": {
-     "main_shape": "RND",
-     "cross_shape": "HEX",
-     "main_class": "liscia",
-     "cross_class": "media",
-     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
-     "tag": "invertita",
-     "note": "orizzontale più sagomata della verticale: più attrito tra le corde proprio dove servirebbe scorrimento"
-    },
-    "holding": {
-     "twu": null,
-     "excel": null,
-     "verdict": "non valutabile",
-     "weaker": null,
-     "note": "nessuna misura di tenuta in comune"
-    },
-    "tension": {
-     "kg": [
-      22.0,
-      21.0
-     ],
-     "differential": 1.0,
-     "per_string": [
-      22,
-      21.0
-     ],
-     "anchor": "solinco-confidential-16l",
-     "flags": [],
-     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido"
-    },
-    "vs_reference": [
-     {
-      "key": "kNow",
-      "label": "Appena montata",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 8.1,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "kAfter",
-      "label": "Dopo il calo di tensione",
-      "dir": "più",
-      "word": "resta più rigida",
-      "level": "un po'",
-      "diff": 14.2,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "launch",
-      "label": "Lancio della palla",
-      "dir": "meno",
-      "word": "più bassa",
-      "level": "un po'",
-      "diff": 14.2,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "spin",
-      "label": "Spin",
-      "dir": "meno",
-      "word": "meno spin",
-      "level": "nettamente",
-      "diff": -1.1,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "loss",
-      "label": "Tenuta della tensione",
-      "dir": "meno",
-      "word": "tiene di più",
-      "level": "un po'",
-      "diff": -9.4,
-      "est": "dalla fisica"
-     }
-    ],
-    "flags": [],
-    "score": -0.13,
-    "from_stock": [
-     true,
-     true
-    ]
-   }
-  ],
-  "holds": [
-   {
-    "main": "solinco-mach-10-17",
-    "cross": "solinco-confidential-17",
-    "kg": [
-     22,
-     21
-    ],
-    "stiffness": {
-     "w_main": 0.457,
-     "k51": 202.0,
-     "k_now": 194.8,
-     "k_after": 172.2,
-     "range_k_now": [
-      194.8,
-      195.7
-     ],
-     "delta_k51": 0.0,
-     "delta_k51_pct": 0.0,
-     "main": "ricavata",
-     "cross": "ricavata",
-     "reliability": "ricavata",
-     "source": "TWU (misura o ricavata senza TWU contestato)"
-    },
-    "spin": 6.2,
-    "spin_reliability": "ricavata",
-    "loss": 24.1,
-    "geometry": {
-     "main_shape": "PENT",
-     "cross_shape": "SQ",
-     "main_class": "sagomata",
-     "cross_class": "sagomata",
-     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
-     "tag": "doppia sagomata",
-     "note": "più attrito tra verticali e orizzontali: le verticali tornano meno (snapback ridotto) e si intaccano di più"
-    },
-    "holding": {
-     "twu": {
-      "main": 26.3,
-      "cross": 22.2,
-      "delta": 4.1,
-      "level": "simile",
-      "weaker": null,
-      "est": "ricavata"
-     },
-     "excel": null,
-     "verdict": "bilanciata",
-     "weaker": null,
-     "note": ""
-    },
-    "tension": {
-     "kg": [
-      22.0,
-      21.0
-     ],
-     "differential": 1.0,
-     "per_string": [
-      22.0,
-      21.0
-     ],
-     "anchor": "solinco-confidential-16l",
-     "flags": [],
-     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido"
-    },
-    "vs_reference": [
-     {
-      "key": "kNow",
-      "label": "Appena montata",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 4.3,
-      "est": "ricavata"
-     },
-     {
-      "key": "kAfter",
-      "label": "Dopo il calo di tensione",
-      "dir": "più",
-      "word": "resta più rigida",
-      "level": "un po'",
-      "diff": 14.8,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "launch",
-      "label": "Lancio della palla",
-      "dir": "meno",
-      "word": "più bassa",
-      "level": "un po'",
-      "diff": 14.8,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "spin",
-      "label": "Spin",
-      "dir": "meno",
-      "word": "meno spin",
-      "level": "nettamente",
-      "diff": -1.7,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "loss",
-      "label": "Tenuta della tensione",
-      "dir": "meno",
-      "word": "tiene di più",
-      "level": "nettamente",
-      "diff": -16.9,
-      "est": "dalla fisica"
-     }
-    ],
-    "flags": [],
-    "score": 2.96,
-    "from_stock": [
-     true,
-     true
-    ]
-   },
-   {
-    "main": "toroline-o-toro-tour-17",
-    "cross": "solinco-confidential-17",
-    "kg": [
-     22,
-     21
-    ],
-    "stiffness": {
-     "w_main": 0.457,
-     "k51": 208.7,
-     "k_now": 201.3,
-     "k_after": 178.5,
-     "range_k_now": [
-      201.3,
-      204.9
-     ],
-     "delta_k51": 14.6,
-     "delta_k51_pct": 7.2,
-     "main": "misurata",
-     "cross": "ricavata",
-     "reliability": "ricavata",
-     "source": "TWU (misura o ricavata senza TWU contestato)"
-    },
-    "spin": 7.2,
-    "spin_reliability": "ricavata",
-    "loss": 23.5,
-    "geometry": {
-     "main_shape": "HEX",
-     "cross_shape": "SQ",
-     "main_class": "media",
-     "cross_class": "sagomata",
-     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
-     "tag": "invertita",
-     "note": "orizzontale più sagomata della verticale: più attrito tra le corde proprio dove servirebbe scorrimento"
-    },
-    "holding": {
-     "twu": {
-      "main": 25.0,
-      "cross": 22.2,
-      "delta": 2.8,
-      "level": "simile",
-      "weaker": null,
-      "est": "ricavata"
-     },
-     "excel": null,
-     "verdict": "bilanciata",
-     "weaker": null,
-     "note": ""
-    },
-    "tension": {
-     "kg": [
-      22.0,
-      21.0
-     ],
-     "differential": 1.0,
-     "per_string": [
-      22.0,
-      21.0
-     ],
-     "anchor": "solinco-confidential-16l",
-     "flags": [],
-     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido"
-    },
-    "vs_reference": [
-     {
-      "key": "kNow",
-      "label": "Appena montata",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 7.8,
-      "est": "ricavata"
-     },
-     {
-      "key": "kAfter",
-      "label": "Dopo il calo di tensione",
-      "dir": "più",
-      "word": "resta più rigida",
-      "level": "nettamente",
-      "diff": 19.0,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "launch",
-      "label": "Lancio della palla",
-      "dir": "meno",
-      "word": "più bassa",
-      "level": "nettamente",
-      "diff": 19.0,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "spin",
-      "label": "Spin",
-      "dir": "meno",
-      "word": "meno spin",
-      "level": "un po'",
-      "diff": -0.7,
-      "est": "dalla fisica"
-     },
-     {
-      "key": "loss",
-      "label": "Tenuta della tensione",
-      "dir": "meno",
-      "word": "tiene di più",
-      "level": "nettamente",
-      "diff": -17.5,
-      "est": "dalla fisica"
-     }
-    ],
-    "flags": [],
-    "score": 2.73,
-    "from_stock": [
-     true,
-     true
-    ]
-   },
-   {
-    "main": "luxilon-eco-power-17",
-    "cross": "solinco-confidential-17",
-    "kg": [
-     22,
-     21
-    ],
-    "stiffness": {
-     "w_main": 0.457,
-     "k51": 198.8,
-     "k_now": 191.6,
-     "k_after": 165.9,
-     "range_k_now": [
-      191.2,
-      191.6
-     ],
-     "delta_k51": -7.1,
-     "delta_k51_pct": -3.5,
-     "main": "misurata",
-     "cross": "ricavata",
-     "reliability": "ricavata",
-     "source": "TWU (misura o ricavata senza TWU contestato)"
-    },
-    "spin": 7.5,
-    "spin_reliability": "ricavata",
-    "loss": 27.8,
-    "geometry": {
-     "main_shape": "HEX",
-     "cross_shape": "SQ",
-     "main_class": "media",
-     "cross_class": "sagomata",
-     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
-     "tag": "invertita",
-     "note": "orizzontale più sagomata della verticale: più attrito tra le corde proprio dove servirebbe scorrimento"
-    },
-    "holding": {
-     "twu": {
-      "main": 34.5,
-      "cross": 22.2,
-      "delta": 12.3,
-      "level": "nettamente",
-      "weaker": "main",
-      "est": "ricavata"
-     },
-     "excel": null,
-     "verdict": "sbilanciata",
-     "weaker": "main",
-     "note": "secondo TWU cede prima la verticale (12 punti di perdita in più)"
     },
     "tension": {
      "kg": [
@@ -1831,39 +1007,39 @@
      ],
      "differential": 1.0,
      "per_string": [
-      22.5,
-      21.0
+      22,
+      22.0
      ],
-     "anchor": "toroline-o-toro-17",
+     "anchor": "solinco-confidential-16l",
      "flags": [],
-     "note": "da toroline-o-toro-17 23/22 kg corretta di -0,5 kg per la rigidità equivalente dell'ibrido"
+     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,5 kg per la rigidità equivalente dell'ibrido"
     },
     "vs_reference": [
      {
       "key": "kNow",
       "label": "Appena montata",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 2.6,
-      "est": "ricavata"
+      "dir": "meno",
+      "word": "più morbida",
+      "level": "un po'",
+      "diff": -14.8,
+      "est": "dalla fisica"
      },
      {
       "key": "kAfter",
       "label": "Dopo il calo di tensione",
-      "dir": "più",
-      "word": "resta più rigida",
-      "level": "un po'",
-      "diff": 10.7,
+      "dir": "meno",
+      "word": "si ammorbidisce di più",
+      "level": "nettamente",
+      "diff": -22.4,
       "est": "dalla fisica"
      },
      {
       "key": "launch",
       "label": "Lancio della palla",
-      "dir": "meno",
-      "word": "più bassa",
-      "level": "un po'",
-      "diff": 10.7,
+      "dir": "più",
+      "word": "più alta",
+      "level": "nettamente",
+      "diff": -22.4,
       "est": "dalla fisica"
      },
      {
@@ -1878,255 +1054,412 @@
      {
       "key": "loss",
       "label": "Tenuta della tensione",
-      "dir": "meno",
-      "word": "tiene di più",
+      "dir": "più",
+      "word": "perde di più",
       "level": "nettamente",
-      "diff": -13.2,
+      "diff": 16.6,
       "est": "dalla fisica"
      }
     ],
     "flags": [],
-    "score": 2.38,
+    "score": -0.02,
     "from_stock": [
      true,
      true
     ]
    },
    {
-    "main": "solinco-hyper-g-round-17",
-    "cross": "solinco-confidential-17",
+    "main": "toroline-o-toro-snap-16l",
+    "cross": "toroline-o-toro-17",
     "kg": [
      22,
      21
     ],
     "stiffness": {
      "w_main": 0.457,
-     "k51": 203.8,
-     "k_now": 196.6,
-     "k_after": 171.1,
+     "k51": 184.3,
+     "k_now": 177.9,
+     "k_after": 142.6,
      "range_k_now": [
-      196.6,
-      198.2
+      177.9,
+      186.3
      ],
-     "delta_k51": 4.0,
-     "delta_k51_pct": 2.0,
-     "main": "ricavata",
-     "cross": "ricavata",
-     "reliability": "ricavata",
+     "delta_k51": 40.6,
+     "delta_k51_pct": 24.5,
+     "main": "dalla fisica",
+     "cross": "misurata",
+     "reliability": "dalla fisica",
      "source": "TWU (misura o ricavata senza TWU contestato)"
     },
-    "spin": 6.9,
-    "spin_reliability": "ricavata",
-    "loss": 26.8,
+    "spin": 7.4,
+    "spin_reliability": "dalla fisica",
+    "loss": 41.6,
     "geometry": {
      "main_shape": "RND",
-     "cross_shape": "SQ",
+     "cross_shape": "HEX",
      "main_class": "liscia",
-     "cross_class": "sagomata",
+     "cross_class": "media",
      "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
      "tag": "invertita",
      "note": "orizzontale più sagomata della verticale: più attrito tra le corde proprio dove servirebbe scorrimento"
     },
     "holding": {
-     "twu": {
-      "main": 32.3,
-      "cross": 22.2,
-      "delta": 10.1,
-      "level": "nettamente",
-      "weaker": "main",
-      "est": "ricavata"
-     },
+     "twu": null,
      "excel": null,
-     "verdict": "sbilanciata",
-     "weaker": "main",
-     "note": "secondo TWU cede prima la verticale (10 punti di perdita in più)"
+     "verdict": "non valutabile",
+     "weaker": null,
+     "note": "nessuna misura di tenuta in comune"
     },
     "tension": {
      "kg": [
-      22.0,
-      21.0
+      22.5,
+      21.5
      ],
      "differential": 1.0,
      "per_string": [
-      22.0,
-      21.0
+      22,
+      22.0
      ],
      "anchor": "solinco-confidential-16l",
      "flags": [],
-     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido"
+     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,5 kg per la rigidità equivalente dell'ibrido"
     },
     "vs_reference": [
      {
       "key": "kNow",
       "label": "Appena montata",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 5.2,
-      "est": "ricavata"
+      "dir": "meno",
+      "word": "più morbida",
+      "level": "un po'",
+      "diff": -14.8,
+      "est": "dalla fisica"
      },
      {
       "key": "kAfter",
       "label": "Dopo il calo di tensione",
-      "dir": "più",
-      "word": "resta più rigida",
-      "level": "un po'",
-      "diff": 14.1,
+      "dir": "meno",
+      "word": "si ammorbidisce di più",
+      "level": "nettamente",
+      "diff": -22.4,
       "est": "dalla fisica"
      },
      {
       "key": "launch",
       "label": "Lancio della palla",
-      "dir": "meno",
-      "word": "più bassa",
-      "level": "un po'",
-      "diff": 14.1,
+      "dir": "più",
+      "word": "più alta",
+      "level": "nettamente",
+      "diff": -22.4,
       "est": "dalla fisica"
      },
      {
       "key": "spin",
       "label": "Spin",
-      "dir": "meno",
-      "word": "meno spin",
-      "level": "un po'",
-      "diff": -0.9,
+      "dir": null,
+      "word": "simile",
+      "level": "simile",
+      "diff": -0.3,
       "est": "dalla fisica"
      },
      {
       "key": "loss",
       "label": "Tenuta della tensione",
-      "dir": "meno",
-      "word": "tiene di più",
+      "dir": "più",
+      "word": "perde di più",
       "level": "nettamente",
-      "diff": -14.2,
+      "diff": 16.6,
       "est": "dalla fisica"
      }
     ],
-    "flags": [],
-    "score": 2.31,
+    "flags": [
+     "toroline-o-toro-snap-16l: dato TWU contestato (contestata), usati i valori senza TWU"
+    ],
+    "score": -0.02,
     "from_stock": [
      true,
      true
     ]
    },
    {
-    "main": "toroline-o-toro-tour-17",
-    "cross": "solinco-mach-10-17",
+    "main": "toroline-wasabi-green-17",
+    "cross": "toroline-o-toro-17",
     "kg": [
      22,
      21
     ],
     "stiffness": {
      "w_main": 0.457,
-     "k51": 208.7,
-     "k_now": 201.3,
-     "k_after": 176.4,
+     "k51": 183.5,
+     "k_now": 177.2,
+     "k_after": 141.8,
      "range_k_now": [
-      201.3,
-      204.9
+      177.2,
+      185.2
      ],
-     "delta_k51": 14.6,
-     "delta_k51_pct": 7.2,
-     "main": "misurata",
-     "cross": "ricavata",
+     "delta_k51": 38.9,
+     "delta_k51_pct": 23.5,
+     "main": "ricavata",
+     "cross": "misurata",
      "reliability": "ricavata",
      "source": "TWU (misura o ricavata senza TWU contestato)"
     },
-    "spin": 7.0,
-    "spin_reliability": "ricavata",
-    "loss": 25.7,
+    "spin": 7.4,
+    "spin_reliability": "dalla fisica",
+    "loss": 41.8,
     "geometry": {
-     "main_shape": "HEX",
-     "cross_shape": "PENT",
-     "main_class": "media",
-     "cross_class": "sagomata",
+     "main_shape": "SQ",
+     "cross_shape": "HEX",
+     "main_class": "sagomata",
+     "cross_class": "media",
      "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
-     "tag": "invertita",
-     "note": "orizzontale più sagomata della verticale: più attrito tra le corde proprio dove servirebbe scorrimento"
+     "tag": "classica",
+     "note": "verticale più sagomata dell'orizzontale: morso sulla palla in verticale e poco attrito tra le corde in orizzontale, favorisce lo snapback"
     },
     "holding": {
-     "twu": {
-      "main": 25.0,
-      "cross": 26.3,
-      "delta": -1.3,
-      "level": "simile",
-      "weaker": null,
-      "est": "ricavata"
+     "twu": null,
+     "excel": {
+      "metrics": {
+       "tl6": {
+        "main": 15.0,
+        "cross": 18.0,
+        "delta": -3.0,
+        "flag": false,
+        "weaker": null
+       },
+       "tl12": {
+        "main": 12.0,
+        "cross": 7.0,
+        "delta": 5.0,
+        "flag": false,
+        "weaker": null
+       },
+       "creep24": {
+        "main": 0.12,
+        "cross": 0.32,
+        "delta": -0.2,
+        "flag": true,
+        "weaker": "cross"
+       }
+      },
+      "weaker": "cross",
+      "flagged": [
+       "creep24"
+      ]
      },
-     "excel": null,
-     "verdict": "bilanciata",
-     "weaker": null,
-     "note": ""
+     "verdict": "sbilanciata (solo Excel)",
+     "weaker": "cross",
+     "note": "secondo l'Excel cede prima l'orizzontale"
     },
     "tension": {
      "kg": [
-      22.0,
-      21.0
+      22.5,
+      21.5
      ],
      "differential": 1.0,
      "per_string": [
       22.0,
-      21.0
+      22.0
      ],
      "anchor": "solinco-confidential-16l",
      "flags": [],
-     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido"
+     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,5 kg per la rigidità equivalente dell'ibrido"
     },
     "vs_reference": [
      {
       "key": "kNow",
       "label": "Appena montata",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 7.8,
+      "dir": "meno",
+      "word": "più morbida",
+      "level": "nettamente",
+      "diff": -15.2,
       "est": "ricavata"
      },
      {
       "key": "kAfter",
       "label": "Dopo il calo di tensione",
-      "dir": "più",
-      "word": "resta più rigida",
+      "dir": "meno",
+      "word": "si ammorbidisce di più",
       "level": "nettamente",
-      "diff": 17.7,
+      "diff": -22.8,
       "est": "dalla fisica"
      },
      {
       "key": "launch",
       "label": "Lancio della palla",
-      "dir": "meno",
-      "word": "più bassa",
+      "dir": "più",
+      "word": "più alta",
       "level": "nettamente",
-      "diff": 17.7,
+      "diff": -22.8,
       "est": "dalla fisica"
      },
      {
       "key": "spin",
       "label": "Spin",
-      "dir": "meno",
-      "word": "meno spin",
-      "level": "un po'",
-      "diff": -0.8,
+      "dir": null,
+      "word": "simile",
+      "level": "simile",
+      "diff": -0.3,
       "est": "dalla fisica"
      },
      {
       "key": "loss",
       "label": "Tenuta della tensione",
-      "dir": "meno",
-      "word": "tiene di più",
+      "dir": "più",
+      "word": "perde di più",
       "level": "nettamente",
-      "diff": -15.3,
+      "diff": 16.8,
       "est": "dalla fisica"
      }
     ],
     "flags": [],
-    "score": 2.28,
+    "score": -0.02,
+    "from_stock": [
+     true,
+     true
+    ]
+   },
+   {
+    "main": "toroline-caviar-17l",
+    "cross": "toroline-o-toro-17",
+    "kg": [
+     22,
+     21
+    ],
+    "stiffness": {
+     "w_main": 0.457,
+     "k51": 184.7,
+     "k_now": 178.4,
+     "k_after": 143.0,
+     "range_k_now": [
+      178.4,
+      186.9
+     ],
+     "delta_k51": 41.6,
+     "delta_k51_pct": 25.1,
+     "main": "ricavata",
+     "cross": "misurata",
+     "reliability": "ricavata",
+     "source": "TWU (misura o ricavata senza TWU contestato)"
+    },
+    "spin": 8.3,
+    "spin_reliability": "dalla fisica",
+    "loss": 41.5,
+    "geometry": {
+     "main_shape": "HEX",
+     "cross_shape": "HEX",
+     "main_class": "media",
+     "cross_class": "media",
+     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
+     "tag": "uniforme",
+     "note": "stessa classe di forma: nessun vantaggio di scorrimento particolare"
+    },
+    "holding": {
+     "twu": null,
+     "excel": {
+      "metrics": {
+       "tl6": {
+        "main": 19.0,
+        "cross": 18.0,
+        "delta": 1.0,
+        "flag": false,
+        "weaker": null
+       },
+       "tl12": {
+        "main": 24.0,
+        "cross": 7.0,
+        "delta": 17.0,
+        "flag": true,
+        "weaker": "main"
+       },
+       "creep24": {
+        "main": 0.25,
+        "cross": 0.32,
+        "delta": -0.07,
+        "flag": false,
+        "weaker": null
+       }
+      },
+      "weaker": "main",
+      "flagged": [
+       "tl12"
+      ]
+     },
+     "verdict": "sbilanciata (solo Excel)",
+     "weaker": "main",
+     "note": "secondo l'Excel cede prima la verticale"
+    },
+    "tension": {
+     "kg": [
+      22.5,
+      21.5
+     ],
+     "differential": 1.0,
+     "per_string": [
+      22.0,
+      22.0
+     ],
+     "anchor": "solinco-confidential-16l",
+     "flags": [],
+     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,5 kg per la rigidità equivalente dell'ibrido"
+    },
+    "vs_reference": [
+     {
+      "key": "kNow",
+      "label": "Appena montata",
+      "dir": "meno",
+      "word": "più morbida",
+      "level": "un po'",
+      "diff": -14.6,
+      "est": "ricavata"
+     },
+     {
+      "key": "kAfter",
+      "label": "Dopo il calo di tensione",
+      "dir": "meno",
+      "word": "si ammorbidisce di più",
+      "level": "nettamente",
+      "diff": -22.2,
+      "est": "dalla fisica"
+     },
+     {
+      "key": "launch",
+      "label": "Lancio della palla",
+      "dir": "più",
+      "word": "più alta",
+      "level": "nettamente",
+      "diff": -22.2,
+      "est": "dalla fisica"
+     },
+     {
+      "key": "spin",
+      "label": "Spin",
+      "dir": "più",
+      "word": "più spin",
+      "level": "un po'",
+      "diff": 0.6,
+      "est": "dalla fisica"
+     },
+     {
+      "key": "loss",
+      "label": "Tenuta della tensione",
+      "dir": "più",
+      "word": "perde di più",
+      "level": "nettamente",
+      "diff": 16.5,
+      "est": "dalla fisica"
+     }
+    ],
+    "flags": [],
+    "score": -0.04,
     "from_stock": [
      true,
      true
     ]
    }
   ],
+  "stiffer": [],
+  "lower": [],
+  "holds": [],
   "spin": [
    {
     "main": "grapplesnake-tour-m8-17",
@@ -2195,29 +1528,29 @@
      {
       "key": "kNow",
       "label": "Appena montata",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -3.8,
-      "est": "ricavata"
+      "dir": "meno",
+      "word": "più morbida",
+      "level": "un po'",
+      "diff": -14.0,
+      "est": null
      },
      {
       "key": "kAfter",
       "label": "Dopo il calo di tensione",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -2.7,
-      "est": "dalla fisica"
+      "dir": "meno",
+      "word": "si ammorbidisce di più",
+      "level": "nettamente",
+      "diff": -20.6,
+      "est": null
      },
      {
       "key": "launch",
       "label": "Lancio della palla",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -2.7,
-      "est": "dalla fisica"
+      "dir": "più",
+      "word": "più alta",
+      "level": "nettamente",
+      "diff": -20.6,
+      "est": null
      },
      {
       "key": "spin",
@@ -2225,21 +1558,21 @@
       "dir": "più",
       "word": "più spin",
       "level": "un po'",
-      "diff": 0.8,
-      "est": "dalla fisica"
+      "diff": 1.0,
+      "est": null
      },
      {
       "key": "loss",
       "label": "Tenuta della tensione",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -1.2,
-      "est": "dalla fisica"
+      "dir": "più",
+      "word": "perde di più",
+      "level": "nettamente",
+      "diff": 14.8,
+      "est": null
      }
     ],
     "flags": [],
-    "score": 1.28,
+    "score": 0.56,
     "from_stock": [
      true,
      true
@@ -2247,33 +1580,33 @@
    },
    {
     "main": "luxilon-eco-power-17",
-    "cross": "toroline-o-toro-17",
+    "cross": "grapplesnake-tour-m8-17",
     "kg": [
      22,
      21
     ],
     "stiffness": {
      "w_main": 0.457,
-     "k51": 179.0,
-     "k_now": 172.8,
-     "k_after": 140.0,
+     "k51": 203.3,
+     "k_now": 195.9,
+     "k_after": 163.5,
      "range_k_now": [
-      172.8,
-      179.0
+      193.9,
+      195.9
      ],
-     "delta_k51": 29.2,
-     "delta_k51_pct": 17.6,
+     "delta_k51": -15.4,
+     "delta_k51_pct": -7.3,
      "main": "misurata",
      "cross": "misurata",
      "reliability": "misurata",
      "source": "TWU (misura o ricavata senza TWU contestato)"
     },
-    "spin": 8.7,
+    "spin": 8.3,
     "spin_reliability": "misurata",
-    "loss": 39.9,
+    "loss": 34.4,
     "geometry": {
      "main_shape": "HEX",
-     "cross_shape": "HEX",
+     "cross_shape": "OCT",
      "main_class": "media",
      "cross_class": "media",
      "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
@@ -2283,30 +1616,30 @@
     "holding": {
      "twu": {
       "main": 34.5,
-      "cross": 44.4,
-      "delta": -9.9,
-      "level": "un po'",
-      "weaker": "cross",
+      "cross": 34.3,
+      "delta": 0.2,
+      "level": "simile",
+      "weaker": null,
       "est": "misurata"
      },
      "excel": null,
-     "verdict": "leggermente sbilanciata",
-     "weaker": "cross",
-     "note": "secondo TWU cede prima l'orizzontale (10 punti di perdita in più)"
+     "verdict": "bilanciata",
+     "weaker": null,
+     "note": ""
     },
     "tension": {
      "kg": [
-      22.5,
-      21.5
+      22.0,
+      21.0
      ],
      "differential": 1.0,
      "per_string": [
       22.5,
-      22.0
+      21.0
      ],
      "anchor": "toroline-o-toro-17",
      "flags": [],
-     "note": "da toroline-o-toro-17 23/22 kg corretta di -0,5 kg per la rigidità equivalente dell'ibrido"
+     "note": "da toroline-o-toro-17 23/22 kg corretta di -1,0 kg per la rigidità equivalente dell'ibrido"
     },
     "vs_reference": [
      {
@@ -2315,26 +1648,26 @@
       "dir": null,
       "word": "simile",
       "level": "simile",
-      "diff": -7.5,
-      "est": "ricavata"
+      "diff": -6.2,
+      "est": null
      },
      {
       "key": "kAfter",
       "label": "Dopo il calo di tensione",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -6.6,
-      "est": "dalla fisica"
+      "dir": "meno",
+      "word": "si ammorbidisce di più",
+      "level": "un po'",
+      "diff": -11.0,
+      "est": null
      },
      {
       "key": "launch",
       "label": "Lancio della palla",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -6.6,
-      "est": "dalla fisica"
+      "dir": "più",
+      "word": "più alta",
+      "level": "un po'",
+      "diff": -11.0,
+      "est": null
      },
      {
       "key": "spin",
@@ -2342,21 +1675,21 @@
       "dir": "più",
       "word": "più spin",
       "level": "un po'",
-      "diff": 0.9,
-      "est": "dalla fisica"
+      "diff": 0.6,
+      "est": null
      },
      {
       "key": "loss",
       "label": "Tenuta della tensione",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -1.1,
-      "est": "dalla fisica"
+      "dir": "più",
+      "word": "perde di più",
+      "level": "un po'",
+      "diff": 9.4,
+      "est": null
      }
     ],
     "flags": [],
-    "score": 1.03,
+    "score": 0.5,
     "from_stock": [
      true,
      true
@@ -2429,28 +1762,283 @@
      {
       "key": "kNow",
       "label": "Appena montata",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": -2.3,
+      "dir": "meno",
+      "word": "più morbida",
+      "level": "un po'",
+      "diff": -12.6,
+      "est": null
+     },
+     {
+      "key": "kAfter",
+      "label": "Dopo il calo di tensione",
+      "dir": "meno",
+      "word": "si ammorbidisce di più",
+      "level": "nettamente",
+      "diff": -17.0,
+      "est": null
+     },
+     {
+      "key": "launch",
+      "label": "Lancio della palla",
+      "dir": "più",
+      "word": "più alta",
+      "level": "nettamente",
+      "diff": -17.0,
+      "est": null
+     },
+     {
+      "key": "spin",
+      "label": "Spin",
+      "dir": "più",
+      "word": "più spin",
+      "level": "un po'",
+      "diff": 0.7,
+      "est": null
+     },
+     {
+      "key": "loss",
+      "label": "Tenuta della tensione",
+      "dir": "più",
+      "word": "perde di più",
+      "level": "nettamente",
+      "diff": 10.5,
+      "est": null
+     }
+    ],
+    "flags": [],
+    "score": 0.1,
+    "from_stock": [
+     true,
+     true
+    ]
+   },
+   {
+    "main": "toroline-o-toro-tour-1-20",
+    "cross": "toroline-o-toro-17",
+    "kg": [
+     22,
+     21
+    ],
+    "stiffness": {
+     "w_main": 0.457,
+     "k51": 186.2,
+     "k_now": 179.8,
+     "k_after": 150.2,
+     "range_k_now": [
+      179.8,
+      188.9
+     ],
+     "delta_k51": 44.8,
+     "delta_k51_pct": 27.0,
+     "main": "ricavata",
+     "cross": "misurata",
+     "reliability": "ricavata",
+     "source": "TWU (misura o ricavata senza TWU contestato)"
+    },
+    "spin": 8.4,
+    "spin_reliability": "ricavata",
+    "loss": 35.5,
+    "geometry": {
+     "main_shape": "HEX",
+     "cross_shape": "HEX",
+     "main_class": "media",
+     "cross_class": "media",
+     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
+     "tag": "uniforme",
+     "note": "stessa classe di forma: nessun vantaggio di scorrimento particolare"
+    },
+    "holding": {
+     "twu": {
+      "main": 25.0,
+      "cross": 44.4,
+      "delta": -19.4,
+      "level": "nettamente",
+      "weaker": "cross",
+      "est": "ricavata"
+     },
+     "excel": null,
+     "verdict": "sbilanciata",
+     "weaker": "cross",
+     "note": "secondo TWU cede prima l'orizzontale (19 punti di perdita in più)"
+    },
+    "tension": {
+     "kg": [
+      22.5,
+      21.5
+     ],
+     "differential": 1.0,
+     "per_string": [
+      22.0,
+      22.0
+     ],
+     "anchor": "solinco-confidential-16l",
+     "flags": [],
+     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,5 kg per la rigidità equivalente dell'ibrido"
+    },
+    "vs_reference": [
+     {
+      "key": "kNow",
+      "label": "Appena montata",
+      "dir": "meno",
+      "word": "più morbida",
+      "level": "un po'",
+      "diff": -13.9,
       "est": "ricavata"
      },
      {
       "key": "kAfter",
       "label": "Dopo il calo di tensione",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 1.8,
+      "dir": "meno",
+      "word": "si ammorbidisce di più",
+      "level": "nettamente",
+      "diff": -18.3,
+      "est": "ricavata"
+     },
+     {
+      "key": "launch",
+      "label": "Lancio della palla",
+      "dir": "più",
+      "word": "più alta",
+      "level": "nettamente",
+      "diff": -18.3,
+      "est": "ricavata"
+     },
+     {
+      "key": "spin",
+      "label": "Spin",
+      "dir": "più",
+      "word": "più spin",
+      "level": "un po'",
+      "diff": 0.7,
+      "est": "ricavata"
+     },
+     {
+      "key": "loss",
+      "label": "Tenuta della tensione",
+      "dir": "più",
+      "word": "perde di più",
+      "level": "nettamente",
+      "diff": 10.5,
+      "est": "ricavata"
+     }
+    ],
+    "flags": [],
+    "score": -0.03,
+    "from_stock": [
+     true,
+     true
+    ]
+   },
+   {
+    "main": "toroline-caviar-17l",
+    "cross": "toroline-o-toro-17",
+    "kg": [
+     22,
+     21
+    ],
+    "stiffness": {
+     "w_main": 0.457,
+     "k51": 184.7,
+     "k_now": 178.4,
+     "k_after": 143.0,
+     "range_k_now": [
+      178.4,
+      186.9
+     ],
+     "delta_k51": 41.6,
+     "delta_k51_pct": 25.1,
+     "main": "ricavata",
+     "cross": "misurata",
+     "reliability": "ricavata",
+     "source": "TWU (misura o ricavata senza TWU contestato)"
+    },
+    "spin": 8.3,
+    "spin_reliability": "dalla fisica",
+    "loss": 41.5,
+    "geometry": {
+     "main_shape": "HEX",
+     "cross_shape": "HEX",
+     "main_class": "media",
+     "cross_class": "media",
+     "basis": "ipotesi del progetto, non misura: TWU non trova un legame prevedibile tra forma e attrito",
+     "tag": "uniforme",
+     "note": "stessa classe di forma: nessun vantaggio di scorrimento particolare"
+    },
+    "holding": {
+     "twu": null,
+     "excel": {
+      "metrics": {
+       "tl6": {
+        "main": 19.0,
+        "cross": 18.0,
+        "delta": 1.0,
+        "flag": false,
+        "weaker": null
+       },
+       "tl12": {
+        "main": 24.0,
+        "cross": 7.0,
+        "delta": 17.0,
+        "flag": true,
+        "weaker": "main"
+       },
+       "creep24": {
+        "main": 0.25,
+        "cross": 0.32,
+        "delta": -0.07,
+        "flag": false,
+        "weaker": null
+       }
+      },
+      "weaker": "main",
+      "flagged": [
+       "tl12"
+      ]
+     },
+     "verdict": "sbilanciata (solo Excel)",
+     "weaker": "main",
+     "note": "secondo l'Excel cede prima la verticale"
+    },
+    "tension": {
+     "kg": [
+      22.5,
+      21.5
+     ],
+     "differential": 1.0,
+     "per_string": [
+      22.0,
+      22.0
+     ],
+     "anchor": "solinco-confidential-16l",
+     "flags": [],
+     "note": "da solinco-confidential-16l 22/21 kg corretta di +0,5 kg per la rigidità equivalente dell'ibrido"
+    },
+    "vs_reference": [
+     {
+      "key": "kNow",
+      "label": "Appena montata",
+      "dir": "meno",
+      "word": "più morbida",
+      "level": "un po'",
+      "diff": -14.6,
+      "est": "ricavata"
+     },
+     {
+      "key": "kAfter",
+      "label": "Dopo il calo di tensione",
+      "dir": "meno",
+      "word": "si ammorbidisce di più",
+      "level": "nettamente",
+      "diff": -22.2,
       "est": "dalla fisica"
      },
      {
       "key": "launch",
       "label": "Lancio della palla",
-      "dir": null,
-      "word": "simile",
-      "level": "simile",
-      "diff": 1.8,
+      "dir": "più",
+      "word": "più alta",
+      "level": "nettamente",
+      "diff": -22.2,
       "est": "dalla fisica"
      },
      {
@@ -2459,21 +2047,21 @@
       "dir": "più",
       "word": "più spin",
       "level": "un po'",
-      "diff": 0.5,
+      "diff": 0.6,
       "est": "dalla fisica"
      },
      {
       "key": "loss",
       "label": "Tenuta della tensione",
-      "dir": "meno",
-      "word": "tiene di più",
-      "level": "un po'",
-      "diff": -5.5,
+      "dir": "più",
+      "word": "perde di più",
+      "level": "nettamente",
+      "diff": 16.5,
       "est": "dalla fisica"
      }
     ],
     "flags": [],
-    "score": 0.83,
+    "score": -0.28,
     "from_stock": [
      true,
      true

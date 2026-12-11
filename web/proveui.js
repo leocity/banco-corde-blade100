@@ -3,11 +3,12 @@
 // Le schede sono dati tuoi: si mostrano accanto al laboratorio, mai fuse, mai nei consigli.
 import { $, esc, NF, fullName, fmtN } from './format.js';
 import { tip, mk, itDate } from './ui.js';
-import { bedOf } from './phys.js';
-import { FEEL_KEYS, FEEL_LABEL, DT_KEYS, DT_LABEL, NOTCH, NOTCH_WORD, FIELD_VERDICTS, FIELD_VERDICT_WORD, SNAP_WORD, saveField, removeField, dtSeries, hoursToAlert, fieldExport, planUsage, planStatus, nextPlanRow, hoursVsGuess, receiveOrder, orderReceived, planOfLife } from './prove.js';
+import { bedOf, compareBeds, physSummary } from './phys.js';
+import { FEEL_KEYS, FEEL_LABEL, DT_KEYS, DT_LABEL, NOTCH, NOTCH_WORD, FIELD_VERDICTS, FIELD_VERDICT_WORD, SNAP_WORD, saveField, removeField, dtSeries, hoursToAlert, fieldExport, planUsage, planStatus, nextPlanRow, hoursVsGuess, receiveOrder, orderReceived, planOfLife, livePlan, hybridCandidates, linkPlan, OFF_PLAN } from './prove.js';
 
-const PV_ORIGIN = { casa: 'in casa', in_arrivo: 'in arrivo', da_comprare: 'da comprare' };
-const PV_ORIGIN_CLS = { casa: 'ok', in_arrivo: 'est', da_comprare: 'warn' };
+// Origine di ogni lato, letta dalla scorta vera (livePlan): casa, in arrivo, manca, da comprare.
+const PV_ORIGIN = { casa: 'in casa', arrivo: 'in arrivo', manca: 'manca in casa', comprare: 'da comprare' };
+const PV_ORIGIN_CLS = { casa: 'ok', arrivo: 'est', manca: 'warn', comprare: 'warn' };
 const PV_REL = { misurata: null, ricavata: 'ricavata', 'dalla fisica': 'modello' };
 const PV_SURF = ['terra rossa coperta', 'terra rossa all\'aperto', 'cemento', 'sintetico', 'erba sintetica'];
 const PV_RANK = ['misurata', 'ricavata', 'dalla fisica', 'mancante'];
@@ -16,6 +17,7 @@ const pvKg = (kg) => `${NF(1).format(kg[0])}/${NF(1).format(kg[1])} kg`;
 const pvH = (h) => `${fmtN(h, 1)} h`;
 const pvToday = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 const pvPlan = (ctx) => ctx.DATA.plan || null;
+const P_ROWS = (ctx) => (ctx.DATA.plan || {}).rows || [];
 const pvRow = (ctx, id) => ((pvPlan(ctx) || {}).rows || []).find((r) => r.id === id) || null;
 const pvName = (ctx, id) => (ctx.BY_ID[id] ? fullName(ctx.BY_ID[id]) : id);
 // Gli id delle corde nelle note della pipeline diventano nomi.
@@ -24,7 +26,7 @@ const pvSetup = (ctx, row) => (row.kind === 'full' ? `${pvName(ctx, row.main)}, 
 const pvNum = (v, d, rel, unit = '') => (v === null || v === undefined ? '<span class="nm">nessun valore</span>' : `${mk(PV_REL[rel] === undefined ? 'modello' : PV_REL[rel])}<b class="num${rel === 'misurata' ? '' : ' est'}">${rel === 'misurata' ? '' : '≈ '}${NF(d).format(v)}${unit}</b>`);
 
 function pvUsageLine(ctx, row, st) {
-  const u = planUsage(st, row.id);
+  const u = planUsage(st, row.id, new Date(), pvPlan(ctx).rows);
   const guess = row.ore_ipotesi ? `${tip('oreipotesi', `ipotesi del piano ${row.ore_ipotesi[0]}–${row.ore_ipotesi[1]} h`)}` : '';
   if (!u.mounts) return `<p class="small">Non ancora montata${guess ? ` · ${guess}` : ''}.</p>`;
   const vs = hoursVsGuess(u.hours, row.ore_ipotesi, !u.current);
@@ -51,21 +53,31 @@ function pvFieldLines(ctx, list) {
     return `<li>${t.date ? esc(itDate(t.date)) : 'senza data'}${t.verdict ? ` · ${esc(FIELD_VERDICT_WORD[t.verdict])}` : ''}${last ? ` · calo ${NF(1).format(last.loss)}% (${esc(last.key)})` : ''}${t.playability_hours !== undefined ? ` · giocabile ${pvH(t.playability_hours)}` : ''}${t.fid ? ` <button type="button" class="btn ghost" data-pv-edit="${esc(t.fid)}">Apri</button>` : ' <span class="tag">dal file</span>'}</li>`; }).join('')}</ul>`;
 }
 
-function pvRowHtml(ctx, row, st, open) {
-  const status = planStatus(st, row);
+// Il confronto con la corda montata davvero (non con quella del file): stesso calcolo di Ibridi e Prossima.
+function pvVsMounted(ctx, row, st, status) {
+  if (status.key === 'montata') return '<p class="small">È la corda montata ora.</p>';
+  const eq = ctx.BY_ID[st.equipped.id], V = ctx.BY_ID[row.main], O = ctx.BY_ID[row.cross];
+  if (!eq || !V || !O) return '';
+  const rows = compareBeds(bedOf(V, O, row.kg_piano), bedOf(eq, eq, st.equipped.kg));
+  return `<p class="small">${esc(physSummary(rows, eq.model))}</p>`;
+}
+
+function pvRowHtml(ctx, row, st, open, live) {
+  const status = planStatus(st, row, pvPlan(ctx).rows);
   const fields = [...(st.fieldTests || []).filter((t) => t.plan === row.id), ...((pvPlan(ctx).field_file || []).filter((t) => t.mains === row.main && t.cross === row.cross))];
   const alias = [row.main, row.cross].filter((id, i, a) => a.indexOf(id) === i).map((id) => pvPlan(ctx).alias[id]).filter(Boolean);
   const scarto = row.kg_scarto && (Math.abs(row.kg_scarto[0]) >= 0.5 || Math.abs(row.kg_scarto[1]) >= 0.5);
-  const origins = row.kind === 'full' ? `<span class="tag ${PV_ORIGIN_CLS[row.from[0]]}">${PV_ORIGIN[row.from[0]]}</span>`
-    : `<span class="tag ${PV_ORIGIN_CLS[row.from[0]]}">vert. ${PV_ORIGIN[row.from[0]]}</span> <span class="tag ${PV_ORIGIN_CLS[row.from[1]]}">orizz. ${PV_ORIGIN[row.from[1]]}</span>`;
+  const sd = live.sides[row.id];
+  const origins = !sd ? '' : row.kind === 'full' ? `<span class="tag ${PV_ORIGIN_CLS[sd[0]]}">${PV_ORIGIN[sd[0]]}</span>`
+    : `<span class="tag ${PV_ORIGIN_CLS[sd[0]]}">vert. ${PV_ORIGIN[sd[0]]}</span> <span class="tag ${PV_ORIGIN_CLS[sd[1]]}">orizz. ${PV_ORIGIN[sd[1]]}</span>`;
   return `<li><details class="sci pv-row" data-pv-row="${esc(row.id)}"${open ? ' open' : ''}>
     <summary><span class="pv-n">${row.prio}</span><span class="pv-sum"><b>${esc(pvSetup(ctx, row))}</b><br><span class="small">${pvKg(row.kg_piano)} · <span class="tag ${status.cls}">${esc(status.word)}</span>${status.usage.mounts ? ` · ${pvH(status.usage.hours)}` : ''}</span></span></summary>
     <p>${esc(row.goal || '')}</p>
     ${alias.length ? `<p class="small muted">Nel piano: ${alias.map(esc).join('; ')}.</p>` : ''}
-    <p class="small">${origins}</p>
+    ${origins ? `<p class="small">${origins}</p>` : ''}
     ${pvUsageLine(ctx, row, st)}
     ${pvNumbers(ctx, row)}
-    ${row.vs_montata.length ? `<p class="small"><b>Rispetto alla ${esc(ctx.BY_ID[(pvPlan(ctx).equipped || {}).id] ? ctx.BY_ID[pvPlan(ctx).equipped.id].model : 'montata')}:</b> ${esc(row.vs_montata.map((x) => x.split(': ')[1] ? `${x.split(': ')[0].toLowerCase()} ${x.split(': ')[1]}` : x).join(', '))}.</p>` : ''}
+    ${pvVsMounted(ctx, row, st, status)}
     <p class="small">${tip('kgpiano', 'Tensione')}: piano ${pvKg(row.kg_piano)}, calcolata ${row.kg_calcolati ? pvKg(row.kg_calcolati) : 'non calcolabile'}${scarto ? ' <span class="tag warn">differenza di almeno mezzo kg</span>' : ''}</p>
     ${row.avvisi.length ? `<p class="callout warn small">${row.avvisi.map((a) => esc(pvIdsToNames(ctx, a))).join('<br>')}</p>` : ''}
     ${fields.length ? `<h4>Schede di campo</h4>${pvFieldLines(ctx, fields)}` : ''}
@@ -74,15 +86,24 @@ function pvRowHtml(ctx, row, st, open) {
   </details></li>`;
 }
 
+// La montata non è collegata a nessuna prova e il piano ha ibridi con questa corda in verticale: si chiede quale (una corda sola non dice l'orizzontale).
+function pvAsk(ctx, rows, st) {
+  const c = hybridCandidates(st, rows);
+  if (!c.length) return '';
+  const eq = ctx.BY_ID[st.equipped.id];
+  return `<div class="callout small" id="pv-ask"><p>La ${esc(eq ? eq.model : 'corda montata')} è montata dal ${esc(itDate(st.equipped.since))} e non è collegata a nessuna prova. È una di queste?</p>
+    <div class="actions">${c.map((r) => `<button type="button" class="btn" data-pv-link="${esc(r.id)}">${r.prio}. ${esc(pvSetup(ctx, r))}</button>`).join('')}<button type="button" class="btn ghost" data-pv-link="off">No, è fuori piano</button></div></div>`;
+}
+
 function pvHero(ctx, rows, st) {
   const row = nextPlanRow(st, rows);
-  const done = rows.filter((r) => planStatus(st, r).key === 'fatta').length;
-  const cur = rows.find((r) => planStatus(st, r).key === 'montata');
+  const done = rows.filter((r) => planStatus(st, r, rows).key === 'fatta').length;
+  const cur = rows.find((r) => planStatus(st, r, rows).key === 'montata');
   const bar = `<div class="pv-bar" role="img" aria-label="${done} prove fatte su ${rows.length}"><span style="width:${Math.round((done / rows.length) * 100)}%"></span></div>
     <p class="small muted">${done} fatte · ${cur ? '1 montata · ' : ''}${rows.length - done - (cur ? 1 : 0)} da fare, su ${rows.length} prove</p>`;
   if (!row) return `<div class="hero"><p class="eyebrow">${tip('piano', 'Piano di prove')}</p><h2 class="hero-name">Tutte le prove fatte</h2>${bar}</div>`;
-  const current = planStatus(st, row).key === 'montata';
-  return `<div class="hero">
+  const current = planStatus(st, row, rows).key === 'montata';
+  return `<div class="hero">${pvAsk(ctx, rows, st)}
     <p class="eyebrow">${current ? 'Prova in corso' : 'Prossima prova'} · n° ${row.prio} · ${esc(pvPlan(ctx).windows[row.window] || row.window)}</p>
     <h2 class="hero-name">${esc(pvSetup(ctx, row))}</h2>
     <p class="muted">${pvKg(row.kg_piano)} · ${esc(row.goal || '')}</p>
@@ -94,20 +115,20 @@ function pvHero(ctx, rows, st) {
   </div>`;
 }
 
-function pvIncoming(ctx, st) {
-  const P = pvPlan(ctx), inc = P.incoming, b = P.budget;
+function pvIncoming(ctx, st, live) {
+  const P = pvPlan(ctx), inc = P.incoming;
   if (!inc) return '';
-  const got = orderReceived(st, inc.key);
-  const toBuy = Object.entries(b.to_buy || {});
-  const left = b.rows.filter((r) => r.stock_left > 0);
-  return `<section class="block"><div class="section-head"><h2>In arrivo</h2><span class="tag ${got ? 'ok' : 'est'}">${got ? 'arrivato, già in casa' : inc.status === 'ordinato' ? `ordinato, atteso il ${esc(itDate(inc.expected))}` : esc(inc.status || '')}</span></div>
+  const got = live.received;
+  const toBuy = Object.entries(live.toBuy), miss = Object.entries(live.missing), left = Object.entries(live.left);
+  const plural = (n, a, b) => (n === 1 ? a : b);
+  return `<section class="block"><div class="section-head"><h2>${got ? 'Ordine arrivato' : 'In arrivo'}</h2><span class="tag ${got ? 'ok' : 'est'}">${got ? 'già in casa' : inc.status === 'ordinato' ? `ordinato, atteso il ${esc(itDate(inc.expected))}` : esc(inc.status || '')}</span></div>
     <ul class="pv-bags">${inc.bags.map((x) => `<li><b>${esc(x.name)}</b>${x.n > 1 ? ` ×${x.n}` : ''}<br><span class="small">${x.main === x.cross ? `${esc(pvName(ctx, x.main))} in tutti e due i lati` : `${esc(pvName(ctx, x.main))} / ${esc(pvName(ctx, x.cross))}`}</span></li>`).join('')}</ul>
     <h3>${tip('bilancio', 'Bilancio delle mezze')}</h3>
-    <p>${b.cart_halves} mezze in arrivo, il piano ne usa ${b.cart_halves_used}${b.cart_halves_left ? `, ne avanzano ${b.cart_halves_left}` : ': non ne avanza nessuna'}.</p>
-    ${toBuy.length ? `<p class="callout warn small">Da procurarsi: ${toBuy.map(([id, q]) => `${esc(pvName(ctx, id))}, ${q.mezze} mezze (${q.matassine} ${q.matassine === 1 ? 'matassina' : 'matassine'})`).join('; ')}.</p>` : ''}
-    ${b.short.length ? `<p class="callout warn small">Mancano: ${b.short.map((x) => esc(pvIdsToNames(ctx, x))).join('; ')}.</p>` : ''}
-    ${left.length ? `<p class="small">Dopo il piano restano in casa: ${left.map((r) => `${esc(pvName(ctx, r.id))} ${r.stock_left} ${r.stock_left === 1 ? 'mezza' : 'mezze'}`).join(', ')}.</p>` : ''}
-    ${got ? '' : `<div class="actions"><button type="button" class="btn" id="pv-arrived">È arrivato: metti le ${b.cart_halves} mezze in casa</button></div>`}
+    <p>${got ? `Le ${live.cartTotal} mezze dell'ordine sono nelle corde in casa. ` : `${live.cartTotal} mezze in arrivo, il piano ne usa ${live.cartTotal - live.cartLeft}${live.cartLeft ? `, ne avanzano ${live.cartLeft}` : ': non ne avanza nessuna'}. `}Prove ancora da fare: ${live.todo}.</p>
+    ${toBuy.length ? `<p class="callout warn small">Da procurarsi: ${toBuy.map(([id, q]) => `${esc(pvName(ctx, id))}, ${q.mezze} ${plural(q.mezze, 'mezza', 'mezze')} (${q.matassine} ${plural(q.matassine, 'matassina', 'matassine')})`).join('; ')}.</p>` : ''}
+    ${miss.length ? `<p class="callout warn small">Mancano in casa: ${miss.map(([id, n]) => `${esc(pvName(ctx, id))}, ${n} ${plural(n, 'mezza', 'mezze')}`).join('; ')}.</p>` : ''}
+    ${left.length ? `<p class="small">Dopo il piano restano in casa: ${left.map(([id, n]) => `${esc(pvName(ctx, id))} ${n} ${plural(n, 'mezza', 'mezze')}`).join(', ')}.</p>` : ''}
+    ${got ? '' : `<div class="actions"><button type="button" class="btn" id="pv-arrived">È arrivato: metti le ${live.cartTotal} mezze in casa</button></div>`}
   </section>`;
 }
 
@@ -129,7 +150,7 @@ function pvFieldCard(ctx, t, fromFile) {
   const snap = fromFile ? t.snapback_8h : t.snapback_check_8h, notch = fromFile ? t.notching_8h : t.notching_8h;
   const hours = fromFile ? t.ore_giocabili : t.playability_hours;
   const guess = row ? row.ore_ipotesi : fromFile ? t.ore_ipotesi_piano : null;
-  const usage = t.plan ? planUsage(ctx.state(), t.plan) : null;
+  const usage = t.plan ? planUsage(ctx.state(), t.plan, new Date(), P.rows) : null;
   return `<li class="cand pv-card">
     <h3>${esc(mains === cross ? `${pvName(ctx, mains)}, full bed` : `${pvName(ctx, mains)} / ${pvName(ctx, cross)}`)} ${fromFile ? '<span class="tag">dal file</span>' : ''}${t.verdict ? ` <span class="tag ${t.verdict === 'liked' ? 'ok' : t.verdict === 'disliked' ? 'warn' : ''}">${esc(FIELD_VERDICT_WORD[t.verdict])}</span>` : ''}</h3>
     <p class="small muted">${t.date ? esc(itDate(t.date)) : 'senza data'} · ${pvKg(kg)}${row ? ` · prova n° ${row.prio}` : ''}${(fromFile ? t.temp_c : t.court_temp_c) !== undefined && (fromFile ? t.temp_c : t.court_temp_c) !== null ? ` · ${fmtN(fromFile ? t.temp_c : t.court_temp_c, 1)} °C` : ''}${t.surface ? ` · ${esc(t.surface)}` : ''}</p>
@@ -162,12 +183,13 @@ export function renderProve(ctx) {
   const st = ctx.state(), openIds = new Set([...el.querySelectorAll('details[open][data-pv-row]')].map((d) => d.dataset.pvRow));
   const groups = [];
   for (const r of P.rows) { const w = P.windows[r.window] || r.window; const g = groups.find((x) => x.w === w); if (g) g.rows.push(r); else groups.push({ w, rows: [r] }); }
+  const live = livePlan(st, P.rows, P.incoming);
   el.innerHTML = `${pvHero(ctx, P.rows, st)}
     <section class="block"><div class="section-head"><h2>${tip('piano', 'Il piano')}</h2><span class="muted small">${P.rows.filter((r) => r.kind === 'full').length} full bed · ${P.rows.filter((r) => r.kind === 'hybrid').length} ibridi</span></div>
-      ${groups.map((g) => `<h3 class="pv-w">${esc(g.w)}</h3><ul class="pv-list">${g.rows.map((r) => pvRowHtml(ctx, r, st, openIds.has(r.id))).join('')}</ul>`).join('')}
+      ${groups.map((g) => `<h3 class="pv-w">${esc(g.w)}</h3><ul class="pv-list">${g.rows.map((r) => pvRowHtml(ctx, r, st, openIds.has(r.id), live)).join('')}</ul>`).join('')}
       <p class="small muted">${mk(null)} misurata · ${mk('ricavata')} ricavata da altri dati · ${mk('modello')} ricavata dalla fisica</p>
     </section>
-    ${pvIncoming(ctx, st)}
+    ${pvIncoming(ctx, st, live)}
     ${pvFields(ctx, st)}
     <details class="block more"><summary>Regole del piano e panchina</summary>
       <ul class="why">${P.regole.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
@@ -208,7 +230,7 @@ function pvFeelHelp(P, k) { return String((P.feel_help || {})[k] || '').replace(
 function pvDefaults(ctx, planId) {
   const st = ctx.state(), row = planId ? pvRow(ctx, planId) : null;
   if (row) return { plan: row.id, setup_id: row.id, mains: row.main, cross: row.cross, tension_kg: [...row.kg_piano] };
-  const linked = planOfLife(st, st.equipped.since), lr = linked ? pvRow(ctx, linked) : null;
+  const linked = planOfLife(st, st.equipped.since, P_ROWS(ctx)), lr = linked ? pvRow(ctx, linked) : null;
   if (lr) return { plan: lr.id, setup_id: lr.id, mains: lr.main, cross: lr.cross, tension_kg: [...st.equipped.kg] };
   return { setup_id: `${st.equipped.id}-fb`, mains: st.equipped.id, cross: st.equipped.id, tension_kg: [...st.equipped.kg] };
 }
@@ -259,11 +281,13 @@ export function initProve(ctx) {
       ctx.toast('Scheda tolta.', () => ctx.update((s) => saveField(s, gone, known)));
       return;
     }
+    const lk = t.closest('[data-pv-link]');
+    if (lk) { const since = ctx.state().equipped.since, id = lk.dataset.pvLink === 'off' ? OFF_PLAN : lk.dataset.pvLink; ctx.update((s) => linkPlan(s, since, id)); return; }
     const sh = t.closest('[data-pv-show]'); if (sh) { const d = root.querySelector(`[data-pv-row="${CSS.escape(sh.dataset.pvShow)}"]`); if (d) { d.open = true; d.scrollIntoView({ block: 'start' }); d.querySelector('summary').focus(); } return; }
     if (t.closest('#pv-arrived')) {
       const inc = pvPlan(ctx).incoming, ep = ctx.epoch(), before = ctx.state();
       ctx.update((s) => receiveOrder(s, inc));
-      ctx.toast(`${pvPlan(ctx).budget.cart_halves} mezze aggiunte alle corde in casa.`, () => { if (ctx.epoch() === ep) ctx.update(() => before); });
+      ctx.toast(`${livePlan(before, pvPlan(ctx).rows, inc).cartTotal} mezze aggiunte alle corde in casa.`, () => { if (ctx.epoch() === ep) ctx.update(() => before); });
       return;
     }
     if (t.closest('#pv-export')) {

@@ -8,7 +8,10 @@ from pipeline.test_plan import budget, evaluate_plan, halves_of, incoming_halves
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 S = json.loads((ROOT / "data/strings.json").read_text(encoding="utf-8"))["strings"]
 PLAN = json.loads((ROOT / "data/test_plan.json").read_text(encoding="utf-8"))
-INV = json.loads((ROOT / "data/inventory.json").read_text(encoding="utf-8"))
+# Copia dell'inventario del 24/11 (ordine ancora «ordinato», Slap montata): i test del bilancio dell'ordine si leggono su questa;
+# data/inventory.json è sincronizzato con l'app (ordine arrivato) e ha i suoi test più sotto.
+INV = json.loads((ROOT / "tests/fixtures/inventory_ordinato_2026-11-24.json").read_text(encoding="utf-8"))
+LIVE = json.loads((ROOT / "data/inventory.json").read_text(encoding="utf-8"))
 
 
 def test_plan_file_is_valid():
@@ -97,3 +100,21 @@ def test_plan_lives_outside_strings_json_and_reaches_the_page():
     p = json.loads((ROOT / "data/plan_page.json").read_text(encoding="utf-8"))
     assert p["rows"] and not p["problems"]
     assert '"plan": {"rows"' in (ROOT / "dist/string-explorer.html").read_text(encoding="utf-8")
+
+
+def test_arrived_order_is_not_counted_twice_and_the_mounted_trial_takes_no_halves():
+    ordered = budget(PLAN, INV)
+    assert ordered["order_arrived"] is False and ordered["mounted_plan"] is None
+    live = budget(PLAN, LIVE)
+    assert live["order_arrived"] is True and live["mounted_plan"] == "full-o-toro-tour"  # montata O-Toro Tour 22/21: riga 1 già fatta
+    assert live["short"] == [] and live["zero_leftovers"] and live["cart_halves_left"] == 0
+    assert live["to_buy"] == {"head-lynx-tour-17": {"mezze": 3, "matassine": 2}}
+    assert all(r["cart"] == 0 and r["need_cart"] == 0 for r in live["rows"])  # niente doppio conteggio: tutto dalla scorta
+    tour = next(r for r in live["rows"] if r["id"] == "toroline-o-toro-tour-17")
+    assert tour["stock"] == 1 and tour["need_stock"] == 1  # le altre due mezze sono già nella corda montata
+
+
+def test_inventory_file_matches_what_the_app_holds_for_the_mounted_string():
+    assert LIVE["equipped"]["id"] == "toroline-o-toro-tour-17" and LIVE["equipped"]["kg"] == [22, 21]
+    ids = {x["id"] for x in LIVE["stock"]}
+    assert all(x in {r["id"] for r in S} for x in ids)

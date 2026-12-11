@@ -19,6 +19,51 @@ test('Prove: prossima prova, piano per finestre, numeri marcati, nessun valore r
   await ctx.close();
 });
 
+// Stato reale dell'utente: la O-Toro Tour 22/21 montata da «Oggi» (nessun collegamento), ordine già arrivato, scorta in «Oggi».
+const MOUNTED_TOUR = { 'banco-corde:state': JSON.stringify({ v: 2, equipped: { id: 'toroline-o-toro-tour-17', kg: [22, 21], since: '2026-12-01T19:48:40.027Z', hours0: 0 }, liked: [], disliked: [],
+  sessions: [{ ts: 's1', date: '2026-12-02', hours: 2.5, life: '2026-12-01T19:48:40.027Z' }, { ts: 's2', date: '2026-12-05', hours: 4, life: '2026-12-01T19:48:40.027Z' }],
+  stock: [{ id: 'toroline-o-toro-tour-17', size: 'mezza', n: 1 }, { id: 'toroline-o-toro-octa-16l', size: 'mezza', n: 3 }, { id: 'toroline-caviar-17l', size: 'mezza', n: 4 }],
+  prove: { links: {}, received: ['ordine-2026-12-15'] } }) };
+
+test('Prove sincronizzata con Oggi: la full bed montata da «Cambia corda» è riconosciuta, con ore e confronto con la montata vera', async () => {
+  const { page, ctx, errors } = await openPage({ hash: '#prove', storage: MOUNTED_TOUR });
+  await page.waitForSelector('#prove:not([hidden])');
+  const hero = await page.locator('#prove .hero').innerText();
+  assert.match(hero, /PROVA IN CORSO · N° 1/i);
+  assert.match(hero, /6,5 h in 2 uscite/);
+  assert.equal(await page.locator('#pv-ask').count(), 0); // niente domande: la deduzione basta
+  const row1 = page.locator('#prove [data-pv-row="full-o-toro-tour"]');
+  await row1.locator('summary').click();
+  assert.match(await row1.innerText(), /È la corda montata ora/);
+  assert.doesNotMatch(await row1.innerText(), /Rispetto alla[^.]*Slap/); // il confronto non è più con la Slap del file
+  const other = page.locator('#prove [data-pv-row="ib-heavy-balls"]');
+  await other.locator('summary').click();
+  assert.match(await other.innerText(), /Rispetto alla Toroline O-Toro Tour|Rispetto alla O-Toro Tour|In campo è simile alla/);
+  const txt = await page.locator('#prove').innerText();
+  assert.match(txt, /ORDINE ARRIVATO/i);
+  assert.match(txt, /Le 22 mezze dell'ordine sono nelle corde in casa/);
+  assert.doesNotMatch(txt, /È arrivato: metti/);
+  assert.doesNotMatch(txt, BAD);
+  await tab(page, 'oggi');
+  assert.match(await page.locator('#oggi').innerText(), /prova n° 1 del piano[\s\S]*6,5 h su 12–16 h previste/i);
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
+test('Prove: montata non in piano, ma con la corda di ibridi del piano → una domanda, «fuori piano» la spegne', async () => {
+  const st = JSON.parse(MOUNTED_TOUR['banco-corde:state']);
+  st.equipped = { id: 'toroline-o-toro-octa-16l', kg: [23, 22], since: '2026-12-03T10:00:00.000Z', hours0: 0 }; st.sessions = [];
+  const { page, ctx, errors } = await openPage({ hash: '#prove', storage: { 'banco-corde:state': JSON.stringify(st) } });
+  await page.waitForSelector('#prove:not([hidden])');
+  const ask = page.locator('#pv-ask');
+  assert.match(await ask.innerText(), /non è collegata a nessuna prova\. È una di queste\?/);
+  assert.ok(await ask.locator('[data-pv-link]:not([data-pv-link="off"])').count() >= 1);
+  await ask.locator('[data-pv-link="off"]').click();
+  await page.waitForFunction(() => !document.querySelector('#pv-ask'));
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
 test('Prove: montare un ibrido del piano collega le uscite alla prova (ore, durata) e toglie una mezza per lato', async () => {
   const { page, ctx, errors } = await openPage({ claude: FAKE_CLAUDE(), hash: '#prove' });
   await page.waitForSelector('#prove:not([hidden])');
@@ -85,6 +130,7 @@ test('Prove: scheda di campo con calo %, soglia e voti; si aggiorna, si toglie c
   await page.locator('#pvf-dt-12h').fill('31');
   await page.locator('#pvf-save').click();
   await page.waitForFunction(() => JSON.parse(localStorage.getItem(Object.keys(localStorage).find((k) => k.startsWith('fakedb:f-')))).dt_log['12h'] === 31);
+  await page.waitForTimeout(300); // lascia finire il salvataggio in corso: un reload a metà dà a volte ERR_ABORTED
   await page.reload();
   await page.waitForFunction(() => window.__bancoReady === true);
   await page.waitForSelector('#prove .pv-card [data-pv-del]');

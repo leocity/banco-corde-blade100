@@ -1,9 +1,9 @@
-# Banco Corde Blade 100 — dati per l'AI (2026-11-26)
+# Banco Corde Blade 100 — dati per l'AI (2026-12-11)
 
 Dati del Banco Corde per fare domande e simulazioni sugli ibridi (verticali + orizzontali) della Wilson Blade 100 v9 16×19. Rispondi solo con questi dati, cita i numeri e dichiara quando un valore è ricavato (est) o contestato (twf).
 
 **Racchetta:** Wilson Blade 100 v9 16×19. **Giocatore:** di club, tutto campo con rotazioni, swing sotto le 50 lbs, 4–5 ore a settimana.
-**Montata:** re-string-slap-17 a [22, 21] kg (dal 2026-10-31).
+**Montata:** toroline-o-toro-tour-17 a [22, 21] kg (dal 2026-12-01).
 
 ## Regole
 - **fonti:** Misure: TWU (in campo, 51 lb, swing veloce: rigidità lb/in, perdita di tensione %, spin potenziale), Racketpedia (rigidità a riposo kg/mm), Excel Ektelon dell'utente (allungamento e recupero a 50 lb in %, tl6, tl12, scorrimento 24 h). Solo dati di laboratorio; recensioni e forum non entrano in nessun calcolo. Niente prezzi.
@@ -26,15 +26,21 @@ Non gradite: solinco-confidential-soft-16, solinco-confidential-soft-17, solinco
 Tensioni di riferimento: Confidential 22/21 kg; O-Toro 23/22 kg.
 
 ## Scorta (corde in casa)
-- toroline-wasabi-x-blue-17: 3 × mezza (basta per una racchetta intera)
-- toroline-wasabi-green-17: 1 × mezza (solo ibrido)
+- toroline-wasabi-x-blue-17: 4 × mezza (basta per una racchetta intera)
+- toroline-wasabi-green-17: 2 × mezza (basta per una racchetta intera)
 - grapplesnake-tour-m8-17: 1 × matassina (basta per una racchetta intera)
 - solinco-confidential-17: 1 × matassina (basta per una racchetta intera)
 - solinco-mach-10-17: 1 × mezza (solo ibrido)
 - solinco-hyper-g-round-17: 1 × mezza (solo ibrido)
 - toroline-o-toro-17: 3 × mezza (basta per una racchetta intera)
-- toroline-o-toro-tour-17: 3 × mezza (basta per una racchetta intera)
-- toroline-o-toro-snap-16l: 2 × mezza (basta per una racchetta intera)
+- toroline-o-toro-tour-17: 1 × mezza (solo ibrido)
+- toroline-o-toro-snap-16l: 5 × mezza (basta per una racchetta intera)
+- toroline-a5-spin-17: 4 × mezza (basta per una racchetta intera)
+- toroline-o-toro-octa-16l: 3 × mezza (basta per una racchetta intera)
+- toroline-caviar-17l: 4 × mezza (basta per una racchetta intera)
+- toroline-o-toro-tour-1-20: 1 × mezza (solo ibrido)
+- toroline-a5-16l: 3 × mezza (basta per una racchetta intera)
+- toroline-a5-infrared-17: 2 × mezza (basta per una racchetta intera)
 - luxilon-eco-power-17: 1 × mezza (solo ibrido)
 
 ## Corde (tw k/l/s = rigidità lb/in, perdita %, spin; est = ricavato: valore, r dati | f fisica; hr = ruolo ibrido)
@@ -162,8 +168,8 @@ Tensioni di riferimento: Confidential 22/21 kg; O-Toro 23/22 kg.
 | grapplesnake-tour-m8-16 | 1.3 | OCT |  |  | k:220.5r s:8.2r l:34.3r |  |  |  | 22.0/21.0 |  |
 
 ## Ibridi valutati
-- **esempio-tour-otoro** toroline-o-toro-tour-17 + toroline-o-toro-17 a [23, 22] kg (da_provare): rigidità k51 189.0, appena montata 186.6 (intervallo [186.6, 197.1]), dopo il calo 155.3, Δ 50.9, affidabilità misurata; spin 8.4, geometria uniforme, tenuta sbilanciata (secondo TWU cede prima l'orizzontale (19 punti di perdita in più)); tensione consigliata [22.5, 21.5]. Spin: più spin (con valori ricavati) Tenuta della tensione: tiene di più (con valori ricavati)
-- **esempio-confidential-otoro** solinco-confidential-17 + toroline-o-toro-17 a [23, 22] kg (da_provare): rigidità k51 182.3, appena montata 180.0 (intervallo [180.0, 187.6]), dopo il calo 150.7, Δ 36.3, affidabilità ricavata; spin 7.6, geometria classica, tenuta sbilanciata (secondo TWU cede prima l'orizzontale (22 punti di perdita in più)); tensione consigliata [22.5, 21.5]. Tenuta della tensione: tiene di più (con valori ricavati)
+- **esempio-tour-otoro** toroline-o-toro-tour-17 + toroline-o-toro-17 a [23, 22] kg (da_provare): rigidità k51 189.0, appena montata 186.6 (intervallo [186.6, 197.1]), dopo il calo 155.3, Δ 50.9, affidabilità misurata; spin 8.4, geometria uniforme, tenuta sbilanciata (secondo TWU cede prima l'orizzontale (19 punti di perdita in più)); tensione consigliata [22.5, 21.5]. Appena montata: più morbida Dopo il calo di tensione: si ammorbidisce di più Lancio della palla: più alta Spin: più spin Tenuta della tensione: perde di più
+- **esempio-confidential-otoro** solinco-confidential-17 + toroline-o-toro-17 a [23, 22] kg (da_provare): rigidità k51 182.3, appena montata 180.0 (intervallo [180.0, 187.6]), dopo il calo 150.7, Δ 36.3, affidabilità ricavata; spin 7.6, geometria classica, tenuta sbilanciata (secondo TWU cede prima l'orizzontale (22 punti di perdita in più)); tensione consigliata [22.5, 21.5]. Appena montata: più morbida (con valori ricavati) Dopo il calo di tensione: si ammorbidisce di più (con valori ricavati) Lancio della palla: più alta (con valori ricavati) Tenuta della tensione: perde di più (con valori ricavati)
 
 ## Piano di prove (valutato con i dati del banco; ore = ipotesi del piano)
 | prio | prova | verticali / orizzontali | kg piano | kg calcolati | k51 | k a tensione | dopo il calo | spin | perdita % | dati | ore |
@@ -197,9 +203,9 @@ toroline-a5-16l ×3, toroline-a5-infrared-17 ×2, toroline-a5-spin-17 ×4, torol
 - re-string-slap-17-fb: disliked; kg [22.0, 21.0]; calo 24h None, ultimo None a None h; voti n.d.; snapback 8h None; intaglio 8h None; ore giocabili None; dichiarata dall'utente il 24/11/2026: troppo morbida e launchy dopo il calo iniziale. Nessuna misura DT registrata.
 
 ## Ibridi suggeriti dalla scorta
-- **simile alla montata:** solinco-confidential-17 + toroline-o-toro-17 [22, 21] kg (Tenuta della tensione: tiene di più (con valori ricavati)); luxilon-eco-power-17 + solinco-hyper-g-round-17 [22, 21] kg (Tenuta della tensione: tiene di più (con valori ricavati)); solinco-hyper-g-round-17 + toroline-o-toro-17 [22, 21] kg ()
-- **più morbida:** nessuna coppia
-- **più rigida:** grapplesnake-tour-m8-17 + toroline-o-toro-tour-17 [22, 21] kg (Appena montata: più rigida (con valori ricavati); Dopo il calo di tensione: resta più rigida (con valori ricavati); Lancio della palla: più bassa (con valori ricavati); Tenuta della tensione: tiene di più (con valori ricavati))
-- **palla più bassa:** toroline-o-toro-tour-17 + toroline-o-toro-snap-16l [22, 21] kg (Dopo il calo di tensione: resta più rigida (con valori ricavati); Lancio della palla: più bassa (con valori ricavati); Spin: meno spin (con valori ricavati); Tenuta della tensione: tiene di più (con valori ricavati)); grapplesnake-tour-m8-17 + solinco-confidential-17 [22, 21] kg (Dopo il calo di tensione: resta più rigida (con valori ricavati); Lancio della palla: più bassa (con valori ricavati); Tenuta della tensione: tiene di più (con valori ricavati)); toroline-o-toro-tour-17 + toroline-wasabi-green-17 [22, 21] kg (Dopo il calo di tensione: resta più rigida (con valori ricavati); Lancio della palla: più bassa (con valori ricavati); Spin: meno spin (con valori ricavati); Tenuta della tensione: tiene di più (con valori ricavati))
-- **tiene di più la tensione:** solinco-mach-10-17 + solinco-confidential-17 [22, 21] kg (Dopo il calo di tensione: resta più rigida (con valori ricavati); Lancio della palla: più bassa (con valori ricavati); Spin: meno spin (con valori ricavati); Tenuta della tensione: tiene di più (con valori ricavati)); toroline-o-toro-tour-17 + solinco-confidential-17 [22, 21] kg (Dopo il calo di tensione: resta più rigida (con valori ricavati); Lancio della palla: più bassa (con valori ricavati); Spin: meno spin (con valori ricavati); Tenuta della tensione: tiene di più (con valori ricavati)); luxilon-eco-power-17 + solinco-confidential-17 [22, 21] kg (Dopo il calo di tensione: resta più rigida (con valori ricavati); Lancio della palla: più bassa (con valori ricavati); Tenuta della tensione: tiene di più (con valori ricavati))
-- **più spin:** grapplesnake-tour-m8-17 + toroline-o-toro-17 [22, 21] kg (Spin: più spin (con valori ricavati)); luxilon-eco-power-17 + toroline-o-toro-17 [22, 21] kg (Spin: più spin (con valori ricavati)); toroline-o-toro-tour-17 + toroline-o-toro-17 [22, 21] kg (Spin: più spin (con valori ricavati); Tenuta della tensione: tiene di più (con valori ricavati))
+- **simile alla montata:** toroline-caviar-17l + toroline-o-toro-tour-17 [22, 21] kg (Tenuta della tensione: perde di più (con valori ricavati)); toroline-o-toro-tour-17 + grapplesnake-tour-m8-17 [22, 21] kg (Tenuta della tensione: perde di più); toroline-o-toro-tour-17 + solinco-hyper-g-round-17 [22, 21] kg ()
+- **più morbida:** solinco-hyper-g-round-17 + toroline-o-toro-17 [22, 21] kg (Appena montata: più morbida (con valori ricavati); Dopo il calo di tensione: si ammorbidisce di più (con valori ricavati); Lancio della palla: più alta (con valori ricavati); Tenuta della tensione: perde di più (con valori ricavati)); toroline-o-toro-octa-16l + toroline-o-toro-17 [22, 21] kg (Appena montata: più morbida (con valori ricavati); Dopo il calo di tensione: si ammorbidisce di più (con valori ricavati); Lancio della palla: più alta (con valori ricavati); Tenuta della tensione: perde di più (con valori ricavati)); toroline-o-toro-snap-16l + toroline-o-toro-17 [22, 21] kg (Appena montata: più morbida (con valori ricavati); Dopo il calo di tensione: si ammorbidisce di più (con valori ricavati); Lancio della palla: più alta (con valori ricavati); Tenuta della tensione: perde di più (con valori ricavati))
+- **più rigida:** nessuna coppia
+- **palla più bassa:** nessuna coppia
+- **tiene di più la tensione:** nessuna coppia
+- **più spin:** grapplesnake-tour-m8-17 + toroline-o-toro-17 [22, 21] kg (Appena montata: più morbida; Dopo il calo di tensione: si ammorbidisce di più; Lancio della palla: più alta; Spin: più spin; Tenuta della tensione: perde di più); luxilon-eco-power-17 + grapplesnake-tour-m8-17 [22, 21] kg (Dopo il calo di tensione: si ammorbidisce di più; Lancio della palla: più alta; Spin: più spin; Tenuta della tensione: perde di più); toroline-o-toro-tour-17 + toroline-o-toro-17 [22, 21] kg (Appena montata: più morbida; Dopo il calo di tensione: si ammorbidisce di più; Lancio della palla: più alta; Spin: più spin; Tenuta della tensione: perde di più)

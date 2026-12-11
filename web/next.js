@@ -136,7 +136,7 @@ export function suggestHybrids(state, ALL, goal, meta, limit = 3) {
   const buyOne = best(stock.flatMap((s) => catalog.filter((c) => !stock.includes(c)).flatMap((c) => [evalPair(s, c), evalPair(c, s)]))
     .filter((p) => p && !seen.has([p.V.id, p.O.id].sort().join('|'))));
   // senza corde in casa: coppie tra le corde con rigidità misurata da TWU (due mezze da comprare)
-  const measured = catalog.filter((r) => r.lab && r.lab.twu && r.lab.twu.stiffness != null);
+  const measured = catalog.filter((r) => r.lab && r.lab.twu && r.lab.twu.stiffness != null && !(r.twu_flag && r.twu_flag.untrusted));
   const buyBoth = stock.length ? [] : best(measured.flatMap((V) => measured.map((O) => evalPair(V, O))));
   return { fromStock, buyOne, buyBoth, refBed };
 }

@@ -65,11 +65,11 @@ def test_no_review_forum_or_note_text_and_cards_are_short():
 
 
 def test_inventory_profile_rules_and_hybrid_table_are_included():
-    assert X["racchetta"]["piatto"] == "16×19" and X["montata"]["id"] == "re-string-slap-17"
+    assert X["racchetta"]["piatto"] == "16×19" and X["montata"]["id"] == INV["equipped"]["id"]
     assert [i["id"] for i in X["inventario"]] == [s["id"] for s in INV["stock"]]
     wasabi = next(i for i in X["inventario"] if i["id"] == "toroline-wasabi-x-blue-17")
-    assert wasabi["size"] == "mezza" and wasabi["qta"] == 3 and wasabi["intera"] is True  # tre mezze: bastano per una racchetta
-    assert next(i for i in X["inventario"] if i["id"] == "toroline-wasabi-green-17")["intera"] is False  # una mezza sola
+    assert wasabi["size"] == "mezza" and wasabi["qta"] == 4 and wasabi["intera"] is True  # quattro mezze: bastano per una racchetta
+    assert next(i for i in X["inventario"] if i["id"] == "solinco-mach-10-17")["intera"] is False  # una mezza sola
     assert {"fonti", "tipi_di_valore", "twu_contestato", "letto", "scorta", "ibridi"} <= set(X["regole"])
     assert [h["id"] for h in X["ibridi"]["valutati"]] == [h["id"] for h in INP["hybrids"]]
     assert set(X["ibridi"]["suggeriti_dalla_scorta"]) == {"simile alla montata", "più morbida", "più rigida", "palla più bassa", "tiene di più la tensione", "più spin"}

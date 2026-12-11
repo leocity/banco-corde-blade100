@@ -45,15 +45,17 @@ export function adviceData(goal, st, ALL, meta) {
 export function planData(plan, st, BY_ID, all = false) {
   if (!plan || !plan.rows) return null;
   const nm = (id) => (BY_ID[id] ? fullName(BY_ID[id]) : id);
-  const one = (r) => { const s = planStatus(st, r), u = s.usage;
+  const eq = BY_ID[st.equipped.id];
+  const vsMounted = (r) => { const V = BY_ID[r.main], O = BY_ID[r.cross]; if (!eq || !V || !O) return null; return physSummary(compareBeds(bedOf(V, O, r.kg_piano), bedOf(eq, eq, st.equipped.kg)), eq.model); };
+  const one = (r) => { const s = planStatus(st, r, plan.rows), u = s.usage;
     return { n: r.prio, id: r.id, verticali: nm(r.main), orizzontali: nm(r.cross), kg_piano: r.kg_piano, kg_calcolati: r.kg_calcolati, obiettivo: r.goal, stato: s.word,
       ore_giocate: u.hours, uscite: u.sessions, giorni: u.days, ore_ipotesi_piano: r.ore_ipotesi,
-      rigidita_lbin: { a_51_lb: r.k51, appena_montata: r.k_now, dopo_il_calo: r.k_after, dati: r.affidabilita }, spin: r.spin, perdita_pct: r.loss, tenuta: r.tenuta, contro_la_slap: r.vs_montata,
+      rigidita_lbin: { a_51_lb: r.k51, appena_montata: r.k_now, dopo_il_calo: r.k_after, dati: r.affidabilita }, spin: r.spin, perdita_pct: r.loss, tenuta: r.tenuta, contro_la_montata: vsMounted(r),
       schede: (st.fieldTests || []).filter((t) => t.plan === r.id).map((t) => ({ data: t.date || null, calo_pct: dtSeries(t.dt_log).map((x) => `${x.key}: ${x.loss}%`), voti: t.feel_1_5 || {}, ore_giocabili: t.playability_hours ?? null, verdetto: t.verdict || null, nota: t.note || null })) }; };
-  const cur = planOfLife(st, st.equipped.since), next = nextPlanRow(st, plan.rows);
+  const cur = planOfLife(st, st.equipped.since, plan.rows), next = nextPlanRow(st, plan.rows);
   return all ? { prove: plan.rows.map(one), regole_del_piano_ipotesi: plan.regole, nota: 'schede e ore sono dati personali, separati dal laboratorio' }
     : { prova_in_corso: cur ? one(plan.rows.find((r) => r.id === cur) || next) : null, prossima: next && next.id !== cur ? one(next) : null,
-      fatte: plan.rows.filter((r) => planStatus(st, r).key === 'fatta').map((r) => `${r.prio}. ${nm(r.main)} / ${nm(r.cross)}`), totale: plan.rows.length };
+      fatte: plan.rows.filter((r) => planStatus(st, r, plan.rows).key === 'fatta').map((r) => `${r.prio}. ${nm(r.main)} / ${nm(r.cross)}`), totale: plan.rows.length };
 }
 
 // Riassunto sempre presente nel testo: basta da solo se la pagina non può usare gli strumenti.

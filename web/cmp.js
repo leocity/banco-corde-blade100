@@ -56,7 +56,9 @@ export function levelOf(key, a, b, meta = {}) {
 export function valueOf(rec, key, { withModel = true } = {}) {
   const l = rec && rec.lab;
   if (!l) return null;
-  const v = CMP_KEYS[key].get(l);
+  // TWU contestato (abbinamento sbagliato o dato smentito dal gioco): la scheda lo mostra ancora, ma nessun calcolo lo usa (come pipeline/hybrids.value_of)
+  const contested = key.startsWith('twu.') && !!(rec.twu_flag && rec.twu_flag.untrusted);
+  const v = contested ? undefined : CMP_KEYS[key].get(l);
   if (typeof v === 'number' && Number.isFinite(v)) return { v, est: null, margin: 0 };
   const e = l.est && l.est[key];
   if (e && typeof e.v === 'number' && (e.kind === 'ricavata' || (withModel && e.kind === 'modello'))) return { v: e.v, est: e.kind, margin: e.margin || 0, how: e.how, from: e.from };

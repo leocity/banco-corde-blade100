@@ -37,12 +37,7 @@
    "loss": 25.0,
    "geom": null,
    "tenuta": "bilanciata",
-   "vs_montata": [
-    "Appena montata: più rigida",
-    "Dopo il calo di tensione: resta più rigida",
-    "Lancio della palla: più bassa",
-    "Tenuta della tensione: tiene di più"
-   ],
+   "vs_montata": [],
    "avvisi": [],
    "loss_affidabilita": "misurata",
    "tenuta_nota": "",
@@ -90,11 +85,7 @@
    "geom": null,
    "tenuta": "bilanciata",
    "vs_montata": [
-    "Appena montata: più rigida",
-    "Dopo il calo di tensione: resta più rigida",
-    "Lancio della palla: più bassa",
-    "Spin: meno spin",
-    "Tenuta della tensione: tiene di più"
+    "Spin: meno spin"
    ],
    "avvisi": [],
    "loss_affidabilita": "misurata",
@@ -143,7 +134,10 @@
    "geom": null,
    "tenuta": "non valutabile",
    "vs_montata": [
-    "Spin: meno spin"
+    "Dopo il calo di tensione: si ammorbidisce di più",
+    "Lancio della palla: più alta",
+    "Spin: meno spin",
+    "Tenuta della tensione: perde di più"
    ],
    "avvisi": [],
    "loss_affidabilita": "dalla fisica",
@@ -192,7 +186,10 @@
    "geom": null,
    "tenuta": "non valutabile",
    "vs_montata": [
-    "Spin: meno spin"
+    "Dopo il calo di tensione: si ammorbidisce di più",
+    "Lancio della palla: più alta",
+    "Spin: meno spin",
+    "Tenuta della tensione: perde di più"
    ],
    "avvisi": [],
    "loss_affidabilita": "dalla fisica",
@@ -240,7 +237,11 @@
    "loss": 38.1,
    "geom": null,
    "tenuta": "bilanciata (solo Excel)",
-   "vs_montata": [],
+   "vs_montata": [
+    "Dopo il calo di tensione: si ammorbidisce di più",
+    "Lancio della palla: più alta",
+    "Tenuta della tensione: perde di più"
+   ],
    "avvisi": [],
    "loss_affidabilita": "dalla fisica",
    "tenuta_nota": "",
@@ -288,7 +289,10 @@
    "geom": "classica",
    "tenuta": "non valutabile",
    "vs_montata": [
-    "Spin: meno spin"
+    "Dopo il calo di tensione: si ammorbidisce di più",
+    "Lancio della palla: più alta",
+    "Spin: meno spin",
+    "Tenuta della tensione: perde di più"
    ],
    "avvisi": [
     "toroline-o-toro-snap-16l: dato TWU contestato (contestata), usati i valori senza TWU"
@@ -339,10 +343,8 @@
    "geom": "classica",
    "tenuta": "non valutabile",
    "vs_montata": [
-    "Dopo il calo di tensione: resta più rigida",
-    "Lancio della palla: più bassa",
     "Spin: meno spin",
-    "Tenuta della tensione: tiene di più"
+    "Tenuta della tensione: perde di più"
    ],
    "avvisi": [],
    "loss_affidabilita": "dalla fisica",
@@ -391,10 +393,8 @@
    "geom": "classica",
    "tenuta": "non valutabile",
    "vs_montata": [
-    "Dopo il calo di tensione: resta più rigida",
-    "Lancio della palla: più bassa",
     "Spin: meno spin",
-    "Tenuta della tensione: tiene di più"
+    "Tenuta della tensione: perde di più"
    ],
    "avvisi": [
     "toroline-o-toro-snap-16l: dato TWU contestato (contestata), usati i valori senza TWU"
@@ -445,10 +445,8 @@
    "geom": "classica",
    "tenuta": "non valutabile",
    "vs_montata": [
-    "Dopo il calo di tensione: resta più rigida",
-    "Lancio della palla: più bassa",
     "Spin: meno spin",
-    "Tenuta della tensione: tiene di più"
+    "Tenuta della tensione: perde di più"
    ],
    "avvisi": [
     "toroline-o-toro-snap-16l: dato TWU contestato (contestata), usati i valori senza TWU"
@@ -499,7 +497,10 @@
    "geom": "classica",
    "tenuta": "non valutabile",
    "vs_montata": [
-    "Spin: meno spin"
+    "Dopo il calo di tensione: si ammorbidisce di più",
+    "Lancio della palla: più alta",
+    "Spin: meno spin",
+    "Tenuta della tensione: perde di più"
    ],
    "avvisi": [],
    "loss_affidabilita": "dalla fisica",
@@ -548,7 +549,10 @@
    "geom": "classica",
    "tenuta": "sbilanciata (solo Excel)",
    "vs_montata": [
-    "Spin: meno spin"
+    "Dopo il calo di tensione: si ammorbidisce di più",
+    "Lancio della palla: più alta",
+    "Spin: meno spin",
+    "Tenuta della tensione: perde di più"
    ],
    "avvisi": [],
    "loss_affidabilita": "dalla fisica",
@@ -597,7 +601,10 @@
    "geom": null,
    "tenuta": "non valutabile",
    "vs_montata": [
-    "Spin: meno spin"
+    "Dopo il calo di tensione: si ammorbidisce di più",
+    "Lancio della palla: più alta",
+    "Spin: meno spin",
+    "Tenuta della tensione: perde di più"
    ],
    "avvisi": [],
    "loss_affidabilita": "dalla fisica",
@@ -646,7 +653,10 @@
    "geom": "classica",
    "tenuta": "non valutabile",
    "vs_montata": [
-    "Spin: meno spin"
+    "Dopo il calo di tensione: si ammorbidisce di più",
+    "Lancio della palla: più alta",
+    "Spin: meno spin",
+    "Tenuta della tensione: perde di più"
    ],
    "avvisi": [],
    "loss_affidabilita": "dalla fisica",
@@ -695,7 +705,10 @@
    "geom": null,
    "tenuta": "non valutabile",
    "vs_montata": [
-    "Spin: meno spin"
+    "Dopo il calo di tensione: si ammorbidisce di più",
+    "Lancio della palla: più alta",
+    "Spin: meno spin",
+    "Tenuta della tensione: perde di più"
    ],
    "avvisi": [],
    "loss_affidabilita": "dalla fisica",
@@ -744,9 +757,7 @@
    "geom": null,
    "tenuta": "bilanciata",
    "vs_montata": [
-    "Dopo il calo di tensione: resta più rigida",
-    "Lancio della palla: più bassa",
-    "Tenuta della tensione: tiene di più"
+    "Tenuta della tensione: perde di più"
    ],
    "avvisi": [],
    "loss_affidabilita": "misurata",
@@ -779,76 +790,6 @@
    },
    {
     "id": "toroline-a5-16l",
-    "stock": 0,
-    "cart": 3,
-    "need_stock": 0,
-    "need_cart": 3,
-    "to_buy": 0,
-    "stock_left": 0,
-    "cart_left": 0
-   },
-   {
-    "id": "toroline-a5-infrared-17",
-    "stock": 0,
-    "cart": 2,
-    "need_stock": 0,
-    "need_cart": 2,
-    "to_buy": 0,
-    "stock_left": 0,
-    "cart_left": 0
-   },
-   {
-    "id": "toroline-a5-spin-17",
-    "stock": 0,
-    "cart": 4,
-    "need_stock": 0,
-    "need_cart": 4,
-    "to_buy": 0,
-    "stock_left": 0,
-    "cart_left": 0
-   },
-   {
-    "id": "toroline-caviar-17l",
-    "stock": 0,
-    "cart": 4,
-    "need_stock": 0,
-    "need_cart": 4,
-    "to_buy": 0,
-    "stock_left": 0,
-    "cart_left": 0
-   },
-   {
-    "id": "toroline-o-toro-octa-16l",
-    "stock": 0,
-    "cart": 3,
-    "need_stock": 0,
-    "need_cart": 3,
-    "to_buy": 0,
-    "stock_left": 0,
-    "cart_left": 0
-   },
-   {
-    "id": "toroline-o-toro-snap-16l",
-    "stock": 2,
-    "cart": 3,
-    "need_stock": 0,
-    "need_cart": 3,
-    "to_buy": 0,
-    "stock_left": 2,
-    "cart_left": 0
-   },
-   {
-    "id": "toroline-o-toro-tour-1-20",
-    "stock": 0,
-    "cart": 1,
-    "need_stock": 0,
-    "need_cart": 1,
-    "to_buy": 0,
-    "stock_left": 0,
-    "cart_left": 0
-   },
-   {
-    "id": "toroline-o-toro-tour-17",
     "stock": 3,
     "cart": 0,
     "need_stock": 3,
@@ -858,21 +799,91 @@
     "cart_left": 0
    },
    {
-    "id": "toroline-wasabi-green-17",
+    "id": "toroline-a5-infrared-17",
+    "stock": 2,
+    "cart": 0,
+    "need_stock": 2,
+    "need_cart": 0,
+    "to_buy": 0,
+    "stock_left": 0,
+    "cart_left": 0
+   },
+   {
+    "id": "toroline-a5-spin-17",
+    "stock": 4,
+    "cart": 0,
+    "need_stock": 4,
+    "need_cart": 0,
+    "to_buy": 0,
+    "stock_left": 0,
+    "cart_left": 0
+   },
+   {
+    "id": "toroline-caviar-17l",
+    "stock": 4,
+    "cart": 0,
+    "need_stock": 4,
+    "need_cart": 0,
+    "to_buy": 0,
+    "stock_left": 0,
+    "cart_left": 0
+   },
+   {
+    "id": "toroline-o-toro-octa-16l",
+    "stock": 3,
+    "cart": 0,
+    "need_stock": 3,
+    "need_cart": 0,
+    "to_buy": 0,
+    "stock_left": 0,
+    "cart_left": 0
+   },
+   {
+    "id": "toroline-o-toro-snap-16l",
+    "stock": 5,
+    "cart": 0,
+    "need_stock": 3,
+    "need_cart": 0,
+    "to_buy": 0,
+    "stock_left": 2,
+    "cart_left": 0
+   },
+   {
+    "id": "toroline-o-toro-tour-1-20",
     "stock": 1,
-    "cart": 1,
-    "need_stock": 0,
-    "need_cart": 1,
+    "cart": 0,
+    "need_stock": 1,
+    "need_cart": 0,
+    "to_buy": 0,
+    "stock_left": 0,
+    "cart_left": 0
+   },
+   {
+    "id": "toroline-o-toro-tour-17",
+    "stock": 1,
+    "cart": 0,
+    "need_stock": 1,
+    "need_cart": 0,
+    "to_buy": 0,
+    "stock_left": 0,
+    "cart_left": 0
+   },
+   {
+    "id": "toroline-wasabi-green-17",
+    "stock": 2,
+    "cart": 0,
+    "need_stock": 1,
+    "need_cart": 0,
     "to_buy": 0,
     "stock_left": 1,
     "cart_left": 0
    },
    {
     "id": "toroline-wasabi-x-blue-17",
-    "stock": 3,
-    "cart": 1,
-    "need_stock": 0,
-    "need_cart": 1,
+    "stock": 4,
+    "cart": 0,
+    "need_stock": 1,
+    "need_cart": 0,
     "to_buy": 0,
     "stock_left": 3,
     "cart_left": 0
@@ -883,6 +894,8 @@
   "cart_halves_used": 22,
   "cart_halves_left": 0,
   "zero_leftovers": true,
+  "order_arrived": true,
+  "mounted_plan": "full-o-toro-tour",
   "to_buy": {
    "head-lynx-tour-17": {
     "mezze": 3,
@@ -933,16 +946,16 @@
  ],
  "regole_nota": "Le tre regole sono ipotesi dell'utente, non misure: il calcolo del progetto non le usa (la tensione consigliata viene dalle ancore e dalla rigidità, tetto ±2 kg). Si confrontano con le prove di campo.",
  "equipped": {
-  "id": "re-string-slap-17",
+  "id": "toroline-o-toro-tour-17",
   "kg": [
    22,
    21
   ],
-  "since": "2026-10-31"
+  "since": "2026-12-01"
  },
  "incoming": {
   "key": "ordine-2026-12-15",
-  "status": "ordinato",
+  "status": "arrivato",
   "expected": "2026-12-15",
   "bags": [
    {

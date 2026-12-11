@@ -95,7 +95,28 @@ export function sanitizeProve(p) {
   out.received = [...new Set((Array.isArray(p.received) ? p.received : []).filter(pf_isId))];
   return out;
 }
-export const planOfLife = (state, since) => ((state.prove || {}).links || {})[since] || null;
+// Collegamento esplicito (Monta questa prova, o la tua scelta) oppure dedotto: una full bed del piano con la stessa corda e le stesse
+// tensioni si riconosce da sola, anche se l'hai montata da «Oggi». Gli ibridi no: la corda montata è una sola, va chiesto (hybridCandidates).
+export const OFF_PLAN = 'fuori-piano';
+const pf_sameKg = (a, b) => Array.isArray(a) && Array.isArray(b) && Math.abs(a[0] - b[0]) < 0.05 && Math.abs(a[1] - b[1]) < 0.05;
+export function inferPlan(rows, id, kg) {
+  const m = (rows || []).filter((r) => r.kind === 'full' && r.main === id && r.cross === id && pf_sameKg(r.kg_piano, kg));
+  return m.length === 1 ? m[0].id : null;
+}
+const pf_lifeOf = (state, since) => (state.equipped.since === since ? state.equipped : (state.lives || []).find((l) => l.from === since) || null);
+export function planOfLife(state, since, rows = null) {
+  const link = ((state.prove || {}).links || {})[since];
+  if (link === OFF_PLAN) return null;
+  if (link) return link;
+  const l = rows ? pf_lifeOf(state, since) : null;
+  return l ? inferPlan(rows, l.id, l.kg) : null;
+}
+// La montata non ha nessuna prova (né collegata né dedotta) e il piano ha ibridi con questa corda in verticale: si chiede quale.
+export function hybridCandidates(state, rows) {
+  const since = state.equipped.since;
+  if (((state.prove || {}).links || {})[since] || planOfLife(state, since, rows)) return [];
+  return (rows || []).filter((r) => r.kind === 'hybrid' && r.main === state.equipped.id && planStatus(state, r, rows).key === 'dafare');
+}
 export function linkPlan(state, since, planId) {
   const p = sanitizeProve(state.prove);
   if (planId) p.links[since] = planId; else delete p.links[since];
@@ -105,16 +126,15 @@ const pf_lifeHours = (state, since) => (state.equipped.hours0 || 0) + state.sess
 const pf_days = (a, b) => Math.max(0, Math.round((Date.parse(b) - Date.parse(a)) / 86400000));
 
 // Ore, uscite e giorni di una prova (somma su tutte le volte che l'hai montata). `now` per i test.
-export function planUsage(state, planId, now = new Date()) {
-  const links = (state.prove || {}).links || {};
+export function planUsage(state, planId, now = new Date(), rows = null) {
   const out = { hours: 0, sessions: 0, days: 0, mounts: 0, current: false, ended: false, from: null, to: null };
   const add = (from, to, hours, sessions) => {
     out.hours += hours; out.sessions += sessions; out.days += pf_days(from, to); out.mounts += 1;
     if (!out.from || from < out.from) out.from = from;
     if (!out.to || to > out.to) out.to = to;
   };
-  for (const l of state.lives || []) if (links[l.from] === planId) { add(l.from, l.to, l.hours, state.sessions.filter((s) => s.life === l.from).length); out.ended = true; }
-  if (links[state.equipped.since] === planId) {
+  for (const l of state.lives || []) if (planOfLife(state, l.from, rows) === planId) { add(l.from, l.to, l.hours, state.sessions.filter((s) => s.life === l.from).length); out.ended = true; }
+  if (planOfLife(state, state.equipped.since, rows) === planId) {
     add(state.equipped.since, now.toISOString(), pf_lifeHours(state, state.equipped.since), state.sessions.filter((s) => s.life === state.equipped.since).length);
     out.current = true;
   }
@@ -132,16 +152,46 @@ export function hoursVsGuess(hours, guess, ended) {
 }
 
 // Stato di ogni prova: montata ora, fatta (montata e tolta, oppure scheda con verdetto), da fare.
-export function planStatus(state, row) {
-  const u = planUsage(state, row.id);
+export function planStatus(state, row, rows = null) {
+  const u = planUsage(state, row.id, new Date(), rows);
   const verdict = (state.fieldTests || []).find((t) => t.plan === row.id && t.verdict);
   if (u.current) return { key: 'montata', word: 'montata ora', cls: 'ok', usage: u };
   if (u.ended || verdict) return { key: 'fatta', word: 'fatta', cls: '', usage: u };
   return { key: 'dafare', word: 'da fare', cls: 'est', usage: u };
 }
 export function nextPlanRow(state, rows) {
-  const cur = rows.find((r) => planStatus(state, r).key === 'montata');
-  return cur || rows.find((r) => planStatus(state, r).key === 'dafare') || null;
+  const cur = rows.find((r) => planStatus(state, r, rows).key === 'montata');
+  return cur || rows.find((r) => planStatus(state, r, rows).key === 'dafare') || null;
+}
+
+// ---------- scorta vera contro piano ----------
+// Il piano si legge sulla scorta salvata (Oggi), non su un file: le prove già montate o fatte non contano più, le mezze dell'ordine
+// arrivato sono già nella scorta. Si assegna per ordine di prova (prima la 1): ogni lato di ogni prova da fare prende una mezza.
+const PF_HALF = { intera: 2, mezza: 1 };
+export function stockHalves(state) {
+  const out = {};
+  for (const x of state.stock || []) out[x.id] = (out[x.id] || 0) + (PF_HALF[x.size] || 0) * x.n;
+  return out;
+}
+export function livePlan(state, rows, order = null) {
+  const stock = stockHalves(state), received = !!order && orderReceived(state, order.key);
+  const cart = order && !received ? { ...(order.halves || {}) } : {};
+  const sides = {}, missing = {}, toBuy = {}, need = {};
+  const todo = rows.filter((r) => planStatus(state, r, rows).key === 'dafare').sort((a, b) => a.prio - b.prio);
+  for (const r of todo) {
+    sides[r.id] = [r.main, r.cross].map((id, i) => {
+      need[id] = (need[id] || 0) + 1;
+      if (r.from[i] === 'da_comprare') { toBuy[id] = (toBuy[id] || 0) + 1; return 'comprare'; }
+      if (r.from[i] === 'in_arrivo' && !received) { if (cart[id] > 0) { cart[id] -= 1; return 'arrivo'; } missing[id] = (missing[id] || 0) + 1; return 'manca'; }
+      if (stock[id] > 0) { stock[id] -= 1; return 'casa'; }
+      missing[id] = (missing[id] || 0) + 1; return 'manca';
+    });
+  }
+  const involved = new Set([...Object.keys(need), ...Object.keys((order && order.halves) || {})]);
+  const left = Object.fromEntries([...involved].filter((id) => stock[id] > 0).map((id) => [id, stock[id]]));
+  const buy = Object.fromEntries(Object.entries(toBuy).map(([id, n]) => [id, { mezze: n, matassine: Math.ceil(n / 2) }]));
+  const cartTotal = Object.values((order && order.halves) || {}).reduce((a, b) => a + b, 0);
+  return { sides, todo: todo.length, missing, toBuy: buy, left, received, cartTotal, cartLeft: Object.values(cart).reduce((a, b) => a + b, 0) };
 }
 
 // ---------- ordine in arrivo ----------

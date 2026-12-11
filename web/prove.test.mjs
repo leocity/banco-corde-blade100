@@ -80,3 +80,63 @@ test('schede e collegamenti viaggiano in documenti propri (f-*, x-prove) e torna
   const old = sanitizeState(joinState(d.core, d.sessions, d.lives, d.prefs, d.rates), DEFAULTS, KNOWN).state; // pagina v6.3
   assert.equal('fieldTests' in old, false);
 });
+
+// ---------- sincronia con Oggi e con la scorta vera ----------
+import { inferPlan, planOfLife as pOL, hybridCandidates, livePlan, stockHalves, OFF_PLAN } from './prove.js';
+const ROWS = [
+  { id: 'full-tour', prio: 1, kind: 'full', main: 'tour', cross: 'tour', kg_piano: [22, 21], from: ['casa', 'casa'] },
+  { id: 'full-snap', prio: 2, kind: 'full', main: 'snap', cross: 'snap', kg_piano: [22, 21], from: ['casa', 'casa'] },
+  { id: 'ib-snap-octa', prio: 3, kind: 'hybrid', main: 'snap', cross: 'octa', kg_piano: [22, 21], from: ['in_arrivo', 'in_arrivo'] },
+  { id: 'ib-snap-slap', prio: 4, kind: 'hybrid', main: 'snap', cross: 'slap', kg_piano: [22, 21], from: ['casa', 'da_comprare'] },
+];
+const mountedTour = () => changeString(base(), { id: 'tour', kg: [22, 21], date: '2026-11-05' });
+
+test('montata dedotta: full bed con stessa corda e tensioni si riconosce da sola, il collegamento esplicito prevale', () => {
+  assert.equal(inferPlan(ROWS, 'tour', [22, 21]), 'full-tour');
+  assert.equal(inferPlan(ROWS, 'tour', [23, 21]), null);
+  assert.equal(inferPlan(ROWS, 'octa', [22, 21]), null);
+  const s = mountedTour();
+  assert.equal(pOL(s, s.equipped.since, ROWS), 'full-tour');
+  assert.equal(pOL(s, s.equipped.since), null); // senza righe nessuna deduzione
+  assert.equal(planStatus(s, ROWS[0], ROWS).key, 'montata');
+  assert.equal(planStatus(s, ROWS[0]).key, 'dafare');
+  assert.equal(pOL(linkPlan(s, s.equipped.since, 'ib-snap-octa'), s.equipped.since, ROWS), 'ib-snap-octa');
+  assert.equal(pOL(linkPlan(s, s.equipped.since, OFF_PLAN), s.equipped.since, ROWS), null); // «fuori piano» spegne la deduzione
+});
+
+test('dopo aver tolto la prova dedotta resta «fatta»; la vita chiusa conserva ore e uscite', () => {
+  let s = mountedTour();
+  s = addSession(s, { date: '2026-11-06', hours: 2, feel: 4 });
+  s = changeString(s, { id: 'snap', kg: [22, 21], date: '2026-11-10' });
+  assert.equal(planStatus(s, ROWS[0], ROWS).key, 'fatta');
+  assert.equal(planUsage(s, 'full-tour', new Date('2026-11-12'), ROWS).hours, 2);
+});
+
+test('ibridi: la montata senza prova propone le righe con quella corda in verticale, mai a caso', () => {
+  let s = changeString(base(), { id: 'snap', kg: [24, 24], date: '2026-11-05' });
+  assert.deepEqual(hybridCandidates(s, ROWS).map((r) => r.id), ['ib-snap-octa', 'ib-snap-slap']); // tensioni diverse dalla full: nessuna deduzione
+  s = linkPlan(s, s.equipped.since, 'ib-snap-slap');
+  assert.deepEqual(hybridCandidates(s, ROWS), []);
+  assert.deepEqual(hybridCandidates(mountedTour(), ROWS), []); // dedotta: niente domanda
+});
+
+test('bilancio sulla scorta vera: intera = 2 mezze; l\'ordine arrivato non si conta due volte; la prova montata non prende mezze', () => {
+  let s = mountedTour();
+  s = { ...s, stock: [{ id: 'snap', size: 'intera', n: 1 }, { id: 'octa', size: 'mezza', n: 1 }, { id: 'tour', size: 'mezza', n: 1 }] };
+  assert.deepEqual(stockHalves(s), { snap: 2, octa: 1, tour: 1 });
+  const order = { key: 'ord-1', halves: { snap: 1, octa: 2 } };
+  let L = livePlan(s, ROWS, order);
+  assert.equal(L.sides['full-tour'], undefined); // già montata
+  assert.deepEqual(L.sides['full-snap'], ['casa', 'casa']); // la full bed prende due mezze
+  assert.deepEqual(L.sides['ib-snap-octa'], ['arrivo', 'arrivo']);
+  assert.deepEqual(L.sides['ib-snap-slap'], ['manca', 'comprare']);
+  assert.deepEqual(L.toBuy, { slap: { mezze: 1, matassine: 1 } });
+  assert.equal(L.cartTotal, 3);
+  assert.equal(L.cartLeft, 1);
+  const got = receiveOrder(s, order);
+  L = livePlan(got, ROWS, order);
+  assert.equal(L.received, true);
+  assert.deepEqual(L.sides['ib-snap-octa'], ['casa', 'casa']);
+  assert.deepEqual(L.missing, { snap: 1 }); // 3 mezze di Snap in casa, ne servono 4: la quarta manca
+  assert.equal(L.cartLeft, 0);
+});
