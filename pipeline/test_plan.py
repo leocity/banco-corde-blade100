@@ -145,7 +145,7 @@ def _kind_word(v):
     return KIND_WORD[v["est"]] if v else "mancante"
 
 
-WINDOWS = {"subito": "Subito", "prima_del_pacco": "Prima che arrivi il pacco", "pacco": "Quando arriva il pacco",
+WINDOWS = {"subito": "Subito", "prima_del_pacco": "Full bed con corde che hai", "pacco": "Full bed con le corde dell'ordine",
            "ibridi_a": "Ibridi", "ibridi_b": "Ibridi", "ibridi_c": "Ibridi", "ibridi_d": "Ibridi", "ibridi_e": "Ibridi",
            "bassa": "Priorità bassa", "ultima": "Per ultima", "panchina": "In panchina (già in casa)"}
 

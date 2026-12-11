@@ -193,7 +193,7 @@
    ]
   },
   {
-   "prio": 8,
+   "prio": 9,
    "id": "ib-lynx-snap",
    "window": "ibridi_c",
    "kind": "hybrid",
@@ -214,7 +214,7 @@
    ]
   },
   {
-   "prio": 9,
+   "prio": 10,
    "id": "ib-frizione",
    "window": "ibridi_d",
    "kind": "hybrid",
@@ -235,7 +235,7 @@
    ]
   },
   {
-   "prio": 10,
+   "prio": 11,
    "id": "ib-k-pipo",
    "window": "ibridi_e",
    "kind": "hybrid",
@@ -256,7 +256,7 @@
    ]
   },
   {
-   "prio": 11,
+   "prio": 12,
    "id": "full-a5-spin",
    "window": "bassa",
    "kind": "full",
@@ -277,7 +277,7 @@
    ]
   },
   {
-   "prio": 11,
+   "prio": 13,
    "id": "ib-fire-ice",
    "window": "bassa",
    "kind": "hybrid",
@@ -298,7 +298,7 @@
    ]
   },
   {
-   "prio": 12,
+   "prio": 14,
    "id": "full-a5-infrared-round",
    "window": "ultima",
    "kind": "full",
@@ -319,7 +319,7 @@
    ]
   },
   {
-   "prio": 13,
+   "prio": 15,
    "id": "full-m8",
    "window": "panchina",
    "kind": "full",

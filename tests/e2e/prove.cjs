@@ -50,6 +50,40 @@ test('Prove sincronizzata con Oggi: la full bed montata da «Cambia corda» è r
   await ctx.close();
 });
 
+test('Oggi: la prossima prova sta sotto la montata e un tocco apre il dialogo per montarla; scorta chiusa, pulsanti con bordo', async () => {
+  const { page, ctx, errors } = await openPage({ storage: MOUNTED_TOUR });
+  const box = page.locator('#oggi .nextplan');
+  const t = await box.innerText();
+  assert.match(t, /PROSSIMA PROVA · N° 2/i);
+  assert.match(t, /Head Lynx Tour 1,25, full bed/);
+  assert.match(t, /Chiudi questa e monta/);
+  assert.equal(await page.locator('#stock-box').evaluate((d) => d.open), false);
+  assert.match(await page.locator('#stock-box summary').innerText(), /In casa\s+\d+ mezze · \d+ corde/);
+  assert.notEqual(await page.locator('#kg-fix').evaluate((b) => getComputedStyle(b).borderTopColor), 'rgba(0, 0, 0, 0)'); // «Correggi» ha un bordo: si vede che è un pulsante
+  assert.ok((await page.locator('#quick-add').boundingBox()).y + 60 < 844); // «+ Uscita» resta in vista
+  await box.locator('[data-next-plan]').click();
+  await page.waitForSelector('#pick-dialog[open]');
+  assert.match(await page.locator('#pk-title').innerText(), /prova n° 2/);
+  assert.equal(await page.locator('#pk-kgv').inputValue(), '21,5');
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
+test('Prove: numeri di prova unici, ordine arrivato compatto, nessuna scheda tua → invito, scheda del file nascosta', async () => {
+  const { page, ctx, errors } = await openPage({ hash: '#prove', storage: MOUNTED_TOUR });
+  await page.waitForSelector('#prove:not([hidden])');
+  const nums = await page.locator('#prove .pv-n').allInnerTexts();
+  assert.equal(new Set(nums).size, nums.length, 'nessun numero ripetuto');
+  assert.deepEqual(nums.map(Number), nums.map((_, i) => i + 1));
+  assert.equal(await page.locator('#prove section.block details.more:has(.pv-bags)').evaluate((d) => d.open), false); // ordine arrivato: buste chiuse
+  const txt = await page.locator('#prove').innerText();
+  assert.match(txt, /Nessuna scheda tua/);
+  assert.doesNotMatch(txt, /Prima che arrivi il pacco|Quando arriva il pacco/);
+  assert.equal(await page.locator('#prove details.more:has-text("Schede dal file")').count(), 1);
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
 test('Corde tolte come doppioni: la mezza salvata come «Tour 1,20» diventa Tour 1,23 e la scorta del piano torna', async () => {
   const st = JSON.parse(MOUNTED_TOUR['banco-corde:state']);
   st.stock = [{ id: 'toroline-o-toro-tour-17', size: 'mezza', n: 1 }, { id: 'toroline-o-toro-tour-1-20', size: 'mezza', n: 1 }, { id: 'toroline-caviar-17', size: 'mezza', n: 1 }, { id: 'toroline-caviar-17l', size: 'mezza', n: 3 }];
@@ -137,6 +171,7 @@ test('Prove: scheda di campo con calo %, soglia e voti; si aggiorna, si toglie c
   const fid = Object.keys(docs).find((k) => k.startsWith('f-'));
   assert.equal(docs[fid].plan, 'full-o-toro-tour');
   assert.deepEqual(docs[fid].dt_log, { '0h': 40, '4h': 36, '8h': 33 });
+  await page.locator('#prove details.more > summary', { hasText: 'Fatte (1)' }).click(); // le prove fatte stanno in un gruppo chiuso
   assert.match(await page.locator('#prove [data-pv-row="full-o-toro-tour"] summary').innerText(), /fatta/);
   // aggiorna: aggiunge la 12 h
   await card.locator('[data-pv-edit]').click();

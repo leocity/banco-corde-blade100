@@ -56,6 +56,8 @@ test('Oggi: corde in casa, aggiunta e conto; cambio corda dalla scorta con verde
   await page.locator('#pk-list [data-pick="toroline-o-toro-17"]').click();
   await page.locator('#pick-dialog [data-size="mezza"]').click();
   await page.locator('#pk-ok').click();
+  assert.match(await page.locator('#stock-box summary').innerText(), /1 mezza · 1 corda/); // la scorta è chiusa: si legge il riepilogo
+  await page.locator('#stock-box summary').click();
   await page.locator('#oggi [data-stock-inc="toroline-o-toro-17"]').click();
   assert.deepEqual((await stateOf(page)).stock, [{ id: 'toroline-o-toro-17', size: 'mezza', n: 2 }]);
   await page.locator('#change-btn').click();

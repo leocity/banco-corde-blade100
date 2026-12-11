@@ -55,6 +55,8 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
+/* l'indirizzo #oggi (scheda attiva) è anche un frammento: senza margine il browser porta il pannello in cima e nasconde il titolo */
+.panel { scroll-margin-top: 80px; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.5 var(--font-body); }
 .wrap { max-width: 760px; margin: 0 auto; padding: 12px 16px calc(var(--nav-h) + 96px); }
 h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; margin: 0; text-wrap: balance; }
@@ -89,7 +91,11 @@ a { color: var(--court); }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .btn.big { font-size: 1.15rem; padding: 12px 18px; }
 .btn.sq { padding: 0; width: 44px; }
-.btn.ghost { border-color: transparent; background: none; color: var(--muted); }
+.btn.ghost { border-color: var(--line); background: none; color: var(--fg-2); }
+.btn.ghost.sq { border-color: transparent; color: var(--muted); }
+.nextplan { margin-top: 12px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.nextplan p { margin: 2px 0; }
+details.stockbox > summary { min-height: 52px; display: flex; align-items: center; gap: 8px 12px; flex-wrap: wrap; cursor: pointer; font-weight: 600; }
 .btn[disabled] { opacity: .6; }
 .btn.back { margin-bottom: 8px; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
@@ -264,3 +270,6 @@ details.pv-row > summary { flex-wrap: nowrap; align-items: center; gap: 12px; pa
 .pv-feel li { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px solid var(--line); padding: 4px 0; font-size: .95rem; }
 .pv-dtform { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 #field-dialog h3 { margin-top: 16px; }
+
+/* pulsanti dentro le frasi (Correggi, Scheda di campo): più bassi, per non andare a capo da soli */
+.hero p .btn { padding: 2px 12px; font-size: .9rem; margin-left: 4px; vertical-align: middle; }

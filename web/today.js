@@ -3,7 +3,7 @@ import { $, esc, NF, fullName, fmtN } from './format.js';
 import { addSession, rateSession, removeSession, restoreSession, addPastLife, setEquippedKg, equippedHours, changeString, updateDiary, applyVerdict, addStock, setStockCount, SESSION_TAGS, parseHours, SIZE_LABEL, canStringFull } from './state.js';
 import { setVerdict } from './diary.js';
 import { tip, nameBtn, specLine, hasMeasures, itDate } from './ui.js';
-import { linkPlan, useHybridHalves, planOfLife, planUsage } from './prove.js';
+import { linkPlan, useHybridHalves, planOfLife, planUsage, planStatus } from './prove.js';
 
 const QUICK_HOURS = 1.5;
 const FACES = ['', '😖', '🙁', '😐', '🙂', '😄'];
@@ -40,6 +40,7 @@ function rateRow(s) {
   </div>`;
 }
 
+let stockOpen = false; // la scorta si apre a richiesta: resta com'era ai ridisegni
 function stockHtml(st, BY_ID) {
   const items = (st.stock || []).filter((x) => BY_ID[x.id]);
   const rows = items.map((x) => {
@@ -50,8 +51,9 @@ function stockHtml(st, BY_ID) {
         <span class="n" aria-live="polite">${x.n}</span>
         <button type="button" class="btn sq" data-stock-inc="${esc(x.id)}" data-size="${esc(x.size)}" aria-label="Una in più">+</button></div></li>`;
   }).join('');
-  return `<div class="section-head"><h2>${tip('scorta', 'In casa')}</h2></div>
-    ${items.length ? `<ul class="stock">${rows}</ul>` : '<p class="muted">Nessuna corda in casa. Aggiungi le matassine e le mezze che hai: in «Prossima» le vedrai per prime.</p>'}
+  const halves = items.reduce((a, x) => a + x.n * (x.size === 'intera' ? 2 : 1), 0), kinds = new Set(items.map((x) => x.id)).size;
+  return `<details class="stockbox" id="stock-box"${stockOpen ? ' open' : ''}><summary><span>${tip('scorta', 'In casa')}</span><span class="muted small">${items.length ? `${halves} ${halves === 1 ? 'mezza' : 'mezze'} · ${kinds} ${kinds === 1 ? 'corda' : 'corde'}` : 'niente'}</span></summary>
+    ${items.length ? `<ul class="stock">${rows}</ul>` : '<p class="muted">Nessuna corda in casa. Aggiungi le matassine e le mezze che hai: in «Prossima» le vedrai per prime.</p>'}</details>
     <button type="button" class="btn" id="stock-add">+ Aggiungi una corda che hai</button>`;
 }
 
@@ -83,6 +85,7 @@ export function renderToday(ctx) {
       </div>
       ${rateRow(ss[0])}
     </div>
+    ${nextPlanBox(ctx, st)}
     <section class="block">${stockHtml(st, ctx.BY_ID)}</section>
     <section class="block">
       <div class="section-head"><h2>Uscite</h2></div>
@@ -92,6 +95,22 @@ export function renderToday(ctx) {
       ${lastLifeLine(st, ctx.BY_ID)}
       <div class="actions"><button type="button" class="btn" id="change-btn">Cambia corda</button><button type="button" class="btn" id="past-add">Aggiungi una corda finita prima</button></div>
     </section>`;
+}
+// La prossima prova da fare, subito sotto la montata: un tocco per chiudere questa e montare quella (stesso dialogo di «Prove»).
+function nextPlanBox(ctx, st) {
+  const rows = ctx.DATA.plan ? ctx.DATA.plan.rows : null;
+  if (!rows) return '';
+  const next = rows.find((r) => planStatus(st, r, rows).key === 'dafare');
+  if (!next) return '';
+  const cur = rows.find((r) => planStatus(st, r, rows).key === 'montata');
+  const u = cur ? planUsage(st, cur.id, new Date(), rows) : null;
+  const ready = cur && cur.ore_ipotesi && u.hours >= cur.ore_ipotesi[0];
+  const nm = (id) => (ctx.BY_ID[id] ? fullName(ctx.BY_ID[id]) : id);
+  const setup = next.kind === 'full' ? `${nm(next.main)}, full bed` : `${nm(next.main)} / ${nm(next.cross)}`;
+  return `<div class="nextplan"><p class="eyebrow">Prossima prova · n° ${next.prio}</p>
+    <p><b>${esc(setup)}</b> <span class="muted small">${NF(1).format(next.kg_piano[0])}/${NF(1).format(next.kg_piano[1])} kg</span></p>
+    ${ready ? `<p class="small"><span class="tag ok">ore dell'ipotesi raggiunte</span> ${hoursTxt(u.hours)} su ${cur.ore_ipotesi[0]}–${cur.ore_ipotesi[1]} h</p>` : ''}
+    <div class="actions"><button type="button" class="btn${ready ? ' primary' : ''}" data-next-plan="${esc(next.id)}">${cur ? 'Chiudi questa e monta' : 'Monta questa prova'}</button><button type="button" class="btn ghost" data-goto="prove">Il piano</button></div></div>`;
 }
 // La montata fa parte del piano di prove? Riga con l'ibrido (le orizzontali) e le ore contro l'ipotesi del piano.
 function planLine(ctx, st) {
@@ -185,8 +204,11 @@ function openPicker(ctx, { title, okLabel, mode, onOk, kg = null, note = null, n
 
 export function initToday(ctx) {
   const root = $('#oggi');
+  root.addEventListener('toggle', (e) => { if (e.target.id === 'stock-box') stockOpen = e.target.open; }, true);
   root.addEventListener('click', (e) => {
     const t = e.target;
+    const np = t.closest('[data-next-plan]');
+    if (np) { const row = ((ctx.DATA.plan || {}).rows || []).find((r) => r.id === np.dataset.nextPlan); if (row) ctx.mountPlan(row); return; }
     if (t.closest('#quick-add')) {
       const ts = `${Date.now()}-q`;
       ctx.update((s) => addSession(s, { date: todayIso(), hours: QUICK_HOURS, ts }));
