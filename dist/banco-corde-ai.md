@@ -172,21 +172,22 @@ Tensioni di riferimento: Confidential 22/21 kg; O-Toro 23/22 kg.
 | prio | prova | verticali / orizzontali | kg piano | kg calcolati | k51 | k a tensione | dopo il calo | spin | perdita % | dati | ore |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | full-o-toro-tour | toroline-o-toro-tour-17 / toroline-o-toro-tour-17 | 22.0/21.0 | 22.0/21.0 | 216.6 | 208.9 | 183.7 | 7.7 | 25.0 | misurata | 12-16 |
-| 2 | full-lynx-tour | head-lynx-tour-17 / head-lynx-tour-17 | 21.5/20.5 | 22.0/21.0 | 217.7 | 207.6 | 183.3 | 7.1 | 24.6 | misurata | 14-18 |
-| 3 | full-octa | toroline-o-toro-octa-16l / toroline-o-toro-octa-16l | 22.0/21.0 | 22.0/21.0 | 206.3 | 199.0 | 162.3 | 6.1 | 38.3 | dalla fisica | 12-15 |
-| 4 | full-a5-carbon | toroline-a5-16l / toroline-a5-16l | 21.5/20.5 | 22.0/21.0 | 201.8 | 192.4 | 156.5 | 6.2 | 39.3 | ricavata | 14-16 |
-| 5 | full-caviar | toroline-caviar-17l / toroline-caviar-17l | 22.0/21.0 | 22.0/21.0 | 207.3 | 199.9 | 163.2 | 7.5 | 38.1 | ricavata | 12-15 |
+| 2 | full-m8 | grapplesnake-tour-m8-17 / grapplesnake-tour-m8-17 | 22.5/21.5 | 22.0/21.0 | 210.3 | 205.1 | 170.8 | 8.2 | 34.3 | misurata |  |
+| 3 | ib-dreddy | toroline-o-toro-tour-17 / toroline-o-toro-snap-16l | 22.0/21.0 | 22.0/21.0 | 211.0 | 203.6 | 172.3 | 7.1 | 32.2 | dalla fisica | 12-15 |
+| 4 | ib-ontour | toroline-o-toro-tour-17 / toroline-a5-16l | 22.0/21.0 | 22.0/21.0 | 208.6 | 201.2 | 169.9 | 7.1 | 32.8 | ricavata | 11-14 |
+| 5 | full-octa | toroline-o-toro-octa-16l / toroline-o-toro-octa-16l | 22.0/21.0 | 22.0/21.0 | 206.3 | 199.0 | 162.3 | 6.1 | 38.3 | dalla fisica | 12-15 |
 | 6 | ib-heavy-balls | toroline-o-toro-octa-16l / toroline-o-toro-snap-16l | 22.0/21.0 | 22.0/21.0 | 206.3 | 199.0 | 162.3 | 6.1 | 38.3 | dalla fisica | 12-14 |
-| 7 | ib-ontour | toroline-o-toro-tour-17 / toroline-a5-16l | 22.0/21.0 | 22.0/21.0 | 208.6 | 201.2 | 169.9 | 7.1 | 32.8 | ricavata | 11-14 |
-| 8 | ib-dreddy | toroline-o-toro-tour-17 / toroline-o-toro-snap-16l | 22.0/21.0 | 22.0/21.0 | 211.0 | 203.6 | 172.3 | 7.1 | 32.2 | dalla fisica | 12-15 |
+| 7 | ib-tour-wasabi | toroline-o-toro-tour-17 / toroline-wasabi-x-blue-17 | 22.0/21.5 | 22.0/21.0 | 208.1 | 202.0 | 170.1 | 7.1 | 32.9 | dalla fisica |  |
+| 8 | full-lynx-tour | head-lynx-tour-17 / head-lynx-tour-17 | 21.5/20.5 | 22.0/21.0 | 217.7 | 207.6 | 183.3 | 7.1 | 24.6 | misurata | 14-18 |
 | 9 | ib-lynx-snap | head-lynx-tour-17 / toroline-o-toro-snap-16l | 21.5/20.5 | 22.0/21.0 | 211.5 | 201.8 | 171.3 | 6.7 | 32.0 | dalla fisica | 12-15 |
-| 10 | ib-frizione | toroline-a5-spin-17 / toroline-caviar-17l | 22.0/21.0 | 22.0/21.0 | 204.4 | 197.1 | 160.3 | 6.7 | 38.7 | dalla fisica | 8-10 |
-| 11 | ib-k-pipo | toroline-wasabi-green-17 / toroline-caviar-17l | 22.0/21.0 | 22.0/21.0 | 206.1 | 198.7 | 162.0 | 6.7 | 38.4 | ricavata | 9-11 |
-| 12 | full-a5-spin | toroline-a5-spin-17 / toroline-a5-spin-17 | 22.5/21.5 | 22.0/21.0 | 201.0 | 196.0 | 158.3 | 6.2 | 39.5 | dalla fisica | 6-8 |
-| 13 | ib-fire-ice | toroline-a5-spin-17 / toroline-wasabi-x-blue-17 | 22.5/22.0 | 22.0/21.0 | 201.0 | 197.2 | 159.0 | 6.2 | 39.5 | dalla fisica | 6-8 |
-| 14 | full-a5-infrared-round | toroline-a5-infrared-17 / toroline-a5-infrared-17 | 23.0/22.0 | 22.5/21.5 | 193.1 | 190.4 | 151.8 | 6.4 | 41.1 | dalla fisica | 6-8 |
-| 15 | full-m8 | grapplesnake-tour-m8-17 / grapplesnake-tour-m8-17 | 22.5/21.5 | 22.0/21.0 | 210.3 | 205.1 | 170.8 | 8.2 | 34.3 | misurata |  |
-Mezze in arrivo 22, usate 22, avanzate 0; da procurarsi: {'head-lynx-tour-17': {'mezze': 3, 'matassine': 2}}; mancanze: nessuna.
+| 10 | full-a5-carbon | toroline-a5-16l / toroline-a5-16l | 21.5/20.5 | 22.0/21.0 | 201.8 | 192.4 | 156.5 | 6.2 | 39.3 | ricavata | 14-16 |
+| 11 | full-caviar | toroline-caviar-17l / toroline-caviar-17l | 22.0/21.0 | 22.0/21.0 | 207.3 | 199.9 | 163.2 | 7.5 | 38.1 | ricavata | 12-15 |
+| 12 | ib-frizione | toroline-a5-spin-17 / toroline-caviar-17l | 22.0/21.0 | 22.0/21.0 | 204.4 | 197.1 | 160.3 | 6.7 | 38.7 | dalla fisica | 8-10 |
+| 13 | ib-k-pipo | toroline-wasabi-green-17 / toroline-caviar-17l | 22.0/21.0 | 22.0/21.0 | 206.1 | 198.7 | 162.0 | 6.7 | 38.4 | ricavata | 9-11 |
+| 14 | full-a5-spin | toroline-a5-spin-17 / toroline-a5-spin-17 | 22.5/21.5 | 22.0/21.0 | 201.0 | 196.0 | 158.3 | 6.2 | 39.5 | dalla fisica | 6-8 |
+| 15 | ib-fire-ice | toroline-a5-spin-17 / toroline-wasabi-x-blue-17 | 22.5/22.0 | 22.0/21.0 | 201.0 | 197.2 | 159.0 | 6.2 | 39.5 | dalla fisica | 6-8 |
+| 16 | full-a5-infrared-round | toroline-a5-infrared-17 / toroline-a5-infrared-17 | 23.0/22.0 | 22.5/21.5 | 193.1 | 190.4 | 151.8 | 6.4 | 41.1 | dalla fisica | 6-8 |
+Mezze in arrivo 22, usate 22, avanzate 0; da procurarsi: {'toroline-o-toro-tour-17': {'mezze': 1, 'matassine': 1}, 'head-lynx-tour-17': {'mezze': 3, 'matassine': 2}}; mancanze: nessuna.
 
 ## In arrivo (ordine, non scorta)
 toroline-a5-16l ×3, toroline-a5-infrared-17 ×2, toroline-a5-spin-17 ×4, toroline-caviar-17l ×4, toroline-o-toro-octa-16l ×3, toroline-o-toro-snap-16l ×3, toroline-o-toro-tour-17 ×1, toroline-wasabi-green-17 ×1, toroline-wasabi-x-blue-17 ×1

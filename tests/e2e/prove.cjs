@@ -54,7 +54,7 @@ test('Oggi: la prossima prova sta sotto la montata e un tocco apre il dialogo pe
   const { page, ctx, errors } = await openPage({ storage: MOUNTED_TOUR });
   const box = page.locator('#oggi .nextplan');
   const t = await box.innerText();
-  assert.match(t, /PROSSIMA PROVA · N° 3/i); // la n° 2 (Lynx) non è in casa: si salta alla prima pronta
+  assert.match(t, /PROSSIMA PROVA · N° 5/i); // M8, Tour/Snap e Tour/A5 non sono pronte (M8 e Snap non sono in questa scorta): si salta alla prima pronta
   assert.match(t, /O-Toro Octa 1,25, full bed/);
   assert.doesNotMatch(t, /Lynx/);
   assert.match(t, /Chiudi questa e monta/);
@@ -64,7 +64,7 @@ test('Oggi: la prossima prova sta sotto la montata e un tocco apre il dialogo pe
   assert.ok((await page.locator('#quick-add').boundingBox()).y + 60 < 844); // «+ Uscita» resta in vista
   await box.locator('[data-next-plan]').click();
   await page.waitForSelector('#pick-dialog[open]');
-  assert.match(await page.locator('#pk-title').innerText(), /prova n° 3/);
+  assert.match(await page.locator('#pk-title').innerText(), /prova n° 5/);
   assert.equal(await page.locator('#pk-kgv').inputValue(), '22,0');
   assert.deepEqual(errors, []);
   await ctx.close();
@@ -92,7 +92,7 @@ test('Corde tolte come doppioni: la mezza salvata come «Tour 1,20» diventa Tou
   await page.waitForSelector('#prove:not([hidden])');
   // la scorta non si legge in Prove: se la mezza fosse andata persa, la Tour (2 mezze per Dreddy e onTour) e la Caviar 17L (4) risulterebbero mancanti
   const miss = (await page.locator('#prove .callout.warn').allInnerTexts()).join(' ');
-  assert.doesNotMatch(miss, /O-Toro Tour 1,23, \d|Caviar 17L? 1,23, \d/);
+  assert.doesNotMatch(miss, /Mancano in casa:[^.]*(O-Toro Tour 1,23|Caviar 17L? 1,23)/); // la Tour da procurarsi (terza mezza per Tour/Wasabi X) è un'altra riga
   assert.doesNotMatch(await page.locator('#prove').innerText(), /Tour 1,20|O-Toro Tour 1,2\b/);
   assert.deepEqual(errors, []);
   await ctx.close();

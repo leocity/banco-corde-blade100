@@ -1,8 +1,8 @@
 {
- "_comment": "Piano di prove dell'utente (24/11/2026, riscritto con l'ordine Toroline confermato). Qui ci sono solo le scelte di setup, non le affermazioni di fisica del piano: i numeri li calcola pipeline/test_plan.py dai dati del progetto. Prezzi esclusi (regola del progetto). Gli id sono corde del banco: dove il piano usa un colore o un calibro diverso dal banco, vedi `alias`.",
+ "_comment": "Piano di prove dell'utente (24/11/2026, riscritto con l'ordine Toroline confermato). Qui ci sono solo le scelte di setup, non le affermazioni di fisica del piano: i numeri li calcola pipeline/test_plan.py dai dati del progetto. Prezzi esclusi (regola del progetto). Gli id sono corde del banco: dove il piano usa un colore o un calibro diverso dal banco, vedi `alias`. Ordine rivisto l'11/12/2026 con l'utente: prima le prove con dati misurati e le più vicine alla Tour montata; Tour/Wasabi X aggiunta.",
  "_schema": {
   "prio": "ordine di prova (1 = prima)",
-  "window": "quando farla: subito | prima_del_pacco | pacco | ibridi_a..e | bassa | ultima | panchina",
+  "window": "quando farla: subito | prossime (corde in casa) | da_comprare | pacco | ibridi_d | bassa | ultima | panchina | da_collocare",
   "kind": "full = stessa corda in verticali e orizzontali (2 mezze), hybrid = due corde (1 mezza + 1 mezza)",
   "main/cross": "id in data/strings.json; per un full sono uguali",
   "from": "[origine delle verticali, origine delle orizzontali]: casa (scorta), in_arrivo (carrello), da_comprare (non c'è ancora). Ogni metà usa una mezza della sua origine",
@@ -47,29 +47,67 @@
   },
   {
    "prio": 2,
-   "id": "full-lynx-tour",
-   "window": "prima_del_pacco",
+   "id": "full-m8",
+   "window": "prossime",
    "kind": "full",
-   "main": "head-lynx-tour-17",
-   "cross": "head-lynx-tour-17",
+   "main": "grapplesnake-tour-m8-17",
+   "cross": "grapplesnake-tour-m8-17",
    "from": [
-    "da_comprare",
-    "da_comprare"
+    "casa",
+    "casa"
    ],
    "kg_piano": [
-    21.5,
-    20.5
+    22.5,
+    21.5
    ],
-   "goal": "confronto 1 a 1 con la O-Toro Tour a rigidità e tenuta simili",
-   "ore_ipotesi": [
-    14,
-    18
-   ]
+   "goal": "full bed dalla matassina che hai già in casa; evitare M8 + Wasabi X (indicazione del piano)"
   },
   {
    "prio": 3,
+   "id": "ib-dreddy",
+   "window": "prossime",
+   "kind": "hybrid",
+   "main": "toroline-o-toro-tour-17",
+   "cross": "toroline-o-toro-snap-16l",
+   "from": [
+    "casa",
+    "in_arrivo"
+   ],
+   "kg_piano": [
+    22.0,
+    21.0
+   ],
+   "goal": "ammorbidire la Tour con la Snap in orizzontale",
+   "ore_ipotesi": [
+    12,
+    15
+   ]
+  },
+  {
+   "prio": 4,
+   "id": "ib-ontour",
+   "window": "prossime",
+   "kind": "hybrid",
+   "main": "toroline-o-toro-tour-17",
+   "cross": "toroline-a5-16l",
+   "from": [
+    "in_arrivo",
+    "in_arrivo"
+   ],
+   "kg_piano": [
+    22.0,
+    21.0
+   ],
+   "goal": "ibrido di precisione: orizzontale tonda 1,25 con verticale O-Toro Tour 1,23",
+   "ore_ipotesi": [
+    11,
+    14
+   ]
+  },
+  {
+   "prio": 5,
    "id": "full-octa",
-   "window": "pacco",
+   "window": "prossime",
    "kind": "full",
    "main": "toroline-o-toro-octa-16l",
    "cross": "toroline-o-toro-octa-16l",
@@ -88,7 +126,87 @@
    ]
   },
   {
-   "prio": 4,
+   "prio": 6,
+   "id": "ib-heavy-balls",
+   "window": "prossime",
+   "kind": "hybrid",
+   "main": "toroline-o-toro-octa-16l",
+   "cross": "toroline-o-toro-snap-16l",
+   "from": [
+    "in_arrivo",
+    "in_arrivo"
+   ],
+   "kg_piano": [
+    22.0,
+    21.0
+   ],
+   "goal": "ibrido di controllo: quanto la orizzontale tonda stabilizza rispetto al full Octa",
+   "ore_ipotesi": [
+    12,
+    14
+   ]
+  },
+  {
+   "prio": 7,
+   "id": "ib-tour-wasabi",
+   "window": "da_comprare",
+   "kind": "hybrid",
+   "main": "toroline-o-toro-tour-17",
+   "cross": "toroline-wasabi-x-blue-17",
+   "from": [
+    "da_comprare",
+    "casa"
+   ],
+   "kg_piano": [
+    22.0,
+    21.5
+   ],
+   "goal": "ibrido con la cross elastica: Wasabi X 1,23 in orizzontale sotto la Tour, differenziale −0,5 kg (regola del piano); serve una terza mezza di Tour"
+  },
+  {
+   "prio": 8,
+   "id": "full-lynx-tour",
+   "window": "da_comprare",
+   "kind": "full",
+   "main": "head-lynx-tour-17",
+   "cross": "head-lynx-tour-17",
+   "from": [
+    "da_comprare",
+    "da_comprare"
+   ],
+   "kg_piano": [
+    21.5,
+    20.5
+   ],
+   "goal": "confronto 1 a 1 con la O-Toro Tour a rigidità e tenuta simili",
+   "ore_ipotesi": [
+    14,
+    18
+   ]
+  },
+  {
+   "prio": 9,
+   "id": "ib-lynx-snap",
+   "window": "da_comprare",
+   "kind": "hybrid",
+   "main": "head-lynx-tour-17",
+   "cross": "toroline-o-toro-snap-16l",
+   "from": [
+    "da_comprare",
+    "in_arrivo"
+   ],
+   "kg_piano": [
+    21.5,
+    20.5
+   ],
+   "goal": "alternativa a Dreddy con la Lynx Tour (serve una terza mezza di Lynx, oltre alle due del full bed #2)",
+   "ore_ipotesi": [
+    12,
+    15
+   ]
+  },
+  {
+   "prio": 10,
    "id": "full-a5-carbon",
    "window": "pacco",
    "kind": "full",
@@ -109,7 +227,7 @@
    ]
   },
   {
-   "prio": 5,
+   "prio": 11,
    "id": "full-caviar",
    "window": "pacco",
    "kind": "full",
@@ -130,91 +248,7 @@
    ]
   },
   {
-   "prio": 6,
-   "id": "ib-heavy-balls",
-   "window": "ibridi_a",
-   "kind": "hybrid",
-   "main": "toroline-o-toro-octa-16l",
-   "cross": "toroline-o-toro-snap-16l",
-   "from": [
-    "in_arrivo",
-    "in_arrivo"
-   ],
-   "kg_piano": [
-    22.0,
-    21.0
-   ],
-   "goal": "ibrido di controllo: quanto la orizzontale tonda stabilizza rispetto al full Octa",
-   "ore_ipotesi": [
-    12,
-    14
-   ]
-  },
-  {
-   "prio": 7,
-   "id": "ib-ontour",
-   "window": "ibridi_b",
-   "kind": "hybrid",
-   "main": "toroline-o-toro-tour-17",
-   "cross": "toroline-a5-16l",
-   "from": [
-    "in_arrivo",
-    "in_arrivo"
-   ],
-   "kg_piano": [
-    22.0,
-    21.0
-   ],
-   "goal": "ibrido di precisione: orizzontale tonda 1,25 con verticale O-Toro Tour 1,23",
-   "ore_ipotesi": [
-    11,
-    14
-   ]
-  },
-  {
-   "prio": 8,
-   "id": "ib-dreddy",
-   "window": "ibridi_c",
-   "kind": "hybrid",
-   "main": "toroline-o-toro-tour-17",
-   "cross": "toroline-o-toro-snap-16l",
-   "from": [
-    "casa",
-    "in_arrivo"
-   ],
-   "kg_piano": [
-    22.0,
-    21.0
-   ],
-   "goal": "ammorbidire la Tour con la Snap in orizzontale",
-   "ore_ipotesi": [
-    12,
-    15
-   ]
-  },
-  {
-   "prio": 9,
-   "id": "ib-lynx-snap",
-   "window": "ibridi_c",
-   "kind": "hybrid",
-   "main": "head-lynx-tour-17",
-   "cross": "toroline-o-toro-snap-16l",
-   "from": [
-    "da_comprare",
-    "in_arrivo"
-   ],
-   "kg_piano": [
-    21.5,
-    20.5
-   ],
-   "goal": "alternativa a Dreddy con la Lynx Tour (serve una terza mezza di Lynx, oltre alle due del full bed #2)",
-   "ore_ipotesi": [
-    12,
-    15
-   ]
-  },
-  {
-   "prio": 10,
+   "prio": 12,
    "id": "ib-frizione",
    "window": "ibridi_d",
    "kind": "hybrid",
@@ -235,9 +269,9 @@
    ]
   },
   {
-   "prio": 11,
+   "prio": 13,
    "id": "ib-k-pipo",
-   "window": "ibridi_e",
+   "window": "ibridi_d",
    "kind": "hybrid",
    "main": "toroline-wasabi-green-17",
    "cross": "toroline-caviar-17l",
@@ -256,7 +290,7 @@
    ]
   },
   {
-   "prio": 12,
+   "prio": 14,
    "id": "full-a5-spin",
    "window": "bassa",
    "kind": "full",
@@ -277,7 +311,7 @@
    ]
   },
   {
-   "prio": 13,
+   "prio": 15,
    "id": "ib-fire-ice",
    "window": "bassa",
    "kind": "hybrid",
@@ -298,7 +332,7 @@
    ]
   },
   {
-   "prio": 14,
+   "prio": 16,
    "id": "full-a5-infrared-round",
    "window": "ultima",
    "kind": "full",
@@ -317,23 +351,6 @@
     6,
     8
    ]
-  },
-  {
-   "prio": 15,
-   "id": "full-m8",
-   "window": "da_collocare",
-   "kind": "full",
-   "main": "grapplesnake-tour-m8-17",
-   "cross": "grapplesnake-tour-m8-17",
-   "from": [
-    "casa",
-    "casa"
-   ],
-   "kg_piano": [
-    22.5,
-    21.5
-   ],
-   "goal": "full bed dalla matassina che hai già in casa; evitare M8 + Wasabi X (indicazione del piano)"
   }
  ],
  "panchina": [

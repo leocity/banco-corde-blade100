@@ -49,57 +49,156 @@
   },
   {
    "prio": 2,
-   "id": "full-lynx-tour",
-   "window": "prima_del_pacco",
+   "id": "full-m8",
+   "window": "prossime",
    "kind": "full",
-   "main": "head-lynx-tour-17",
-   "cross": "head-lynx-tour-17",
+   "main": "grapplesnake-tour-m8-17",
+   "cross": "grapplesnake-tour-m8-17",
    "from": [
-    "da_comprare",
-    "da_comprare"
+    "casa",
+    "casa"
    ],
-   "goal": "confronto 1 a 1 con la O-Toro Tour a rigidità e tenuta simili",
+   "goal": "full bed dalla matassina che hai già in casa; evitare M8 + Wasabi X (indicazione del piano)",
    "kg_piano": [
-    21.5,
-    20.5
+    22.5,
+    21.5
    ],
    "kg_calcolati": [
     22.0,
     21.0
    ],
    "kg_scarto": [
-    -0.5,
-    -0.5
+    0.5,
+    0.5
    ],
-   "k51": 217.7,
-   "k_now": 207.6,
-   "k_after": 183.3,
+   "k51": 210.3,
+   "k_now": 205.1,
+   "k_after": 170.8,
    "range_k_now": [
-    207.6,
-    208.5
+    205.1,
+    206.0
    ],
    "affidabilita": "misurata",
-   "spin": 7.1,
+   "spin": 8.2,
    "spin_affidabilita": "misurata",
-   "loss": 24.6,
+   "loss": 34.3,
    "geom": null,
    "tenuta": "bilanciata",
    "vs_montata": [
-    "Spin: meno spin"
+    "Tenuta della tensione: perde di più"
    ],
    "avvisi": [],
    "loss_affidabilita": "misurata",
    "tenuta_nota": "",
    "kg_nota": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido",
-   "ore_ipotesi": [
-    14,
-    18
-   ]
+   "ore_ipotesi": null
   },
   {
    "prio": 3,
+   "id": "ib-dreddy",
+   "window": "prossime",
+   "kind": "hybrid",
+   "main": "toroline-o-toro-tour-17",
+   "cross": "toroline-o-toro-snap-16l",
+   "from": [
+    "casa",
+    "in_arrivo"
+   ],
+   "goal": "ammorbidire la Tour con la Snap in orizzontale",
+   "kg_piano": [
+    22.0,
+    21.0
+   ],
+   "kg_calcolati": [
+    22.0,
+    21.0
+   ],
+   "kg_scarto": [
+    0.0,
+    0.0
+   ],
+   "k51": 211.0,
+   "k_now": 203.6,
+   "k_after": 172.3,
+   "range_k_now": [
+    203.6,
+    206.4
+   ],
+   "affidabilita": "dalla fisica",
+   "spin": 7.1,
+   "spin_affidabilita": "dalla fisica",
+   "loss": 32.2,
+   "geom": "classica",
+   "tenuta": "non valutabile",
+   "vs_montata": [
+    "Spin: meno spin",
+    "Tenuta della tensione: perde di più"
+   ],
+   "avvisi": [
+    "toroline-o-toro-snap-16l: dato TWU contestato (contestata), usati i valori senza TWU"
+   ],
+   "loss_affidabilita": "dalla fisica",
+   "tenuta_nota": "nessuna misura di tenuta in comune",
+   "kg_nota": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido",
+   "ore_ipotesi": [
+    12,
+    15
+   ]
+  },
+  {
+   "prio": 4,
+   "id": "ib-ontour",
+   "window": "prossime",
+   "kind": "hybrid",
+   "main": "toroline-o-toro-tour-17",
+   "cross": "toroline-a5-16l",
+   "from": [
+    "in_arrivo",
+    "in_arrivo"
+   ],
+   "goal": "ibrido di precisione: orizzontale tonda 1,25 con verticale O-Toro Tour 1,23",
+   "kg_piano": [
+    22.0,
+    21.0
+   ],
+   "kg_calcolati": [
+    22.0,
+    21.0
+   ],
+   "kg_scarto": [
+    0.0,
+    0.0
+   ],
+   "k51": 208.6,
+   "k_now": 201.2,
+   "k_after": 169.9,
+   "range_k_now": [
+    201.2,
+    204.9
+   ],
+   "affidabilita": "ricavata",
+   "spin": 7.1,
+   "spin_affidabilita": "dalla fisica",
+   "loss": 32.8,
+   "geom": "classica",
+   "tenuta": "non valutabile",
+   "vs_montata": [
+    "Spin: meno spin",
+    "Tenuta della tensione: perde di più"
+   ],
+   "avvisi": [],
+   "loss_affidabilita": "dalla fisica",
+   "tenuta_nota": "nessuna misura di tenuta in comune",
+   "kg_nota": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido",
+   "ore_ipotesi": [
+    11,
+    14
+   ]
+  },
+  {
+   "prio": 5,
    "id": "full-octa",
-   "window": "pacco",
+   "window": "prossime",
    "kind": "full",
    "main": "toroline-o-toro-octa-16l",
    "cross": "toroline-o-toro-octa-16l",
@@ -149,112 +248,9 @@
    ]
   },
   {
-   "prio": 4,
-   "id": "full-a5-carbon",
-   "window": "pacco",
-   "kind": "full",
-   "main": "toroline-a5-16l",
-   "cross": "toroline-a5-16l",
-   "from": [
-    "in_arrivo",
-    "in_arrivo"
-   ],
-   "goal": "la tonda secca da sola, prima di valutarla come orizzontale",
-   "kg_piano": [
-    21.5,
-    20.5
-   ],
-   "kg_calcolati": [
-    22.0,
-    21.0
-   ],
-   "kg_scarto": [
-    -0.5,
-    -0.5
-   ],
-   "k51": 201.8,
-   "k_now": 192.4,
-   "k_after": 156.5,
-   "range_k_now": [
-    192.4,
-    193.3
-   ],
-   "affidabilita": "ricavata",
-   "spin": 6.2,
-   "spin_affidabilita": "dalla fisica",
-   "loss": 39.3,
-   "geom": null,
-   "tenuta": "non valutabile",
-   "vs_montata": [
-    "Dopo il calo di tensione: si ammorbidisce di più",
-    "Lancio della palla: più alta",
-    "Spin: meno spin",
-    "Tenuta della tensione: perde di più"
-   ],
-   "avvisi": [],
-   "loss_affidabilita": "dalla fisica",
-   "tenuta_nota": "nessuna misura di tenuta in comune",
-   "kg_nota": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido",
-   "ore_ipotesi": [
-    14,
-    16
-   ]
-  },
-  {
-   "prio": 5,
-   "id": "full-caviar",
-   "window": "pacco",
-   "kind": "full",
-   "main": "toroline-caviar-17l",
-   "cross": "toroline-caviar-17l",
-   "from": [
-    "in_arrivo",
-    "in_arrivo"
-   ],
-   "goal": "controllo puro vicino alla Confidential",
-   "kg_piano": [
-    22.0,
-    21.0
-   ],
-   "kg_calcolati": [
-    22.0,
-    21.0
-   ],
-   "kg_scarto": [
-    0.0,
-    0.0
-   ],
-   "k51": 207.3,
-   "k_now": 199.9,
-   "k_after": 163.2,
-   "range_k_now": [
-    199.9,
-    200.8
-   ],
-   "affidabilita": "ricavata",
-   "spin": 7.5,
-   "spin_affidabilita": "dalla fisica",
-   "loss": 38.1,
-   "geom": null,
-   "tenuta": "bilanciata (solo Excel)",
-   "vs_montata": [
-    "Dopo il calo di tensione: si ammorbidisce di più",
-    "Lancio della palla: più alta",
-    "Tenuta della tensione: perde di più"
-   ],
-   "avvisi": [],
-   "loss_affidabilita": "dalla fisica",
-   "tenuta_nota": "",
-   "kg_nota": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido",
-   "ore_ipotesi": [
-    12,
-    15
-   ]
-  },
-  {
    "prio": 6,
    "id": "ib-heavy-balls",
-   "window": "ibridi_a",
+   "window": "prossime",
    "kind": "hybrid",
    "main": "toroline-o-toro-octa-16l",
    "cross": "toroline-o-toro-snap-16l",
@@ -307,19 +303,19 @@
   },
   {
    "prio": 7,
-   "id": "ib-ontour",
-   "window": "ibridi_b",
+   "id": "ib-tour-wasabi",
+   "window": "da_comprare",
    "kind": "hybrid",
    "main": "toroline-o-toro-tour-17",
-   "cross": "toroline-a5-16l",
+   "cross": "toroline-wasabi-x-blue-17",
    "from": [
-    "in_arrivo",
-    "in_arrivo"
+    "da_comprare",
+    "casa"
    ],
-   "goal": "ibrido di precisione: orizzontale tonda 1,25 con verticale O-Toro Tour 1,23",
+   "goal": "ibrido con la cross elastica: Wasabi X 1,23 in orizzontale sotto la Tour, differenziale −0,5 kg (regola del piano); serve una terza mezza di Tour",
    "kg_piano": [
     22.0,
-    21.0
+    21.5
    ],
    "kg_calcolati": [
     22.0,
@@ -327,19 +323,19 @@
    ],
    "kg_scarto": [
     0.0,
-    0.0
+    0.5
    ],
-   "k51": 208.6,
-   "k_now": 201.2,
-   "k_after": 169.9,
+   "k51": 208.1,
+   "k_now": 202.0,
+   "k_after": 170.1,
    "range_k_now": [
-    201.2,
-    204.9
+    202.0,
+    205.4
    ],
-   "affidabilita": "ricavata",
+   "affidabilita": "dalla fisica",
    "spin": 7.1,
    "spin_affidabilita": "dalla fisica",
-   "loss": 32.8,
+   "loss": 32.9,
    "geom": "classica",
    "tenuta": "non valutabile",
    "vs_montata": [
@@ -350,67 +346,61 @@
    "loss_affidabilita": "dalla fisica",
    "tenuta_nota": "nessuna misura di tenuta in comune",
    "kg_nota": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido",
-   "ore_ipotesi": [
-    11,
-    14
-   ]
+   "ore_ipotesi": null
   },
   {
    "prio": 8,
-   "id": "ib-dreddy",
-   "window": "ibridi_c",
-   "kind": "hybrid",
-   "main": "toroline-o-toro-tour-17",
-   "cross": "toroline-o-toro-snap-16l",
+   "id": "full-lynx-tour",
+   "window": "da_comprare",
+   "kind": "full",
+   "main": "head-lynx-tour-17",
+   "cross": "head-lynx-tour-17",
    "from": [
-    "casa",
-    "in_arrivo"
+    "da_comprare",
+    "da_comprare"
    ],
-   "goal": "ammorbidire la Tour con la Snap in orizzontale",
+   "goal": "confronto 1 a 1 con la O-Toro Tour a rigidità e tenuta simili",
    "kg_piano": [
-    22.0,
-    21.0
+    21.5,
+    20.5
    ],
    "kg_calcolati": [
     22.0,
     21.0
    ],
    "kg_scarto": [
-    0.0,
-    0.0
+    -0.5,
+    -0.5
    ],
-   "k51": 211.0,
-   "k_now": 203.6,
-   "k_after": 172.3,
+   "k51": 217.7,
+   "k_now": 207.6,
+   "k_after": 183.3,
    "range_k_now": [
-    203.6,
-    206.4
+    207.6,
+    208.5
    ],
-   "affidabilita": "dalla fisica",
+   "affidabilita": "misurata",
    "spin": 7.1,
-   "spin_affidabilita": "dalla fisica",
-   "loss": 32.2,
-   "geom": "classica",
-   "tenuta": "non valutabile",
+   "spin_affidabilita": "misurata",
+   "loss": 24.6,
+   "geom": null,
+   "tenuta": "bilanciata",
    "vs_montata": [
-    "Spin: meno spin",
-    "Tenuta della tensione: perde di più"
+    "Spin: meno spin"
    ],
-   "avvisi": [
-    "toroline-o-toro-snap-16l: dato TWU contestato (contestata), usati i valori senza TWU"
-   ],
-   "loss_affidabilita": "dalla fisica",
-   "tenuta_nota": "nessuna misura di tenuta in comune",
+   "avvisi": [],
+   "loss_affidabilita": "misurata",
+   "tenuta_nota": "",
    "kg_nota": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido",
    "ore_ipotesi": [
-    12,
-    15
+    14,
+    18
    ]
   },
   {
    "prio": 9,
    "id": "ib-lynx-snap",
-   "window": "ibridi_c",
+   "window": "da_comprare",
    "kind": "hybrid",
    "main": "head-lynx-tour-17",
    "cross": "toroline-o-toro-snap-16l",
@@ -461,6 +451,109 @@
   },
   {
    "prio": 10,
+   "id": "full-a5-carbon",
+   "window": "pacco",
+   "kind": "full",
+   "main": "toroline-a5-16l",
+   "cross": "toroline-a5-16l",
+   "from": [
+    "in_arrivo",
+    "in_arrivo"
+   ],
+   "goal": "la tonda secca da sola, prima di valutarla come orizzontale",
+   "kg_piano": [
+    21.5,
+    20.5
+   ],
+   "kg_calcolati": [
+    22.0,
+    21.0
+   ],
+   "kg_scarto": [
+    -0.5,
+    -0.5
+   ],
+   "k51": 201.8,
+   "k_now": 192.4,
+   "k_after": 156.5,
+   "range_k_now": [
+    192.4,
+    193.3
+   ],
+   "affidabilita": "ricavata",
+   "spin": 6.2,
+   "spin_affidabilita": "dalla fisica",
+   "loss": 39.3,
+   "geom": null,
+   "tenuta": "non valutabile",
+   "vs_montata": [
+    "Dopo il calo di tensione: si ammorbidisce di più",
+    "Lancio della palla: più alta",
+    "Spin: meno spin",
+    "Tenuta della tensione: perde di più"
+   ],
+   "avvisi": [],
+   "loss_affidabilita": "dalla fisica",
+   "tenuta_nota": "nessuna misura di tenuta in comune",
+   "kg_nota": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido",
+   "ore_ipotesi": [
+    14,
+    16
+   ]
+  },
+  {
+   "prio": 11,
+   "id": "full-caviar",
+   "window": "pacco",
+   "kind": "full",
+   "main": "toroline-caviar-17l",
+   "cross": "toroline-caviar-17l",
+   "from": [
+    "in_arrivo",
+    "in_arrivo"
+   ],
+   "goal": "controllo puro vicino alla Confidential",
+   "kg_piano": [
+    22.0,
+    21.0
+   ],
+   "kg_calcolati": [
+    22.0,
+    21.0
+   ],
+   "kg_scarto": [
+    0.0,
+    0.0
+   ],
+   "k51": 207.3,
+   "k_now": 199.9,
+   "k_after": 163.2,
+   "range_k_now": [
+    199.9,
+    200.8
+   ],
+   "affidabilita": "ricavata",
+   "spin": 7.5,
+   "spin_affidabilita": "dalla fisica",
+   "loss": 38.1,
+   "geom": null,
+   "tenuta": "bilanciata (solo Excel)",
+   "vs_montata": [
+    "Dopo il calo di tensione: si ammorbidisce di più",
+    "Lancio della palla: più alta",
+    "Tenuta della tensione: perde di più"
+   ],
+   "avvisi": [],
+   "loss_affidabilita": "dalla fisica",
+   "tenuta_nota": "",
+   "kg_nota": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido",
+   "ore_ipotesi": [
+    12,
+    15
+   ]
+  },
+  {
+   "prio": 12,
    "id": "ib-frizione",
    "window": "ibridi_d",
    "kind": "hybrid",
@@ -512,9 +605,9 @@
    ]
   },
   {
-   "prio": 11,
+   "prio": 13,
    "id": "ib-k-pipo",
-   "window": "ibridi_e",
+   "window": "ibridi_d",
    "kind": "hybrid",
    "main": "toroline-wasabi-green-17",
    "cross": "toroline-caviar-17l",
@@ -564,7 +657,7 @@
    ]
   },
   {
-   "prio": 12,
+   "prio": 14,
    "id": "full-a5-spin",
    "window": "bassa",
    "kind": "full",
@@ -616,7 +709,7 @@
    ]
   },
   {
-   "prio": 13,
+   "prio": 15,
    "id": "ib-fire-ice",
    "window": "bassa",
    "kind": "hybrid",
@@ -668,7 +761,7 @@
    ]
   },
   {
-   "prio": 14,
+   "prio": 16,
    "id": "full-a5-infrared-round",
    "window": "ultima",
    "kind": "full",
@@ -718,52 +811,6 @@
     6,
     8
    ]
-  },
-  {
-   "prio": 15,
-   "id": "full-m8",
-   "window": "da_collocare",
-   "kind": "full",
-   "main": "grapplesnake-tour-m8-17",
-   "cross": "grapplesnake-tour-m8-17",
-   "from": [
-    "casa",
-    "casa"
-   ],
-   "goal": "full bed dalla matassina che hai già in casa; evitare M8 + Wasabi X (indicazione del piano)",
-   "kg_piano": [
-    22.5,
-    21.5
-   ],
-   "kg_calcolati": [
-    22.0,
-    21.0
-   ],
-   "kg_scarto": [
-    0.5,
-    0.5
-   ],
-   "k51": 210.3,
-   "k_now": 205.1,
-   "k_after": 170.8,
-   "range_k_now": [
-    205.1,
-    206.0
-   ],
-   "affidabilita": "misurata",
-   "spin": 8.2,
-   "spin_affidabilita": "misurata",
-   "loss": 34.3,
-   "geom": null,
-   "tenuta": "bilanciata",
-   "vs_montata": [
-    "Tenuta della tensione: perde di più"
-   ],
-   "avvisi": [],
-   "loss_affidabilita": "misurata",
-   "tenuta_nota": "",
-   "kg_nota": "da solinco-confidential-16l 22/21 kg corretta di +0,0 kg per la rigidità equivalente dell'ibrido",
-   "ore_ipotesi": null
   }
  ],
  "budget": {
@@ -854,7 +901,7 @@
     "cart": 0,
     "need_stock": 2,
     "need_cart": 0,
-    "to_buy": 0,
+    "to_buy": 1,
     "stock_left": 0,
     "cart_left": 0
    },
@@ -872,10 +919,10 @@
     "id": "toroline-wasabi-x-blue-17",
     "stock": 4,
     "cart": 0,
-    "need_stock": 1,
+    "need_stock": 2,
     "need_cart": 0,
     "to_buy": 0,
-    "stock_left": 3,
+    "stock_left": 2,
     "cart_left": 0
    }
   ],
@@ -887,6 +934,10 @@
   "order_arrived": true,
   "mounted_plan": "full-o-toro-tour",
   "to_buy": {
+   "toroline-o-toro-tour-17": {
+    "mezze": 1,
+    "matassine": 1
+   },
    "head-lynx-tour-17": {
     "mezze": 3,
     "matassine": 2
@@ -896,6 +947,8 @@
  "problems": [],
  "windows": {
   "subito": "Subito",
+  "prossime": "Prossime, con le corde in casa",
+  "da_comprare": "Prima da procurarsi una mezza",
   "prima_del_pacco": "Full bed con corde che hai",
   "pacco": "Full bed con le corde dell'ordine",
   "ibridi_a": "Ibridi",

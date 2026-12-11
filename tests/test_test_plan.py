@@ -28,7 +28,7 @@ def test_order_has_22_half_sets_in_11_bags_and_none_counts_as_stock():
 def test_budget_uses_every_half_set_of_the_order_with_zero_leftovers():
     b = budget(PLAN, INV)
     assert b["cart_halves"] == 22 and b["cart_halves_used"] == 22 and b["cart_halves_left"] == 0 and b["zero_leftovers"]
-    assert b["to_buy"] == {"head-lynx-tour-17": {"mezze": 3, "matassine": 2}}  # full bed #2 + ibrido Lynx/Snap: due matassine, non una
+    assert b["to_buy"] == {"head-lynx-tour-17": {"mezze": 3, "matassine": 2}, "toroline-o-toro-tour-17": {"mezze": 1, "matassine": 1}}  # Lynx: full bed + ibrido Lynx/Snap, due matassine non una; Tour: la terza mezza per Tour/Wasabi X
 
 
 def test_without_the_second_snap_hybrid_one_snap_half_is_left_over():
@@ -36,7 +36,7 @@ def test_without_the_second_snap_hybrid_one_snap_half_is_left_over():
     p["plan"] = [e for e in p["plan"] if e["id"] != "ib-lynx-snap"]
     b = budget(p, INV)
     assert b["cart_halves_left"] == 1 and not b["zero_leftovers"]
-    assert b["to_buy"] == {"head-lynx-tour-17": {"mezze": 2, "matassine": 1}}
+    assert b["to_buy"] == {"head-lynx-tour-17": {"mezze": 2, "matassine": 1}, "toroline-o-toro-tour-17": {"mezze": 1, "matassine": 1}}
 
 
 def test_shortage_is_reported_not_hidden():
@@ -108,7 +108,7 @@ def test_arrived_order_is_not_counted_twice_and_the_mounted_trial_takes_no_halve
     live = budget(PLAN, LIVE)
     assert live["order_arrived"] is True and live["mounted_plan"] == "full-o-toro-tour"  # montata O-Toro Tour 22/21: riga 1 già fatta
     assert live["short"] == [] and live["zero_leftovers"] and live["cart_halves_left"] == 0
-    assert live["to_buy"] == {"head-lynx-tour-17": {"mezze": 3, "matassine": 2}}
+    assert live["to_buy"] == {"head-lynx-tour-17": {"mezze": 3, "matassine": 2}, "toroline-o-toro-tour-17": {"mezze": 1, "matassine": 1}}
     assert all(r["cart"] == 0 and r["need_cart"] == 0 for r in live["rows"])  # niente doppio conteggio: tutto dalla scorta
     tour = next(r for r in live["rows"] if r["id"] == "toroline-o-toro-tour-17")
     assert tour["stock"] == 2 and tour["need_stock"] == 2  # Dreddy + onTour; le altre due mezze sono già nella corda montata (la «1,20» era la stessa corda)
