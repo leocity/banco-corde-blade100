@@ -40,9 +40,10 @@ test('una corda con la rigidità solo dalla fisica non viene proposta', () => {
   for (const g of GOALS) assert.ok(!ids(candidates(st(), ALL, g.key, meta).toBuy).includes('phys'), g.key);
 });
 
-test('le corde in casa vengono prima; la montata e le non gradite in casa compaiono segnalate', () => {
+test('le corde in casa vengono prima; le non gradite in casa compaiono segnalate; la montata non è mai un suggerimento', () => {
   const r = candidates(st({ stock: [{ id: 'eq', size: 'intera', n: 1 }, { id: 'stiff', size: 'mezza', n: 1 }], disliked: ['stiff'] }), ALL, 'stiffer', meta);
-  assert.deepEqual(ids(r.inStock).sort(), ['eq', 'stiff']);
+  assert.deepEqual(ids(r.inStock), ['stiff']); // «eq» è la montata, anche con una matassina in casa: niente confronto con sé stessa
+  assert.ok(!ids(r.toBuy).includes('eq'));
   assert.equal(r.inStock.find((c) => c.rec.id === 'stiff').disliked, true);
   assert.ok(!ids(r.toBuy).includes('stiff'));
 });

@@ -77,7 +77,8 @@ export function candidates(state, ALL, goal, meta, limit = 3) {
   const refName = shortName(ref);
   const excluded = new Set([state.equipped.id, ...(state.disliked || [])]);
   const stockIds = STOCK_ORDER(state);
-  const pool = ALL.filter((r) => !excluded.has(r.id) || stockIds.includes(r.id));
+  // la corda montata non è mai un suggerimento (sarebbe confrontata con sé stessa); le mezze che ne restano si vedono in «Oggi» e nel piano
+  const pool = ALL.filter((r) => r.id !== state.equipped.id && (!excluded.has(r.id) || stockIds.includes(r.id)));
   const refEst = ['twu.stiffness', 'twu.loss', 'twu.spin'].map((k) => valueOf(ref, k)).filter((v) => v && v.est);
   const note = !refBed.kNow ? `Per la ${refName} non c'è nessun valore di rigidità: il confronto usa solo spin e tenuta.`
     : refEst.length ? `La ${refName} non è misurata da TWU: i suoi valori in campo sono ricavati (rigidità dalla misura Racketpedia, spin e tenuta dalla fisica). Il segno ≈ nelle frasi indica i valori ricavati della corda proposta.` : '';
