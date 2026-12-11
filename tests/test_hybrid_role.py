@@ -82,7 +82,7 @@ def test_derive_all_adds_hybrid_role_without_touching_profile_score():
 def test_built_data_classifies_strings_without_twu():
     S = json.loads((ROOT / "data/strings.json").read_text(encoding="utf-8"))["strings"]
     by = {r["id"]: r["derived"]["hybrid_role"] for r in S}
-    for i in ("re-string-slap-17", "re-string-zero-17", "toroline-caviar-17", "toroline-wasabi-green-17", "toroline-enso-pro-16"):
+    for i in ("re-string-slap-17", "re-string-zero-17", "toroline-caviar-17l", "toroline-wasabi-green-17", "toroline-enso-pro-16"):
         assert by[i]["role"] != "non valutabile", i
     no_twu = [r for r in S if not r["lab"]["twu"]]
     assessable = [r for r in no_twu if by[r["id"]]["role"] != "non valutabile"]

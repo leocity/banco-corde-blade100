@@ -69,20 +69,6 @@
   {
    "brand": "Toroline",
    "model": "O-Toro Tour",
-   "gauge_mm": 1.2,
-   "gauge_label": "17",
-   "shape": "HEX",
-   "material": "copoly",
-   "year": 2025,
-   "year_source": "Shopify created_at del prodotto (data di pubblicazione sul sito, non uscita dichiarata) 2025-02-17; variante Neon Green 1.20MM",
-   "maker_url": "https://toroline.com/products/o-toro-tour",
-   "rpedia": null,
-   "twu": null,
-   "note": "nessuna scheda RP/TWU a 1,20 (TWU ha solo 1,23)"
-  },
-  {
-   "brand": "Toroline",
-   "model": "O-Toro Tour",
    "gauge_mm": 1.15,
    "gauge_label": "18",
    "shape": "HEX",
@@ -377,6 +363,14 @@
   {
    "id": "toroline-a5-17",
    "reason": "A5 tonda esiste solo in 1,25 (16L, già nel banco come toroline-a5-16l): la riga 1,23 era un doppione con il calibro sbagliato e portava la scheda Racketpedia della 1,25. La A5 da 1,23 è la pentagonale A5 Spin (toroline-a5-spin-17)."
+  },
+  {
+   "id": "toroline-o-toro-tour-1-20",
+   "reason": "La O-Toro Tour che hai (verde e azzurra) è sempre 1,23: non esiste una tua 1,20. Le mezze registrate come 1,20 sono O-Toro Tour 1,23 (toroline-o-toro-tour-17)."
+  },
+  {
+   "id": "toroline-caviar-17",
+   "reason": "Doppione dichiarato dall'utente (11/12/2026) di toroline-caviar-17l: stesso calibro 1,23 esagonale, stessa scheda Racketpedia. Resta la 17L, usata da piano, ordine e scorta."
   }
  ],
  "fix_shape": [
@@ -386,5 +380,9 @@
    "source": "indicazione dell'utente 24/11/2026; la Lynx Tour 1,30 del banco è già HEX",
    "note": "era RND"
   }
- ]
+ ],
+ "id_alias": {
+  "toroline-o-toro-tour-1-20": "toroline-o-toro-tour-17",
+  "toroline-caviar-17": "toroline-caviar-17l"
+ }
 }

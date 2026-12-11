@@ -33,15 +33,14 @@ Tensioni di riferimento: Confidential 22/21 kg; O-Toro 23/22 kg.
 - solinco-mach-10-17: 1 × mezza (solo ibrido)
 - solinco-hyper-g-round-17: 1 × mezza (solo ibrido)
 - toroline-o-toro-17: 3 × mezza (basta per una racchetta intera)
-- toroline-o-toro-tour-17: 1 × mezza (solo ibrido)
+- toroline-o-toro-tour-17: 2 × mezza (basta per una racchetta intera)
 - toroline-o-toro-snap-16l: 5 × mezza (basta per una racchetta intera)
 - toroline-a5-spin-17: 4 × mezza (basta per una racchetta intera)
 - toroline-o-toro-octa-16l: 3 × mezza (basta per una racchetta intera)
 - toroline-caviar-17l: 4 × mezza (basta per una racchetta intera)
-- toroline-o-toro-tour-1-20: 1 × mezza (solo ibrido)
 - toroline-a5-16l: 3 × mezza (basta per una racchetta intera)
 - toroline-a5-infrared-17: 2 × mezza (basta per una racchetta intera)
-- luxilon-eco-power-17: 1 × mezza (solo ibrido)
+- luxilon-eco-power-17: 1 × matassina (basta per una racchetta intera)
 
 ## Corde (tw k/l/s = rigidità lb/in, perdita %, spin; est = ricavato: valore, r dati | f fisica; hr = ruolo ibrido)
 | id | mm | forma | tw k/l/s | rp | est | cc | twf | hr | tk | fav |
@@ -76,7 +75,6 @@ Tensioni di riferimento: Confidential 22/21 kg; O-Toro 23/22 kg.
 | tecnifibre-razor-17 | 1.25 | RND |  |  | l:29.6r rp:1.28r |  |  | flessibile/bassa | 21.5/20.5 |  |
 | toroline-absolute-17l | 1.2 | HEX | 180.6/47.1/9.3 |  |  | plausible |  | cross/bassa | 22.5/21.5 |  |
 | toroline-caviar-17l | 1.23 | HEX |  | 1 | k:207.3r s:7.5f l:38.1f |  |  | main/alta | 22.0/21.0 |  |
-| toroline-caviar-17 | 1.23 | HEX |  | 1 | k:207.3r s:7.5f l:38.1f | plausible |  | flessibile/alta | 22.0/21.0 |  |
 | toroline-enso-pro-16 | 1.3 | RND |  |  | k:201.8r s:6.2f rp:0.9r l:39.3f |  |  | cross/bassa | 22.0/21.0 |  |
 | toroline-enso-pro-neon-yl-16l | 1.25 | RND |  |  | k:201.8r s:6.2f rp:0.9r l:39.3f |  |  | cross/bassa | 22.0/21.0 |  |
 | toroline-enso-pro-neon-pk-17 | 1.23 | RND |  | 0.8 | k:196.4r s:6.3f l:40.4f |  |  | cross/alta | 22.5/21.5 |  |
@@ -139,7 +137,6 @@ Tensioni di riferimento: Confidential 22/21 kg; O-Toro 23/22 kg.
 | solinco-mach-10-18 | 1.15 | PENT |  | 0.7 | k:191.8r s:6.0r l:26.3r |  |  | cross/media | 22.5/21.5 |  |
 | solinco-hyper-g-round-18 | 1.15 | RND |  | 0.8 | k:195.8r s:7.3r l:32.3r |  |  | cross/media | 22.5/21.5 |  |
 | solinco-hyper-g-soft-18 | 1.15 | PENT |  |  | k:151.7r s:5.2r l:28.7r |  |  |  | 23.5/22.5 |  |
-| toroline-o-toro-tour-1-20 | 1.2 | HEX |  |  | k:210.5r s:7.7r l:25.0r |  |  |  | 22.0/21.0 |  |
 | toroline-o-toro-tour-18 | 1.15 | HEX |  |  | k:200.3r s:7.7r l:25.0r |  |  |  | 22.5/21.5 |  |
 | toroline-o-toro-octa-16l | 1.25 | OCT |  |  | k:206.3f s:6.1f l:38.3f |  |  |  | 22/21 |  |
 | toroline-o-toro-snap-tour-flex-16l | 1.25 | RND |  |  | k:206.3f s:6.1f l:38.3f |  |  |  | 22/21 |  |
@@ -180,7 +177,7 @@ Tensioni di riferimento: Confidential 22/21 kg; O-Toro 23/22 kg.
 | 4 | full-a5-carbon | toroline-a5-16l / toroline-a5-16l | 21.5/20.5 | 22.0/21.0 | 201.8 | 192.4 | 156.5 | 6.2 | 39.3 | ricavata | 14-16 |
 | 5 | full-caviar | toroline-caviar-17l / toroline-caviar-17l | 22.0/21.0 | 22.0/21.0 | 207.3 | 199.9 | 163.2 | 7.5 | 38.1 | ricavata | 12-15 |
 | 6 | ib-heavy-balls | toroline-o-toro-octa-16l / toroline-o-toro-snap-16l | 22.0/21.0 | 22.0/21.0 | 206.3 | 199.0 | 162.3 | 6.1 | 38.3 | dalla fisica | 12-14 |
-| 7 | ib-ontour | toroline-o-toro-tour-1-20 / toroline-a5-16l | 22.0/21.0 | 22.0/21.0 | 205.8 | 198.5 | 167.5 | 7.1 | 32.8 | ricavata | 11-14 |
+| 7 | ib-ontour | toroline-o-toro-tour-17 / toroline-a5-16l | 22.0/21.0 | 22.0/21.0 | 208.6 | 201.2 | 169.9 | 7.1 | 32.8 | ricavata | 11-14 |
 | 8 | ib-dreddy | toroline-o-toro-tour-17 / toroline-o-toro-snap-16l | 22.0/21.0 | 22.0/21.0 | 211.0 | 203.6 | 172.3 | 7.1 | 32.2 | dalla fisica | 12-15 |
 | 8 | ib-lynx-snap | head-lynx-tour-17 / toroline-o-toro-snap-16l | 21.5/20.5 | 22.0/21.0 | 211.5 | 201.8 | 171.3 | 6.7 | 32.0 | dalla fisica | 12-15 |
 | 9 | ib-frizione | toroline-a5-spin-17 / toroline-caviar-17l | 22.0/21.0 | 22.0/21.0 | 204.4 | 197.1 | 160.3 | 6.7 | 38.7 | dalla fisica | 8-10 |
@@ -192,7 +189,7 @@ Tensioni di riferimento: Confidential 22/21 kg; O-Toro 23/22 kg.
 Mezze in arrivo 22, usate 22, avanzate 0; da procurarsi: {'head-lynx-tour-17': {'mezze': 3, 'matassine': 2}}; mancanze: nessuna.
 
 ## In arrivo (ordine, non scorta)
-toroline-a5-16l ×3, toroline-a5-infrared-17 ×2, toroline-a5-spin-17 ×4, toroline-caviar-17l ×4, toroline-o-toro-octa-16l ×3, toroline-o-toro-snap-16l ×3, toroline-o-toro-tour-1-20 ×1, toroline-wasabi-green-17 ×1, toroline-wasabi-x-blue-17 ×1
+toroline-a5-16l ×3, toroline-a5-infrared-17 ×2, toroline-a5-spin-17 ×4, toroline-caviar-17l ×4, toroline-o-toro-octa-16l ×3, toroline-o-toro-snap-16l ×3, toroline-o-toro-tour-17 ×1, toroline-wasabi-green-17 ×1, toroline-wasabi-x-blue-17 ×1
 
 ## Ipotesi dell'utente sulla tensione (non misure)
 - Cross tonda e ferma (A5 Carbon 1,25, O-Toro Snap 1,25): differenziale verticali/orizzontali −1,0 kg (esempio 22/21).

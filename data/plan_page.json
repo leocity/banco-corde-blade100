@@ -310,13 +310,13 @@
    "id": "ib-ontour",
    "window": "ibridi_b",
    "kind": "hybrid",
-   "main": "toroline-o-toro-tour-1-20",
+   "main": "toroline-o-toro-tour-17",
    "cross": "toroline-a5-16l",
    "from": [
     "in_arrivo",
     "in_arrivo"
    ],
-   "goal": "ibrido di precisione: orizzontale tonda 1,25 con verticale 1,20",
+   "goal": "ibrido di precisione: orizzontale tonda 1,25 con verticale O-Toro Tour 1,23",
    "kg_piano": [
     22.0,
     21.0
@@ -329,12 +329,12 @@
     0.0,
     0.0
    ],
-   "k51": 205.8,
-   "k_now": 198.5,
-   "k_after": 167.5,
+   "k51": 208.6,
+   "k_now": 201.2,
+   "k_after": 169.9,
    "range_k_now": [
-    198.5,
-    201.0
+    201.2,
+    204.9
    ],
    "affidabilita": "ricavata",
    "spin": 7.1,
@@ -849,20 +849,10 @@
     "cart_left": 0
    },
    {
-    "id": "toroline-o-toro-tour-1-20",
-    "stock": 1,
-    "cart": 0,
-    "need_stock": 1,
-    "need_cart": 0,
-    "to_buy": 0,
-    "stock_left": 0,
-    "cart_left": 0
-   },
-   {
     "id": "toroline-o-toro-tour-17",
-    "stock": 1,
+    "stock": 2,
     "cart": 0,
-    "need_stock": 1,
+    "need_stock": 2,
     "need_cart": 0,
     "to_buy": 0,
     "stock_left": 0,
@@ -919,12 +909,12 @@
  },
  "alias": {
   "toroline-o-toro-octa-16l": "O-Toro Octa Mint 1,25",
-  "toroline-caviar-17l": "Caviar Yellow 1,24 (nel banco 1,23: calibro da confermare)",
+  "toroline-caviar-17l": "Caviar Yellow 1,24 (nel banco 1,23, 17L: confermato)",
   "toroline-a5-16l": "A5 Carbon Round 1,25",
   "toroline-a5-spin-17": "A5 Spin Infrared 1,23 e A5 Spin Carbon 1,23 (nel banco c'è un solo record)",
   "toroline-a5-infrared-17": "A5 Infrared Round 1,20",
-  "toroline-o-toro-tour-1-20": "O-Toro Tour Green 1,20",
-  "toroline-wasabi-green-17": "Wasabi Pink 1,23 (il banco ha Green e Pom, non Pink: abbinamento da confermare)",
+  "toroline-o-toro-tour-17": "O-Toro Tour Green e Azzurra 1,23 (stesso modello, cambia solo il colore)",
+  "toroline-wasabi-green-17": "Wasabi Pink 1,23 (nel banco è lo stesso record di Wasabi Green: confermato)",
   "toroline-wasabi-x-blue-17": "Wasabi X Blue 1,23",
   "toroline-o-toro-snap-16l": "O-Toro Snap 1,25",
   "head-lynx-tour-17": "Head Lynx Tour 1,25 esagonale"
@@ -989,9 +979,9 @@
    {
     "name": "Pipo onTour",
     "n": 1,
-    "main": "toroline-o-toro-tour-1-20",
+    "main": "toroline-o-toro-tour-17",
     "cross": "toroline-a5-16l",
-    "note": "O-Toro Tour Green 1,20 / A5 Carbon Round 1,25"
+    "note": "O-Toro Tour Green 1,23 / A5 Carbon Round 1,25"
    },
    {
     "name": "K Pipo",
@@ -1035,7 +1025,7 @@
    "toroline-wasabi-x-blue-17": 1,
    "toroline-o-toro-octa-16l": 3,
    "toroline-caviar-17l": 4,
-   "toroline-o-toro-tour-1-20": 1,
+   "toroline-o-toro-tour-17": 1,
    "toroline-a5-16l": 3,
    "toroline-wasabi-green-17": 1,
    "toroline-a5-infrared-17": 2

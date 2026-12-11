@@ -18,13 +18,16 @@ Come: lettura del codice JS e Python, confronto numerico JS/Python sulle 15 prov
 | 4 | media | **«Rispetto alla Slap»** in Prove usava la montata del file (Slap), mentre la montata vera è la Tour. | Confronto calcolato in JS con la montata vera (`bedOf` + `compareBeds`, lo stesso di Ibridi); sulla riga montata dice «È la corda montata ora». Stesso per lo strumento AI (`contro_la_montata`). |
 | 5 | media | **`data/inventory.json` stantio** (Slap montata, 3 mezze di Tour, ordine «ordinato»): sbagliava anche l'export AI e `data/hybrids.json`. | Sincronizzato con il `db`: montata Tour 22/21 dal 01/12, scorta di 15 voci, ordine «arrivato». Copia vecchia in `tests/fixtures/` per i test dell'ordine. `budget` (Python) ora esclude la prova montata e non conta due volte le mezze arrivate. |
 
-## Da decidere (non sono bug del codice, servono le tue risposte)
-1. **Luxilon Eco Power** (1 mezza): è in `inventory.json` ma non nella scorta dell'app. L'ho lasciata nel file con una nota. Aggiungila in «Oggi» o dimmi di toglierla.
-2. **Solinco Confidential**: la preferita è `confidential-16l` (1,25), quella in casa è `confidential-17` (1,20): record diversi. Se sono la stessa corda, va unificata.
-3. **Caviar**: `toroline-caviar-17` e `toroline-caviar-17l` sono entrambi 1,23 esagonale (duplicati sospetti). Piano e ordine usano la 17l, che il piano chiama «Caviar Yellow 1,24».
-4. **Wasabi Pink** (nell'ordine) contro `wasabi-green-17` (nel banco): stesso prodotto con nome diverso?
+## Risposte dell'utente (11/12/2026) e cosa ne è seguito
+- **Luxilon Eco Power**: 12 m = una matassina. In `inventory.json` ora è `matassina` ×1; nell'app va ancora aggiunta in «Oggi» (non ho scritto nel tuo `db`).
+- **Confidential 1,25 e 1,20**: corde diverse (cambia lo spessore). Nessuna modifica: sono due record giusti.
+- **Caviar 17 e 17L**: doppioni. Tolto `toroline-caviar-17` (`drop` in `data/catalog_extra.json`), resta la 17L (piano, ordine, scorta). Si perde una riga Excel (44→43) e una scheda Racketpedia identica (60→59).
+- **Wasabi Pink e Green**: lo stesso record. Nota del piano aggiornata.
+- **O-Toro Tour sempre 1,23** (verde e azzurra sono solo colori): `toroline-o-toro-tour-1-20` era un record senza dati, nato dal nome dell'ordine; tolto. La riga «Tour verde/azzurra 22/21» è già la prova n° 1 (full bed Tour 1,23), cioè la montata. La riga «onTour» del piano e la busta dell'ordine usano ora la Tour 1,23.
+- **Migrazione senza perdite**: `defaults.id_alias` (da `catalog_extra.json`) fa passare gli id già salvati nell'app (scorta, preferite, vite, schede) al record che resta e somma le mezze uguali. La tua mezza «Tour 1,20» diventa la seconda mezza della Tour 1,23 (bastano Dreddy e onTour).
+
+## Ancora aperto (non sono bug del codice)
 5. **A5 Spin Infrared e Carbon** condividono un solo record nel banco.
 6. Grafia «O-TORO Snap» contro «O-Toro» nei nomi.
 7. **Prossima non conosce il piano**: può proporre mezze già riservate a una prova.
 8. Gli ibridi montati da «Cambia corda» non possono indicare l'orizzontale (si indica con «Monta questa prova»).
-9. **Tour verde e azzurra**: riga non ancora aggiunta; servono le tre risposte già chieste (quale calibro è l'azzurra e quale va in verticale; se hai altre mezze; dove metterla nell'ordine).

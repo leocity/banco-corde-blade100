@@ -13,12 +13,12 @@
  },
  "alias": {
   "toroline-o-toro-octa-16l": "O-Toro Octa Mint 1,25",
-  "toroline-caviar-17l": "Caviar Yellow 1,24 (nel banco 1,23: calibro da confermare)",
+  "toroline-caviar-17l": "Caviar Yellow 1,24 (nel banco 1,23, 17L: confermato)",
   "toroline-a5-16l": "A5 Carbon Round 1,25",
   "toroline-a5-spin-17": "A5 Spin Infrared 1,23 e A5 Spin Carbon 1,23 (nel banco c'è un solo record)",
   "toroline-a5-infrared-17": "A5 Infrared Round 1,20",
-  "toroline-o-toro-tour-1-20": "O-Toro Tour Green 1,20",
-  "toroline-wasabi-green-17": "Wasabi Pink 1,23 (il banco ha Green e Pom, non Pink: abbinamento da confermare)",
+  "toroline-o-toro-tour-17": "O-Toro Tour Green e Azzurra 1,23 (stesso modello, cambia solo il colore)",
+  "toroline-wasabi-green-17": "Wasabi Pink 1,23 (nel banco è lo stesso record di Wasabi Green: confermato)",
   "toroline-wasabi-x-blue-17": "Wasabi X Blue 1,23",
   "toroline-o-toro-snap-16l": "O-Toro Snap 1,25",
   "head-lynx-tour-17": "Head Lynx Tour 1,25 esagonale"
@@ -155,7 +155,7 @@
    "id": "ib-ontour",
    "window": "ibridi_b",
    "kind": "hybrid",
-   "main": "toroline-o-toro-tour-1-20",
+   "main": "toroline-o-toro-tour-17",
    "cross": "toroline-a5-16l",
    "from": [
     "in_arrivo",
@@ -165,7 +165,7 @@
     22.0,
     21.0
    ],
-   "goal": "ibrido di precisione: orizzontale tonda 1,25 con verticale 1,20",
+   "goal": "ibrido di precisione: orizzontale tonda 1,25 con verticale O-Toro Tour 1,23",
    "ore_ipotesi": [
     11,
     14

@@ -74,7 +74,8 @@ def test_built_data_matches_raw_sources():
         else:
             assert (s["twu"] or {}).get("match") != "exact"
     # +1 TWU e +1 Racketpedia con la Luxilon ECO Power (24/11/2026); −1 Racketpedia con il doppione A5 1,23 tolto
-    assert d["lab_meta"]["n"] == {"twu": 56, "rp": 60, "excel": 44}
+    # −1 Excel e −1 Racketpedia con il doppione Caviar 17 tolto (11/12/2026: resta la 17L)
+    assert d["lab_meta"]["n"] == {"twu": 56, "rp": 59, "excel": 43}
 
 
 def test_est_only_where_measure_missing_and_always_labelled():
@@ -107,5 +108,5 @@ def test_loss_available_for_every_string_and_physics_is_declared():
         has = (lab.get("twu") or {}).get("loss") is not None or "twu.loss" in lab["est"]
         assert has, r["id"]
     S = {r["id"]: r for r in data["strings"]}
-    assert S["toroline-o-toro-tour-1-20"]["lab"]["est"]["twu.loss"]["v"] == 25.0  # stesso modello, misurato a 1,23
+    assert "toroline-o-toro-tour-1-20" not in S and S["toroline-o-toro-tour-17"]["lab"]["twu"]["loss"] == 25.0  # la 1,20 non esiste: la Tour è 1,23, misurata
     assert "fisica" in S["re-string-slap-17"]["lab"]["est"]["twu.loss"]["how"]

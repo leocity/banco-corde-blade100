@@ -63,7 +63,7 @@
   {
    "id": "toroline-o-toro-tour-17",
    "size": "mezza",
-   "n": 1,
+   "n": 2,
    "note": ""
   },
   {
@@ -91,12 +91,6 @@
    "note": ""
   },
   {
-   "id": "toroline-o-toro-tour-1-20",
-   "size": "mezza",
-   "n": 1,
-   "note": ""
-  },
-  {
    "id": "toroline-a5-16l",
    "size": "mezza",
    "n": 3,
@@ -110,9 +104,9 @@
   },
   {
    "id": "luxilon-eco-power-17",
-   "size": "mezza",
+   "size": "matassina",
    "n": 1,
-   "note": "nel file dal 24/11 ma NON nella scorta dell'app (audit 11/12/2026): da aggiungere in «Oggi» o togliere da qui"
+   "note": "12 m, confermati dall'utente (11/12/2026); ancora da aggiungere in «Oggi»"
   }
  ],
  "incoming": {
@@ -151,9 +145,9 @@
    {
     "name": "Pipo onTour",
     "n": 1,
-    "main": "toroline-o-toro-tour-1-20",
+    "main": "toroline-o-toro-tour-17",
     "cross": "toroline-a5-16l",
-    "note": "O-Toro Tour Green 1,20 / A5 Carbon Round 1,25"
+    "note": "O-Toro Tour Green 1,23 / A5 Carbon Round 1,25"
    },
    {
     "name": "K Pipo",

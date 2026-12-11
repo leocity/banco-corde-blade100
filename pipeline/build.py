@@ -133,7 +133,9 @@ def build(records, notes, reviews=None, catalog=None, production=None, years=Non
                                            if (r.get("derived") or {}).get("tension_start")), None),
         "anchors": ANCHOR_TENSIONS,
         "lab_meta": {**lab_meta(records), "loss_model": loss_model},
-        "defaults": {"equipped": DEFAULT_EQUIPPED, "liked": [i for i in DEFAULT_LIKED if i in ids], "disliked": [i for i in DEFAULT_DISLIKED if i in ids]},
+        "defaults": {"equipped": DEFAULT_EQUIPPED, "liked": [i for i in DEFAULT_LIKED if i in ids], "disliked": [i for i in DEFAULT_DISLIKED if i in ids],
+                     # corde tolte come doppioni: gli id salvati nell'app (scorta, preferite, vite) passano al record che resta
+                     "id_alias": {a: b for a, b in ((extra or {}).get("id_alias") or {}).items() if b in ids and a not in ids}},
         "discriminant": discriminant,
         "insight": notes.get("_insight", ""),
         "guide": {"twu_ref": ref},

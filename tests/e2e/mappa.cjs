@@ -2,11 +2,11 @@ const { openPage, test, assert } = require('./ui.cjs');
 
 test('Mappa: cerchi una corda, la vedi su ogni righello accanto alla tua, con i segni misurata / ricavata', async () => {
   const { page, ctx, errors } = await openPage({ hash: '#mappa' });
-  await page.locator('#map-q').fill('o-toro tour 1,20');
+  await page.locator('#map-q').fill('enso pro 1,27');
   await page.locator('#map-results [data-map-add]').first().click();
   const table = await page.innerText('#mappa .mtable');
   assert.match(table, /Re-String Slap 1,23/);
-  assert.match(table, /O-Toro Tour 1,20/);
+  assert.match(table, /Enso Pro 1,27/);
   assert.equal(await page.locator('#mappa .rl.sel').count() >= 2, true, 'la corda scelta ha il nome sui righelli');
   assert.ok(await page.locator('#mappa .mk-der').count() > 0);
   assert.ok(await page.locator('#mappa .mk-phys').count() > 0);

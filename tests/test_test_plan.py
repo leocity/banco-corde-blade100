@@ -111,7 +111,7 @@ def test_arrived_order_is_not_counted_twice_and_the_mounted_trial_takes_no_halve
     assert live["to_buy"] == {"head-lynx-tour-17": {"mezze": 3, "matassine": 2}}
     assert all(r["cart"] == 0 and r["need_cart"] == 0 for r in live["rows"])  # niente doppio conteggio: tutto dalla scorta
     tour = next(r for r in live["rows"] if r["id"] == "toroline-o-toro-tour-17")
-    assert tour["stock"] == 1 and tour["need_stock"] == 1  # le altre due mezze sono già nella corda montata
+    assert tour["stock"] == 2 and tour["need_stock"] == 2  # Dreddy + onTour; le altre due mezze sono già nella corda montata (la «1,20» era la stessa corda)
 
 
 def test_inventory_file_matches_what_the_app_holds_for_the_mounted_string():

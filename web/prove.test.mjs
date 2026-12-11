@@ -140,3 +140,18 @@ test('bilancio sulla scorta vera: intera = 2 mezze; l\'ordine arrivato non si co
   assert.deepEqual(L.missing, { snap: 1 }); // 3 mezze di Snap in casa, ne servono 4: la quarta manca
   assert.equal(L.cartLeft, 0);
 });
+
+// ---------- corde tolte come doppioni: gli id salvati passano al record che resta ----------
+test('id_alias: scorta, preferite e vite delle corde tolte passano al record che resta; mezze dello stesso tipo si sommano', () => {
+  const defaults = { ...DEFAULTS, id_alias: { gone: 'tour', dup: 'octa' } };
+  const raw = { v: 2, equipped: { id: 'dup', kg: [22, 21], since: '2026-11-01T10:00:00.000Z' }, liked: ['gone', 'tour', 'snap'], disliked: [],
+    stock: [{ id: 'tour', size: 'mezza', n: 1 }, { id: 'gone', size: 'mezza', n: 1 }, { id: 'gone', size: 'intera', n: 1 }, { id: 'slap', size: 'mezza', n: 2 }],
+    lives: [{ lid: 'l1', id: 'gone', kg: [22, 21], from: '2026-10-01', to: '2026-10-20', hours: 5, reason: 'consumata' }] };
+  const { state } = sanitizeState(raw, defaults, KNOWN.concat('slap'));
+  assert.equal(state.equipped.id, 'octa');
+  assert.deepEqual(state.liked, ['tour', 'snap']);
+  assert.deepEqual(state.stock, [{ id: 'tour', size: 'mezza', n: 2 }, { id: 'tour', size: 'intera', n: 1 }, { id: 'slap', size: 'mezza', n: 2 }]);
+  assert.equal(state.lives[0].id, 'tour');
+  // senza alias le corde sconosciute continuano a cadere, come prima
+  assert.equal(sanitizeState(raw, DEFAULTS, KNOWN.concat('slap')).state.stock.some((x) => x.id === 'gone'), false);
+});

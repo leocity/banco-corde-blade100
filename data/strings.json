@@ -45,11 +45,11 @@
   ]
  },
  "lab_meta": {
-  "excel_stretch50_sd": 1.163,
+  "excel_stretch50_sd": 1.166,
   "n": {
    "twu": 56,
-   "rp": 60,
-   "excel": 44
+   "rp": 59,
+   "excel": 43
   },
   "loss_model": {
    "a": 82.058,
@@ -79,7 +79,11 @@
    "babolat-rpm-blast-16",
    "babolat-rpm-blast-17",
    "solinco-barb-wire-16"
-  ]
+  ],
+  "id_alias": {
+   "toroline-o-toro-tour-1-20": "toroline-o-toro-tour-17",
+   "toroline-caviar-17": "toroline-caviar-17l"
+  }
  },
  "discriminant": [
   {
@@ -107,14 +111,14 @@
    "metric": "excel_creep",
    "liked_mean": 0.29,
    "disliked_mean": 0.38,
-   "separation": 0.83,
+   "separation": 0.84,
    "liked_higher": false
   },
   {
    "metric": "excel_tl6",
    "liked_mean": 16.5,
    "disliked_mean": 18.5,
-   "separation": 0.5,
+   "separation": 0.51,
    "liked_higher": false
   },
   {
@@ -258,15 +262,15 @@
     "n": 22
    },
    "stiffness": {
-    "rho": 0.7,
-    "n": 31
+    "rho": 0.71,
+    "n": 30
    },
    "spin": {
     "rho": -0.19,
     "n": 12
    },
    "durability": {
-    "rho": 0.33,
+    "rho": 0.34,
     "n": 25
    }
   },
@@ -983,12 +987,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 41.7,
+     "durability": 41.3,
      "affinity": 66
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 41.7,
+     "durability": 41.3,
      "stiffness": null
     },
     "judgments": {
@@ -1005,14 +1009,14 @@
       "lab_share": null
      },
      "durability": {
-      "score": 41.7,
+      "score": 41.3,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
      }
     },
     "similarity_liked": {
-     "confidential": 47,
+     "confidential": 48,
      "otoro": 66
     },
     "similarity_disliked": {
@@ -1053,8 +1057,8 @@
     },
     "dims": {
      "stiffness": null,
-     "durability": 41.7,
-     "elasticity": 52.3,
+     "durability": 41.3,
+     "elasticity": 53.5,
      "spin": null
     },
     "dim_inputs": {
@@ -1070,7 +1074,7 @@
     },
     "hybrid_role": {
      "role": "main",
-     "score": 0.33,
+     "score": 0.32,
      "confidence": "alta",
      "basis": [
       {
@@ -1094,7 +1098,7 @@
       {
        "signal": "allungamento",
        "value": 3.289,
-       "points": -0.04,
+       "points": -0.03,
        "reading": "molto allungabile"
       }
      ],
@@ -1482,12 +1486,12 @@
    "derived": {
     "subscores": {
      "spin": 15.1,
-     "durability": 29.9,
+     "durability": 29.5,
      "affinity": 53
     },
     "lab_subscores": {
      "spin": 15.1,
-     "durability": 29.9,
+     "durability": 29.5,
      "stiffness": 95.5
     },
     "judgments": {
@@ -1504,7 +1508,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 29.9,
+      "score": 29.5,
       "level": 2,
       "word": "basso",
       "lab_share": 1.0
@@ -1547,8 +1551,8 @@
     },
     "dims": {
      "stiffness": 95.5,
-     "durability": 29.9,
-     "elasticity": 93.2,
+     "durability": 29.5,
+     "elasticity": 93.0,
      "spin": 15.1
     },
     "dim_inputs": {
@@ -1617,7 +1621,7 @@
        "dir": "above"
       },
       "durability": {
-       "fit": 78.5,
+       "fit": 75.5,
        "dir": "below"
       },
       "elasticity": {
@@ -1881,12 +1885,12 @@
    "derived": {
     "subscores": {
      "spin": 82.1,
-     "durability": 43.6,
+     "durability": 43.4,
      "affinity": 39
     },
     "lab_subscores": {
      "spin": 82.1,
-     "durability": 43.6,
+     "durability": 43.4,
      "stiffness": 34.8
     },
     "judgments": {
@@ -1903,7 +1907,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 43.6,
+      "score": 43.4,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
@@ -1946,8 +1950,8 @@
     },
     "dims": {
      "stiffness": 34.8,
-     "durability": 43.6,
-     "elasticity": 81.8,
+     "durability": 43.4,
+     "elasticity": 83.7,
      "spin": 82.1
     },
     "dim_inputs": {
@@ -2001,7 +2005,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 44,
+     "score": 45,
      "band": "Attenzione",
      "n_dims": 4,
      "missing": [],
@@ -2014,11 +2018,11 @@
        "dir": "below"
       },
       "durability": {
-       "fit": 72.0,
+       "fit": 74.5,
        "dir": "below"
       },
       "elasticity": {
-       "fit": 23.0,
+       "fit": 20.5,
        "dir": "above"
       },
       "spin": {
@@ -2354,7 +2358,7 @@
     "dims": {
      "stiffness": 88.4,
      "durability": 69.2,
-     "elasticity": 14.8,
+     "elasticity": 15.1,
      "spin": 57.5
     },
     "dim_inputs": {
@@ -2394,7 +2398,7 @@
       {
        "signal": "allungamento",
        "value": 3.289,
-       "points": -0.04,
+       "points": -0.03,
        "reading": "molto allungabile"
       }
      ],
@@ -2657,7 +2661,7 @@
     "subscores": {
      "spin": null,
      "durability": 86.2,
-     "affinity": 25
+     "affinity": 26
     },
     "lab_subscores": {
      "spin": null,
@@ -2687,7 +2691,7 @@
      }
     },
     "similarity_liked": {
-     "confidential": 25,
+     "confidential": 26,
      "otoro": 1
     },
     "similarity_disliked": {
@@ -2724,7 +2728,7 @@
     "dims": {
      "stiffness": null,
      "durability": 86.2,
-     "elasticity": 86.4,
+     "elasticity": 87.2,
      "spin": null
     },
     "dim_inputs": {
@@ -2752,7 +2756,7 @@
       {
        "signal": "elasticità",
        "value": 0.48,
-       "points": -0.24,
+       "points": -0.25,
        "reading": "molto elastica"
       },
       {
@@ -2806,7 +2810,7 @@
     "feel": "Senza dati TWU: il giudizio si basa sul test Ektelon (Stiff Index 1.38) e su Racketpedia, quindi è meno preciso. Profilo tonda. Spin stimato ≈ 5.79 (da un modello su rigidità e forma, bassa affidabilità, tra 4.33 e 7.25).",
     "on_blade_100_v9": "Dati insufficienti per giudicarla: non ci sono test di laboratorio né recensioni utilizzabili.",
     "for_your_style": "Rotazione nella media: lascia spazio sia al topspin sia al colpo piatto. Tiene bene la tensione: resta giocabile più a lungo della media.",
-    "vs_favorites": "Somiglianza 25/100 con Confidential e 1/100 con O-Toro. Calcolata su sole 2 misure (mancano TWU e Racketpedia): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
+    "vs_favorites": "Somiglianza 26/100 con Confidential e 1/100 con O-Toro. Calcolata su sole 2 misure (mancano TWU e Racketpedia): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
    },
    "prov": {
     "stiffness": {
@@ -2974,12 +2978,12 @@
    "derived": {
     "subscores": {
      "spin": 22.6,
-     "durability": 35.0,
+     "durability": 34.9,
      "affinity": 11
     },
     "lab_subscores": {
      "spin": 22.6,
-     "durability": 35.0,
+     "durability": 34.9,
      "stiffness": 32.1
     },
     "judgments": {
@@ -2996,7 +3000,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 35.0,
+      "score": 34.9,
       "level": 2,
       "word": "basso",
       "lab_share": 1.0
@@ -3039,8 +3043,8 @@
     },
     "dims": {
      "stiffness": 32.1,
-     "durability": 35.0,
-     "elasticity": 48.9,
+     "durability": 34.9,
+     "elasticity": 50.0,
      "spin": 22.6
     },
     "dim_inputs": {
@@ -3056,7 +3060,7 @@
     },
     "hybrid_role": {
      "role": "cross",
-     "score": -0.59,
+     "score": -0.6,
      "confidence": "bassa",
      "basis": [
       {
@@ -3068,8 +3072,8 @@
       {
        "signal": "elasticità",
        "value": 0.24,
-       "points": 0.01,
-       "reading": "poco elastica"
+       "points": 0.0,
+       "reading": "molto elastica"
       },
       {
        "signal": "allungamento",
@@ -3087,25 +3091,25 @@
      "note": ""
     },
     "pairing": {
-     "score": 46,
+     "score": 45,
      "band": "Attenzione",
      "n_dims": 4,
      "missing": [],
      "no_spin": false,
-     "best_ref": "re-string-slap-17",
+     "best_ref": "re-string-zero-17",
      "penalized": false,
      "fits": {
       "stiffness": {
-       "fit": 71.5,
-       "dir": "above"
+       "fit": 44.5,
+       "dir": "below"
       },
       "durability": {
-       "fit": 21.5,
+       "fit": 33.5,
        "dir": "below"
       },
       "elasticity": {
-       "fit": 45.5,
-       "dir": "above"
+       "fit": 61.0,
+       "dir": "below"
       },
       "spin": {
        "fit": null,
@@ -3323,12 +3327,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 75.8,
+     "durability": 76.4,
      "affinity": 27
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 75.8,
+     "durability": 76.4,
      "stiffness": null
     },
     "judgments": {
@@ -3347,7 +3351,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 75.8,
+      "score": 76.4,
       "level": 4,
       "word": "alto",
       "lab_share": 1.0
@@ -3390,8 +3394,8 @@
     },
     "dims": {
      "stiffness": null,
-     "durability": 75.8,
-     "elasticity": 14.8,
+     "durability": 76.4,
+     "elasticity": 15.1,
      "spin": null
     },
     "dim_inputs": {
@@ -3644,12 +3648,12 @@
    "derived": {
     "subscores": {
      "spin": 36.8,
-     "durability": 54.5,
+     "durability": 54.4,
      "affinity": 32
     },
     "lab_subscores": {
      "spin": 36.8,
-     "durability": 54.5,
+     "durability": 54.4,
      "stiffness": 45.5
     },
     "judgments": {
@@ -3666,7 +3670,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 54.5,
+      "score": 54.4,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
@@ -3678,7 +3682,7 @@
     },
     "similarity_disliked": {
      "confidential_soft": 49,
-     "rpm_blast": 35
+     "rpm_blast": 36
     },
     "similarity_basis": {
      "confidential": 6,
@@ -3709,8 +3713,8 @@
     },
     "dims": {
      "stiffness": 45.5,
-     "durability": 54.5,
-     "elasticity": 73.9,
+     "durability": 54.4,
+     "elasticity": 75.6,
      "spin": 36.8
     },
     "dim_inputs": {
@@ -3750,7 +3754,7 @@
       {
        "signal": "allungamento",
        "value": 2.756,
-       "points": 0.04,
+       "points": 0.05,
        "reading": "poco allungabile"
       }
      ],
@@ -3764,7 +3768,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 90,
+     "score": 89,
      "band": "Ottimo",
      "n_dims": 4,
      "missing": [],
@@ -3781,7 +3785,7 @@
        "dir": "in"
       },
       "elasticity": {
-       "fit": 62.5,
+       "fit": 61.0,
        "dir": "above"
       },
       "spin": {
@@ -3964,12 +3968,12 @@
    "derived": {
     "subscores": {
      "spin": 36.8,
-     "durability": 54.5,
+     "durability": 54.4,
      "affinity": 32
     },
     "lab_subscores": {
      "spin": 36.8,
-     "durability": 54.5,
+     "durability": 54.4,
      "stiffness": 45.5
     },
     "judgments": {
@@ -3986,7 +3990,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 54.5,
+      "score": 54.4,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
@@ -4029,8 +4033,8 @@
     },
     "dims": {
      "stiffness": 45.5,
-     "durability": 54.5,
-     "elasticity": 89.8,
+     "durability": 54.4,
+     "elasticity": 89.5,
      "spin": 36.8
     },
     "dim_inputs": {
@@ -4046,13 +4050,13 @@
     },
     "hybrid_role": {
      "role": "flessibile",
-     "score": -0.01,
+     "score": 0.0,
      "confidence": "media",
      "basis": [
       {
        "signal": "rigidità a riposo",
        "value": 0.9,
-       "points": -0.06,
+       "points": -0.05,
        "reading": "morbida"
       },
       {
@@ -4070,7 +4074,7 @@
       {
        "signal": "allungamento",
        "value": 3.289,
-       "points": -0.04,
+       "points": -0.03,
        "reading": "molto allungabile"
       }
      ],
@@ -4290,12 +4294,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 29.0,
+     "durability": 28.0,
      "affinity": 57
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 29.0,
+     "durability": 28.0,
      "stiffness": 7.1
     },
     "judgments": {
@@ -4313,7 +4317,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 29.0,
+      "score": 28.0,
       "level": 2,
       "word": "basso",
       "lab_share": 1.0
@@ -4356,8 +4360,8 @@
     },
     "dims": {
      "stiffness": 7.1,
-     "durability": 29.0,
-     "elasticity": 14.8,
+     "durability": 28.0,
+     "elasticity": 15.1,
      "spin": null
     },
     "dim_inputs": {
@@ -4373,13 +4377,13 @@
     },
     "hybrid_role": {
      "role": "flessibile",
-     "score": -0.21,
+     "score": -0.2,
      "confidence": "alta",
      "basis": [
       {
        "signal": "rigidità a riposo",
        "value": 0.9,
-       "points": -0.06,
+       "points": -0.05,
        "reading": "morbida"
       },
       {
@@ -4397,7 +4401,7 @@
       {
        "signal": "allungamento",
        "value": 3.289,
-       "points": -0.04,
+       "points": -0.03,
        "reading": "molto allungabile"
       }
      ],
@@ -4411,7 +4415,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 59,
+     "score": 56,
      "band": "Attenzione",
      "n_dims": 3,
      "missing": [
@@ -4426,11 +4430,11 @@
        "dir": "above"
       },
       "durability": {
-       "fit": 74.0,
+       "fit": 68.0,
        "dir": "below"
       },
       "elasticity": {
-       "fit": 45.5,
+       "fit": 43.5,
        "dir": "below"
       },
       "spin": {
@@ -4631,12 +4635,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 32.7,
+     "durability": 31.8,
      "affinity": 45
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 32.7,
+     "durability": 31.8,
      "stiffness": 7.1
     },
     "judgments": {
@@ -4654,7 +4658,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 32.7,
+      "score": 31.8,
       "level": 2,
       "word": "basso",
       "lab_share": 1.0
@@ -4662,7 +4666,7 @@
     },
     "similarity_liked": {
      "confidential": 45,
-     "otoro": 38
+     "otoro": 39
     },
     "similarity_disliked": {
      "confidential_soft": 79,
@@ -4697,8 +4701,8 @@
     },
     "dims": {
      "stiffness": 7.1,
-     "durability": 32.7,
-     "elasticity": 61.4,
+     "durability": 31.8,
+     "elasticity": 62.8,
      "spin": null
     },
     "dim_inputs": {
@@ -4738,7 +4742,7 @@
       {
        "signal": "allungamento",
        "value": 3.289,
-       "points": -0.04,
+       "points": -0.03,
        "reading": "molto allungabile"
       }
      ],
@@ -4752,7 +4756,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 53,
+     "score": 51,
      "band": "Attenzione",
      "n_dims": 3,
      "missing": [
@@ -4767,7 +4771,7 @@
        "dir": "above"
       },
       "durability": {
-       "fit": 92.5,
+       "fit": 87.0,
        "dir": "below"
       },
       "elasticity": {
@@ -4785,7 +4789,7 @@
     "feel": "Poly morbida (≈ 182 lb/in), spin non misurato da TWU, profilo tonda; cala in fretta (36.7% di perdita su TWU).",
     "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
     "for_your_style": "Rotazione nella media: lascia spazio sia al topspin sia al colpo piatto. Perde tensione più della media: rincordala prima delle altre, appena senti il piatto spegnersi.",
-    "vs_favorites": "Somiglianza 45/100 con Confidential e 38/100 con O-Toro. Attenzione: assomiglia molto a Confidential Soft (79/100), che non ti è piaciuta. Parti da 22.5/21.5 kg (49.5/47.5 lbs). I dati TWU sono di «Kirschbaum Flash 16 (1.30)»."
+    "vs_favorites": "Somiglianza 45/100 con Confidential e 39/100 con O-Toro. Attenzione: assomiglia molto a Confidential Soft (79/100), che non ti è piaciuta. Parti da 22.5/21.5 kg (49.5/47.5 lbs). I dati TWU sono di «Kirschbaum Flash 16 (1.30)»."
    },
    "prov": {
     "stiffness": {
@@ -4972,12 +4976,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 32.7,
+     "durability": 31.8,
      "affinity": 51
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 32.7,
+     "durability": 31.8,
      "stiffness": 7.1
     },
     "judgments": {
@@ -4995,7 +4999,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 32.7,
+      "score": 31.8,
       "level": 2,
       "word": "basso",
       "lab_share": 1.0
@@ -5038,8 +5042,8 @@
     },
     "dims": {
      "stiffness": 7.1,
-     "durability": 32.7,
-     "elasticity": 61.4,
+     "durability": 31.8,
+     "elasticity": 62.8,
      "spin": null
     },
     "dim_inputs": {
@@ -5055,7 +5059,7 @@
     },
     "hybrid_role": {
      "role": "cross",
-     "score": -0.55,
+     "score": -0.56,
      "confidence": "bassa",
      "basis": [
       {
@@ -5067,7 +5071,7 @@
       {
        "signal": "elasticità",
        "value": 0.32,
-       "points": -0.08,
+       "points": -0.09,
        "reading": "molto elastica"
       },
       {
@@ -5087,7 +5091,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 53,
+     "score": 51,
      "band": "Attenzione",
      "n_dims": 3,
      "missing": [
@@ -5102,7 +5106,7 @@
        "dir": "above"
       },
       "durability": {
-       "fit": 92.5,
+       "fit": 87.0,
        "dir": "below"
       },
       "elasticity": {
@@ -5311,12 +5315,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 32.7,
+     "durability": 31.8,
      "affinity": 49
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 32.7,
+     "durability": 31.8,
      "stiffness": 7.1
     },
     "judgments": {
@@ -5334,7 +5338,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 32.7,
+      "score": 31.8,
       "level": 2,
       "word": "basso",
       "lab_share": 1.0
@@ -5346,7 +5350,7 @@
     },
     "similarity_disliked": {
      "confidential_soft": 81,
-     "rpm_blast": 32
+     "rpm_blast": 33
     },
     "similarity_basis": {
      "confidential": 5,
@@ -5377,8 +5381,8 @@
     },
     "dims": {
      "stiffness": 7.1,
-     "durability": 32.7,
-     "elasticity": 61.4,
+     "durability": 31.8,
+     "elasticity": 62.8,
      "spin": null
     },
     "dim_inputs": {
@@ -5418,7 +5422,7 @@
       {
        "signal": "allungamento",
        "value": 3.289,
-       "points": -0.04,
+       "points": -0.03,
        "reading": "molto allungabile"
       }
      ],
@@ -5432,7 +5436,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 53,
+     "score": 51,
      "band": "Attenzione",
      "n_dims": 3,
      "missing": [
@@ -5447,7 +5451,7 @@
        "dir": "above"
       },
       "durability": {
-       "fit": 92.5,
+       "fit": 87.0,
        "dir": "below"
       },
       "elasticity": {
@@ -5652,12 +5656,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 38.0,
+     "durability": 37.2,
      "affinity": 41
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 38.0,
+     "durability": 37.2,
      "stiffness": 7.1
     },
     "judgments": {
@@ -5675,7 +5679,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 38.0,
+      "score": 37.2,
       "level": 2,
       "word": "basso",
       "lab_share": 1.0
@@ -5718,8 +5722,8 @@
     },
     "dims": {
      "stiffness": 7.1,
-     "durability": 38.0,
-     "elasticity": 14.8,
+     "durability": 37.2,
+     "elasticity": 15.1,
      "spin": null
     },
     "dim_inputs": {
@@ -5735,7 +5739,7 @@
     },
     "hybrid_role": {
      "role": "flessibile",
-     "score": -0.01,
+     "score": -0.0,
      "confidence": "bassa",
      "basis": [
       {
@@ -5769,7 +5773,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 68,
+     "score": 67,
      "band": "Buono",
      "n_dims": 3,
      "missing": [
@@ -5788,7 +5792,7 @@
        "dir": "in"
       },
       "elasticity": {
-       "fit": 45.5,
+       "fit": 43.5,
        "dir": "below"
       },
       "spin": {
@@ -6070,12 +6074,12 @@
    "derived": {
     "subscores": {
      "spin": 68.9,
-     "durability": 43.6,
+     "durability": 43.2,
      "affinity": 37
     },
     "lab_subscores": {
      "spin": 68.9,
-     "durability": 43.6,
+     "durability": 43.2,
      "stiffness": 10.7
     },
     "judgments": {
@@ -6092,7 +6096,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 43.6,
+      "score": 43.2,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
@@ -6135,8 +6139,8 @@
     },
     "dims": {
      "stiffness": 10.7,
-     "durability": 43.6,
-     "elasticity": 96.6,
+     "durability": 43.2,
+     "elasticity": 96.5,
      "spin": 68.9
     },
     "dim_inputs": {
@@ -6184,7 +6188,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 37,
+     "score": 38,
      "band": "Poco adatta",
      "n_dims": 4,
      "missing": [],
@@ -6197,7 +6201,7 @@
        "dir": "below"
       },
       "durability": {
-       "fit": 72.0,
+       "fit": 73.5,
        "dir": "below"
       },
       "elasticity": {
@@ -6475,12 +6479,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 55.7,
+     "durability": 57.0,
      "affinity": 53
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 55.7,
+     "durability": 57.0,
      "stiffness": 21.4
     },
     "judgments": {
@@ -6498,7 +6502,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 55.7,
+      "score": 57.0,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
@@ -6510,7 +6514,7 @@
     },
     "similarity_disliked": {
      "confidential_soft": null,
-     "rpm_blast": 13
+     "rpm_blast": 14
     },
     "similarity_basis": {
      "confidential": 2,
@@ -6541,8 +6545,8 @@
     },
     "dims": {
      "stiffness": 21.4,
-     "durability": 55.7,
-     "elasticity": 33.0,
+     "durability": 57.0,
+     "elasticity": 33.7,
      "spin": null
     },
     "dim_inputs": {
@@ -6582,7 +6586,7 @@
       {
        "signal": "allungamento",
        "value": 3.289,
-       "points": -0.04,
+       "points": -0.03,
        "reading": "molto allungabile"
       }
      ],
@@ -6983,12 +6987,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 90.9,
+     "durability": 91.9,
      "affinity": 89
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 90.9,
+     "durability": 91.9,
      "stiffness": 37.5
     },
     "judgments": {
@@ -7006,14 +7010,14 @@
       "modelled": true
      },
      "durability": {
-      "score": 90.9,
+      "score": 91.9,
       "level": 5,
       "word": "molto alto",
       "lab_share": 1.0
      }
     },
     "similarity_liked": {
-     "confidential": 61,
+     "confidential": 62,
      "otoro": 89
     },
     "similarity_disliked": {
@@ -7049,8 +7053,8 @@
     },
     "dims": {
      "stiffness": 37.5,
-     "durability": 90.9,
-     "elasticity": 39.8,
+     "durability": 91.9,
+     "elasticity": 40.7,
      "spin": null
     },
     "dim_inputs": {
@@ -7066,13 +7070,13 @@
     },
     "hybrid_role": {
      "role": "flessibile",
-     "score": -0.15,
+     "score": -0.14,
      "confidence": "alta",
      "basis": [
       {
        "signal": "rigidità a riposo",
        "value": 0.95,
-       "points": 0.02,
+       "points": 0.03,
        "reading": "rigida"
       },
       {
@@ -7090,7 +7094,7 @@
       {
        "signal": "allungamento",
        "value": 2.756,
-       "points": 0.04,
+       "points": 0.05,
        "reading": "poco allungabile"
       }
      ],
@@ -7121,7 +7125,7 @@
        "dir": "above"
       },
       "elasticity": {
-       "fit": 91.0,
+       "fit": 90.0,
        "dir": "above"
       },
       "spin": {
@@ -7135,7 +7139,7 @@
     "feel": "Senza dati TWU: il giudizio si basa sul test Ektelon (Stiff Index 3.18) e su Racketpedia, quindi è meno preciso. Profilo tonda. Spin stimato ≈ 6.12 (da un modello su rigidità e forma, bassa affidabilità, tra 4.68 e 7.55).",
     "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
     "for_your_style": "Rotazione nella media: lascia spazio sia al topspin sia al colpo piatto. Tiene bene la tensione: resta giocabile più a lungo della media.",
-    "vs_favorites": "Somiglianza 61/100 con Confidential e 89/100 con O-Toro. Calcolata su sole 2 misure (mancano TWU): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
+    "vs_favorites": "Somiglianza 62/100 con Confidential e 89/100 con O-Toro. Calcolata su sole 2 misure (mancano TWU): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
    },
    "prov": {
     "stiffness": {
@@ -7446,12 +7450,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 90.9,
+     "durability": 91.9,
      "affinity": 80
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 90.9,
+     "durability": 91.9,
      "stiffness": 48.2
     },
     "judgments": {
@@ -7469,7 +7473,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 90.9,
+      "score": 91.9,
       "level": 5,
       "word": "molto alto",
       "lab_share": 1.0
@@ -7512,8 +7516,8 @@
     },
     "dims": {
      "stiffness": 48.2,
-     "durability": 90.9,
-     "elasticity": 73.9,
+     "durability": 91.9,
+     "elasticity": 75.6,
      "spin": null
     },
     "dim_inputs": {
@@ -7529,7 +7533,7 @@
     },
     "hybrid_role": {
      "role": "flessibile",
-     "score": 0.1,
+     "score": 0.09,
      "confidence": "alta",
      "basis": [
       {
@@ -7553,7 +7557,7 @@
       {
        "signal": "allungamento",
        "value": 2.756,
-       "points": 0.04,
+       "points": 0.05,
        "reading": "poco allungabile"
       }
      ],
@@ -7565,7 +7569,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 90,
+     "score": 89,
      "band": "Ottimo",
      "n_dims": 3,
      "missing": [
@@ -7584,7 +7588,7 @@
        "dir": "above"
       },
       "elasticity": {
-       "fit": 62.5,
+       "fit": 61.0,
        "dir": "above"
       },
       "spin": {
@@ -7962,12 +7966,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 23.4,
+     "durability": 23.0,
      "affinity": 59
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 23.4,
+     "durability": 23.0,
      "stiffness": 57.1
     },
     "judgments": {
@@ -7985,7 +7989,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 23.4,
+      "score": 23.0,
       "level": 2,
       "word": "basso",
       "lab_share": 1.0
@@ -7993,11 +7997,11 @@
     },
     "similarity_liked": {
      "confidential": 59,
-     "otoro": 21
+     "otoro": 22
     },
     "similarity_disliked": {
      "confidential_soft": null,
-     "rpm_blast": 56
+     "rpm_blast": 57
     },
     "similarity_basis": {
      "confidential": 3,
@@ -8028,8 +8032,8 @@
     },
     "dims": {
      "stiffness": 57.1,
-     "durability": 23.4,
-     "elasticity": 14.8,
+     "durability": 23.0,
+     "elasticity": 15.1,
      "spin": null
     },
     "dim_inputs": {
@@ -8051,7 +8055,7 @@
       {
        "signal": "rigidità a riposo",
        "value": 1.1,
-       "points": 0.29,
+       "points": 0.28,
        "reading": "rigida"
       },
       {
@@ -8116,7 +8120,7 @@
     "feel": "Senza dati TWU: il giudizio si basa sul test Ektelon (Stiff Index 1.67) e su Racketpedia, quindi è meno preciso. Profilo esagonale. Spin stimato ≈ 7.43 (da un modello su rigidità e forma, bassa affidabilità, tra 5.99 e 8.86).",
     "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
     "for_your_style": "Rotazione nella media: lascia spazio sia al topspin sia al colpo piatto. Perde tensione più della media: rincordala prima delle altre, appena senti il piatto spegnersi.",
-    "vs_favorites": "Somiglianza 59/100 con Confidential e 21/100 con O-Toro. Calcolata su sole 3 misure (mancano TWU): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
+    "vs_favorites": "Somiglianza 59/100 con Confidential e 22/100 con O-Toro. Calcolata su sole 3 misure (mancano TWU): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
    },
    "prov": {
     "stiffness": {
@@ -8494,12 +8498,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 53.8,
+     "durability": 53.2,
      "affinity": 82
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 53.8,
+     "durability": 53.2,
      "stiffness": 48.2
     },
     "judgments": {
@@ -8517,7 +8521,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 53.8,
+      "score": 53.2,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
@@ -8560,8 +8564,8 @@
     },
     "dims": {
      "stiffness": 48.2,
-     "durability": 53.8,
-     "elasticity": 61.4,
+     "durability": 53.2,
+     "elasticity": 62.8,
      "spin": null
     },
     "dim_inputs": {
@@ -8577,7 +8581,7 @@
     },
     "hybrid_role": {
      "role": "flessibile",
-     "score": 0.07,
+     "score": 0.06,
      "confidence": "alta",
      "basis": [
       {
@@ -8601,7 +8605,7 @@
       {
        "signal": "allungamento",
        "value": 3.289,
-       "points": -0.04,
+       "points": -0.03,
        "reading": "molto allungabile"
       }
      ],
@@ -9012,12 +9016,12 @@
    "derived": {
     "subscores": {
      "spin": 59.4,
-     "durability": 81.6,
+     "durability": 82.0,
      "affinity": 57
     },
     "lab_subscores": {
      "spin": 59.4,
-     "durability": 81.6,
+     "durability": 82.0,
      "stiffness": 83.0
     },
     "judgments": {
@@ -9034,7 +9038,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 81.6,
+      "score": 82.0,
       "level": 5,
       "word": "molto alto",
       "lab_share": 1.0
@@ -9077,8 +9081,8 @@
     },
     "dims": {
      "stiffness": 83.0,
-     "durability": 81.6,
-     "elasticity": 52.3,
+     "durability": 82.0,
+     "elasticity": 53.5,
      "spin": 59.4
     },
     "dim_inputs": {
@@ -9094,7 +9098,7 @@
     },
     "hybrid_role": {
      "role": "cross",
-     "score": -0.49,
+     "score": -0.5,
      "confidence": "bassa",
      "basis": [
       {
@@ -9142,7 +9146,7 @@
        "dir": "above"
       },
       "elasticity": {
-       "fit": 79.5,
+       "fit": 78.5,
        "dir": "below"
       },
       "spin": {
@@ -9336,12 +9340,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 68.4,
+     "durability": 68.8,
      "affinity": 34
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 68.4,
+     "durability": 68.8,
      "stiffness": null
     },
     "judgments": {
@@ -9360,19 +9364,19 @@
       "modelled": true
      },
      "durability": {
-      "score": 68.4,
+      "score": 68.8,
       "level": 4,
       "word": "alto",
       "lab_share": 1.0
      }
     },
     "similarity_liked": {
-     "confidential": 4,
+     "confidential": 5,
      "otoro": 34
     },
     "similarity_disliked": {
      "confidential_soft": null,
-     "rpm_blast": 30
+     "rpm_blast": 31
     },
     "similarity_basis": {
      "confidential": 2,
@@ -9403,8 +9407,8 @@
     },
     "dims": {
      "stiffness": null,
-     "durability": 68.4,
-     "elasticity": 78.4,
+     "durability": 68.8,
+     "elasticity": 80.2,
      "spin": null
     },
     "dim_inputs": {
@@ -9420,7 +9424,7 @@
     },
     "hybrid_role": {
      "role": "cross",
-     "score": -0.84,
+     "score": -0.85,
      "confidence": "bassa",
      "basis": [
       {
@@ -9432,7 +9436,7 @@
       {
        "signal": "elasticità",
        "value": 0.4,
-       "points": -0.19,
+       "points": -0.2,
        "reading": "molto elastica"
       },
       {
@@ -9485,7 +9489,7 @@
     "feel": "Senza dati TWU: il giudizio si basa sul test Ektelon (Stiff Index 4.49) e su Racketpedia, quindi è meno preciso. Profilo tonda. Spin stimato ≈ 6.37 (da un modello su rigidità e forma, bassa affidabilità, tra 4.91 e 7.83).",
     "on_blade_100_v9": "Dati insufficienti per giudicarla: non ci sono test di laboratorio né recensioni utilizzabili.",
     "for_your_style": "Rotazione nella media: lascia spazio sia al topspin sia al colpo piatto. Tiene bene la tensione: resta giocabile più a lungo della media.",
-    "vs_favorites": "Somiglianza 4/100 con Confidential e 34/100 con O-Toro. Calcolata su sole 2 misure (mancano TWU e Racketpedia): prendila come indicazione. Parti da 23/22 kg (50.5/48.5 lbs)."
+    "vs_favorites": "Somiglianza 5/100 con Confidential e 34/100 con O-Toro. Calcolata su sole 2 misure (mancano TWU e Racketpedia): prendila come indicazione. Parti da 23/22 kg (50.5/48.5 lbs)."
    },
    "prov": {
     "stiffness": {
@@ -9754,12 +9758,12 @@
    "derived": {
     "subscores": {
      "spin": 30.2,
-     "durability": 66.5,
+     "durability": 67.1,
      "affinity": 34
     },
     "lab_subscores": {
      "spin": 30.2,
-     "durability": 66.5,
+     "durability": 67.1,
      "stiffness": 0.0
     },
     "judgments": {
@@ -9776,7 +9780,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 66.5,
+      "score": 67.1,
       "level": 4,
       "word": "alto",
       "lab_share": 1.0
@@ -9788,7 +9792,7 @@
     },
     "similarity_disliked": {
      "confidential_soft": 69,
-     "rpm_blast": 70
+     "rpm_blast": 71
     },
     "similarity_basis": {
      "confidential": 5,
@@ -9819,8 +9823,8 @@
     },
     "dims": {
      "stiffness": 0.0,
-     "durability": 66.5,
-     "elasticity": 14.8,
+     "durability": 67.1,
+     "elasticity": 15.1,
      "spin": 30.2
     },
     "dim_inputs": {
@@ -9836,7 +9840,7 @@
     },
     "hybrid_role": {
      "role": "main",
-     "score": 0.45,
+     "score": 0.46,
      "confidence": "alta",
      "basis": [
       {
@@ -9860,7 +9864,7 @@
       {
        "signal": "allungamento",
        "value": 3.289,
-       "points": -0.04,
+       "points": -0.03,
        "reading": "molto allungabile"
       }
      ],
@@ -9889,7 +9893,7 @@
        "dir": "above"
       },
       "elasticity": {
-       "fit": 45.5,
+       "fit": 43.5,
        "dir": "below"
       },
       "spin": {
@@ -10272,12 +10276,12 @@
    "derived": {
     "subscores": {
      "spin": 30.2,
-     "durability": 47.7,
+     "durability": 47.9,
      "affinity": 34
     },
     "lab_subscores": {
      "spin": 30.2,
-     "durability": 47.7,
+     "durability": 47.9,
      "stiffness": 7.1
     },
     "judgments": {
@@ -10294,7 +10298,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 47.7,
+      "score": 47.9,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
@@ -10337,8 +10341,8 @@
     },
     "dims": {
      "stiffness": 7.1,
-     "durability": 47.7,
-     "elasticity": 14.8,
+     "durability": 47.9,
+     "elasticity": 15.1,
      "spin": 30.2
     },
     "dim_inputs": {
@@ -10384,8 +10388,8 @@
      "note": ""
     },
     "pairing": {
-     "score": 60,
-     "band": "Buono",
+     "score": 57,
+     "band": "Attenzione",
      "n_dims": 4,
      "missing": [],
      "no_spin": false,
@@ -10397,11 +10401,11 @@
        "dir": "below"
       },
       "durability": {
-       "fit": 85.0,
+       "fit": 79.5,
        "dir": "below"
       },
       "elasticity": {
-       "fit": 34.0,
+       "fit": 32.0,
        "dir": "below"
       },
       "spin": {
@@ -10775,12 +10779,12 @@
    "derived": {
     "subscores": {
      "spin": 63.2,
-     "durability": 47.2,
+     "durability": 47.0,
      "affinity": 94
     },
     "lab_subscores": {
      "spin": 63.2,
-     "durability": 47.2,
+     "durability": 47.0,
      "stiffness": 77.7
     },
     "judgments": {
@@ -10797,7 +10801,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 47.2,
+      "score": 47.0,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
@@ -10805,7 +10809,7 @@
     },
     "similarity_liked": {
      "confidential": 94,
-     "otoro": 6
+     "otoro": 7
     },
     "similarity_disliked": {
      "confidential_soft": 47,
@@ -10840,8 +10844,8 @@
     },
     "dims": {
      "stiffness": 77.7,
-     "durability": 47.2,
-     "elasticity": 14.8,
+     "durability": 47.0,
+     "elasticity": 15.1,
      "spin": 63.2
     },
     "dim_inputs": {
@@ -10908,7 +10912,7 @@
        "dir": "above"
       },
       "durability": {
-       "fit": 90.0,
+       "fit": 92.5,
        "dir": "below"
       },
       "elasticity": {
@@ -10926,7 +10930,7 @@
     "feel": "Poly rigida (222 lb/in), spin nella media (6.4), profilo quadrata; cala nella media.",
     "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
     "for_your_style": "Rotazione nella media: lascia spazio sia al topspin sia al colpo piatto. Cala come la media delle poliestere.",
-    "vs_favorites": "Somiglianza 94/100 con Confidential e 6/100 con O-Toro. Parti da 22/21 kg (48.5/46.5 lbs)."
+    "vs_favorites": "Somiglianza 94/100 con Confidential e 7/100 con O-Toro. Parti da 22/21 kg (48.5/46.5 lbs)."
    },
    "prov": {
     "stiffness": {
@@ -11317,12 +11321,12 @@
    "derived": {
     "subscores": {
      "spin": 63.2,
-     "durability": 54.2,
+     "durability": 53.5,
      "affinity": 100
     },
     "lab_subscores": {
      "spin": 63.2,
-     "durability": 54.2,
+     "durability": 53.5,
      "stiffness": 57.1
     },
     "judgments": {
@@ -11339,7 +11343,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 54.2,
+      "score": 53.5,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
@@ -11350,7 +11354,7 @@
      "otoro": 10
     },
     "similarity_disliked": {
-     "confidential_soft": 65,
+     "confidential_soft": 66,
      "rpm_blast": 53
     },
     "similarity_basis": {
@@ -11360,7 +11364,7 @@
     "disliked_warning": false,
     "disliked_reason": null,
     "sources_disagree": false,
-    "profile_score": 71,
+    "profile_score": 70,
     "twu_flag": null,
     "tension_start": {
      "kg": [
@@ -11382,8 +11386,8 @@
     },
     "dims": {
      "stiffness": 57.1,
-     "durability": 54.2,
-     "elasticity": 61.4,
+     "durability": 53.5,
+     "elasticity": 62.8,
      "spin": 63.2
     },
     "dim_inputs": {
@@ -11423,7 +11427,7 @@
       {
        "signal": "allungamento",
        "value": 3.289,
-       "points": -0.04,
+       "points": -0.03,
        "reading": "molto allungabile"
       }
      ],
@@ -11894,12 +11898,12 @@
    "derived": {
     "subscores": {
      "spin": 63.2,
-     "durability": 76.8,
+     "durability": 77.4,
      "affinity": 100
     },
     "lab_subscores": {
      "spin": 63.2,
-     "durability": 76.8,
+     "durability": 77.4,
      "stiffness": 32.1
     },
     "judgments": {
@@ -11916,7 +11920,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 76.8,
+      "score": 77.4,
       "level": 4,
       "word": "alto",
       "lab_share": 1.0
@@ -11927,7 +11931,7 @@
      "otoro": 6
     },
     "similarity_disliked": {
-     "confidential_soft": 65,
+     "confidential_soft": 66,
      "rpm_blast": 53
     },
     "similarity_basis": {
@@ -11959,8 +11963,8 @@
     },
     "dims": {
      "stiffness": 32.1,
-     "durability": 76.8,
-     "elasticity": 93.2,
+     "durability": 77.4,
+     "elasticity": 93.0,
      "spin": 63.2
     },
     "dim_inputs": {
@@ -12327,12 +12331,12 @@
    "derived": {
     "subscores": {
      "spin": 43.4,
-     "durability": 54.4,
-     "affinity": 65
+     "durability": 53.9,
+     "affinity": 66
     },
     "lab_subscores": {
      "spin": 43.4,
-     "durability": 54.4,
+     "durability": 53.9,
      "stiffness": 90.2
     },
     "judgments": {
@@ -12349,14 +12353,14 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 54.4,
+      "score": 53.9,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
      }
     },
     "similarity_liked": {
-     "confidential": 65,
+     "confidential": 66,
      "otoro": 6
     },
     "similarity_disliked": {
@@ -12392,8 +12396,8 @@
     },
     "dims": {
      "stiffness": 90.2,
-     "durability": 54.4,
-     "elasticity": 46.6,
+     "durability": 53.9,
+     "elasticity": 47.7,
      "spin": 43.4
     },
     "dim_inputs": {
@@ -12443,7 +12447,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 37,
+     "score": 36,
      "band": "Poco adatta",
      "n_dims": 4,
      "missing": [],
@@ -12460,7 +12464,7 @@
        "dir": "in"
       },
       "elasticity": {
-       "fit": 57.0,
+       "fit": 55.0,
        "dir": "above"
       },
       "spin": {
@@ -12474,7 +12478,7 @@
     "feel": "Poly rigida (229 lb/in), spin nella media (5.6), profilo tonda; cala nella media.",
     "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
     "for_your_style": "Rotazione nella media: lascia spazio sia al topspin sia al colpo piatto. Cala come la media delle poliestere.",
-    "vs_favorites": "Somiglianza 65/100 con Confidential e 6/100 con O-Toro. Parti da 21.5/20.5 kg (47.5/45 lbs). I dati TWU sono di «Tecnifibre Razor Code 17 (1.25)»."
+    "vs_favorites": "Somiglianza 66/100 con Confidential e 6/100 con O-Toro. Parti da 21.5/20.5 kg (47.5/45 lbs). I dati TWU sono di «Tecnifibre Razor Code 17 (1.25)»."
    },
    "prov": {
     "stiffness": {
@@ -12737,12 +12741,12 @@
    "derived": {
     "subscores": {
      "spin": 97.2,
-     "durability": 37.0,
-     "affinity": 66
+     "durability": 36.5,
+     "affinity": 67
     },
     "lab_subscores": {
      "spin": 97.2,
-     "durability": 37.0,
+     "durability": 36.5,
      "stiffness": 6.2
     },
     "judgments": {
@@ -12759,7 +12763,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 37.0,
+      "score": 36.5,
       "level": 2,
       "word": "basso",
       "lab_share": 1.0
@@ -12767,7 +12771,7 @@
     },
     "similarity_liked": {
      "confidential": 12,
-     "otoro": 66
+     "otoro": 67
     },
     "similarity_disliked": {
      "confidential_soft": 16,
@@ -12802,8 +12806,8 @@
     },
     "dims": {
      "stiffness": 6.2,
-     "durability": 37.0,
-     "elasticity": 81.8,
+     "durability": 36.5,
+     "elasticity": 83.7,
      "spin": 97.2
     },
     "dim_inputs": {
@@ -12819,7 +12823,7 @@
     },
     "hybrid_role": {
      "role": "cross",
-     "score": -0.51,
+     "score": -0.52,
      "confidence": "bassa",
      "basis": [
       {
@@ -12831,7 +12835,7 @@
       {
        "signal": "elasticità",
        "value": 0.4,
-       "points": -0.21,
+       "points": -0.22,
        "reading": "molto elastica"
       },
       {
@@ -12882,7 +12886,7 @@
     "feel": "Spin altissimo (9,3) e morbida (181 lb/in), ma perde molta tensione (47% su TWU).",
     "on_blade_100_v9": "Sulla Blade diventa molto potente: tienila a tensione piena.",
     "for_your_style": "Per il topspin è vicina a O-Toro; il calo rapido la rende una corda da rincordare presto.",
-    "vs_favorites": "Somiglianza 12/100 con Confidential e 66/100 con O-Toro. Parti da 22.5/21.5 kg (49.5/47.5 lbs)."
+    "vs_favorites": "Somiglianza 12/100 con Confidential e 67/100 con O-Toro. Parti da 22.5/21.5 kg (49.5/47.5 lbs)."
    },
    "prov": {
     "stiffness": {
@@ -13191,12 +13195,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 24.8,
+     "durability": 24.3,
      "affinity": 84
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 24.8,
+     "durability": 24.3,
      "stiffness": 41.1
     },
     "judgments": {
@@ -13214,7 +13218,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 24.8,
+      "score": 24.3,
       "level": 2,
       "word": "basso",
       "lab_share": 1.0
@@ -13222,7 +13226,7 @@
     },
     "similarity_liked": {
      "confidential": 84,
-     "otoro": 48
+     "otoro": 49
     },
     "similarity_disliked": {
      "confidential_soft": null,
@@ -13257,8 +13261,8 @@
     },
     "dims": {
      "stiffness": 41.1,
-     "durability": 24.8,
-     "elasticity": 14.8,
+     "durability": 24.3,
+     "elasticity": 15.1,
      "spin": null
     },
     "dim_inputs": {
@@ -13345,7 +13349,7 @@
     "feel": "Senza dati TWU: il giudizio si basa sul test Ektelon (Stiff Index 2.22) e su Racketpedia, quindi è meno preciso. Profilo esagonale. Spin stimato ≈ 7.55 (da un modello su rigidità e forma, bassa affidabilità, tra 6.11 e 8.98).",
     "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
     "for_your_style": "Rotazione nella media: lascia spazio sia al topspin sia al colpo piatto. Perde tensione più della media: rincordala prima delle altre, appena senti il piatto spegnersi.",
-    "vs_favorites": "Somiglianza 84/100 con Confidential e 48/100 con O-Toro. Calcolata su sole 3 misure (mancano TWU): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
+    "vs_favorites": "Somiglianza 84/100 con Confidential e 49/100 con O-Toro. Calcolata su sole 3 misure (mancano TWU): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
    },
    "prov": {
     "stiffness": {
@@ -13384,554 +13388,6 @@
      "stretch50": 2.222,
      "recover50": 0.0,
      "creep24": 0.25,
-     "date": "2026-08-26"
-    },
-    "est": {
-     "twu.stiffness": {
-      "kind": "ricavata",
-      "from": "rp",
-      "v": 207.3,
-      "margin": 12.6,
-      "how": "dalla rigidità a riposo di Racketpedia, portata sulla scala TWU"
-     },
-     "twu.spin": {
-      "kind": "modello",
-      "from": "modello",
-      "v": 7.55,
-      "margin": 1.44,
-      "how": "dalla fisica, da rigidità e forma"
-     },
-     "twu.loss": {
-      "kind": "modello",
-      "from": "modello",
-      "v": 38.1,
-      "margin": 7.0,
-      "how": "dalla fisica: le poly più rigide perdono meno tensione (retta sui dati TWU, 130 corde)"
-     }
-    }
-   },
-   "indep_reviews": [],
-   "community": {
-    "control": {
-     "n": 1,
-     "mean": 3.0,
-     "word": "alto",
-     "split": false,
-     "evidence": [
-      {
-       "url": "https://www.tennis-warehouse.com/TOROLINE_Caviar_17120_String/descpageACTORO-T7CAVA.html",
-       "site": "tennis-warehouse.com (customer review)",
-       "quote": "Super grippy amazing control at only 52 pounds tension.",
-       "level": "alto"
-      }
-     ]
-    },
-    "power": {
-     "n": 1,
-     "mean": 3.0,
-     "word": "alto",
-     "split": false,
-     "evidence": [
-      {
-       "url": "https://tt.tennis-warehouse.com/index.php?threads/toroline.657779/",
-       "site": "tt.tennis-warehouse.com (TalkTennis)",
-       "quote": "While it felt it could be too powerful at 48, it felt much better and was pretty consistent.",
-       "level": "alto"
-      }
-     ]
-    },
-    "spin": {
-     "n": 3,
-     "mean": 2.67,
-     "word": "alto",
-     "split": false,
-     "evidence": [
-      {
-       "url": "https://www.tennis-warehouse.com/TOROLINE_Caviar_17120_String/descpageACTORO-T7CAVA.html",
-       "site": "tennis-warehouse.com (customer review)",
-       "quote": "Great string Spin, comfort, above average tension maintained—what more could you ask for?",
-       "level": "alto"
-      },
-      {
-       "url": "https://tt.tennis-warehouse.com/index.php?threads/toroline.657779/",
-       "site": "tt.tennis-warehouse.com (TalkTennis)",
-       "quote": "suprising spin in the 18/20 set up felt pretty comfy in that frame as well",
-       "level": "alto"
-      },
-      {
-       "url": "https://tt.tennis-warehouse.com/index.php?threads/toroline.657779/",
-       "site": "tt.tennis-warehouse.com (TalkTennis)",
-       "quote": "this 16L is great. Nice pop. easy on the elbow, good, not great spin but fine for top spin.",
-       "level": "medio"
-      }
-     ]
-    },
-    "comfort": {
-     "n": 3,
-     "mean": 3.0,
-     "word": "alto",
-     "split": false,
-     "evidence": [
-      {
-       "url": "https://www.tennis-warehouse.com/TOROLINE_Caviar_17120_String/descpageACTORO-T7CAVA.html",
-       "site": "tennis-warehouse.com (customer review)",
-       "quote": "Great string Spin, comfort, above average tension maintained—what more could you ask for?",
-       "level": "alto"
-      },
-      {
-       "url": "https://tt.tennis-warehouse.com/index.php?threads/toroline.657779/",
-       "site": "tt.tennis-warehouse.com (TalkTennis)",
-       "quote": "suprising spin in the 18/20 set up felt pretty comfy in that frame as well",
-       "level": "alto"
-      },
-      {
-       "url": "https://tt.tennis-warehouse.com/index.php?threads/toroline.657779/",
-       "site": "tt.tennis-warehouse.com (TalkTennis)",
-       "quote": "this 16L is great. Nice pop. easy on the elbow, good, not great spin but fine for top spin.",
-       "level": "alto"
-      }
-     ]
-    },
-    "durability": {
-     "n": 1,
-     "mean": 3.0,
-     "word": "alto",
-     "split": false,
-     "evidence": [
-      {
-       "url": "https://www.tennis-warehouse.com/TOROLINE_Caviar_17120_String/descpageACTORO-T7CAVA.html",
-       "site": "tennis-warehouse.com (customer review)",
-       "quote": "Great string Spin, comfort, above average tension maintained—what more could you ask for?",
-       "level": "alto"
-      }
-     ]
-    },
-    "comparisons": [
-     {
-      "vs": "Wasabi",
-      "attribute": "control",
-      "direction": "more",
-      "url": "https://www.tennisnerd.net/gear/strings/toroline-strings-review/23264",
-      "site": "tennisnerd.net (roundup)",
-      "quote": "Caviar : A six-sided string that is firmer and more control-oriented than Wasabi.",
-      "n": 1
-     }
-    ],
-    "scope": "model"
-   }
-  },
-  {
-   "id": "toroline-caviar-17",
-   "brand": "Toroline",
-   "model": "Caviar",
-   "gauge_label": "17",
-   "gauge_mm": 1.23,
-   "shape": "HEX",
-   "material": "copoly",
-   "is_target": true,
-   "excel": {
-    "stretch_pct": {
-     "40": 1.067,
-     "50": 2.222,
-     "60": 4.444,
-     "65": 6.667
-    },
-    "recover_pct": {
-     "40": 0.0,
-     "50": 1.067,
-     "60": 2.222,
-     "65": 2.222
-    },
-    "stiff_index": {
-     "40": 1.0666666666666598,
-     "50": 1.1555555555555626,
-     "60": 2.2222222222222223,
-     "65": 4.444444444444445
-    },
-    "stiff_index_avg": 2.222,
-    "olg_16x19": {
-     "40": 4.55999999999997,
-     "50": 9.5,
-     "60": 19.0,
-     "65": 28.5
-    },
-    "elong_40": 1.24,
-    "elong_65": 1.23,
-    "static_initial": 11.62,
-    "static_24h": 11.75,
-    "static_recoil": 11.37,
-    "static_24h_creep": 0.13,
-    "extra_test_sets": 0,
-    "tl6_raw": 17.0,
-    "tl12_raw": 25.0,
-    "tl6": 17.0,
-    "tl12": 25.0
-   },
-   "twu": null,
-   "rpedia": {
-    "static_stiffness_kgmm": 1,
-    "url": "https://www.racketpedia.com/en-GB/tennis-string/toroline-caviar-neon-yellow-124",
-    "shape": "hexagonal",
-    "composition": "Hybrid",
-    "match": "exact"
-   },
-   "preference": null,
-   "coverage": 2,
-   "shape_excel": "HEX",
-   "crosscheck": {
-    "verdict": "plausible",
-    "note": "",
-    "sources": [
-     "https://www.tennis-warehouse.com/TOROLINE_Caviar_17_120_String/descpageACTORO-T7CAVA.html",
-     "https://www.tennisnerd.net/gear/strings/string-reviews/toroline-strings-review/23264"
-    ]
-   },
-   "production": {
-    "status": "current",
-    "successor": null,
-    "year": null,
-    "year_confidence": null,
-    "reason": null,
-    "urls": [
-     "https://www.toroline.com/collections/single-sets?page=2",
-     "https://www.tennis-warehouse.com/Toroline_Tennis_Strings/catpage-TOROLSTR.html",
-     "https://www.tenniswarehouse-europe.com/catpage-TOROLINE-EN.html"
-    ]
-   },
-   "stiffness": {
-    "value_lbin": 207.3,
-    "low": 194.7,
-    "high": 219.9,
-    "kind": "da Racketpedia"
-   },
-   "spin": {
-    "value": 7.55,
-    "low": 6.11,
-    "high": 8.98,
-    "kind": "modello",
-    "basis_n": 53,
-    "model": "rigidità e forma"
-   },
-   "reviews": {
-    "agg": {
-     "score": {
-      "spin": null,
-      "comfort": null,
-      "control": null,
-      "power": null,
-      "durability": null
-     },
-     "level": {
-      "spin": 4.0,
-      "comfort": null,
-      "control": 4.999999999999999,
-      "power": 4.0,
-      "durability": 5.0,
-      "stiffness": 4.0
-     },
-     "raw": {
-      "spin": 75.0,
-      "comfort": null,
-      "control": 99.99999999999999,
-      "power": 75.0,
-      "durability": 100.0,
-      "stiffness": 75.0
-     },
-     "wsum": {
-      "spin": 0.8,
-      "comfort": 0,
-      "control": 1.2,
-      "power": 0.8,
-      "durability": 0.4,
-      "stiffness": 0.8
-     },
-     "n_sources": 3,
-     "pct": {
-      "spin": 75.0,
-      "comfort": null,
-      "control": 100.0,
-      "power": 75.0,
-      "durability": 100.0,
-      "stiffness": 75.0
-     }
-    },
-    "sources": [
-     {
-      "site": "tennisnerd.net",
-      "url": "https://www.tennisnerd.net/gear/strings/upcoming-string-reviews/22973",
-      "kind": "review",
-      "scores": {
-       "spin": null,
-       "comfort": null,
-       "control": null,
-       "power": null,
-       "durability": null
-      },
-      "levels": {
-       "spin": 4,
-       "comfort": null,
-       "control": null,
-       "power": 4,
-       "durability": null,
-       "stiffness": null
-      },
-      "note": "Jonas Eriksson first impressions of Caviar and Super Toro (green): lively, relatively powerful, lots of bite and extra spin.",
-      "gauge_mismatch": false
-     },
-     {
-      "site": "tennisnerd.net",
-      "url": "https://www.tennisnerd.net/gear/strings/toroline-strings-spin-control-and-color/63502",
-      "kind": "review",
-      "scores": {
-       "spin": null,
-       "comfort": null,
-       "control": null,
-       "power": null,
-       "durability": null
-      },
-      "levels": {
-       "spin": null,
-       "comfort": null,
-       "control": 5,
-       "power": null,
-       "durability": null,
-       "stiffness": 4
-      },
-      "note": "Tennisnerd Toroline overview (Feb 2026): Caviar firmer and more control-oriented than Wasabi, pure-control pick, among firmest in the line-up.",
-      "gauge_mismatch": false
-     },
-     {
-      "site": "toroline.com (brand)",
-      "url": "https://toroline.com/products/caviar",
-      "kind": "brand",
-      "scores": {
-       "spin": null,
-       "comfort": null,
-       "control": null,
-       "power": null,
-       "durability": null
-      },
-      "levels": {
-       "spin": null,
-       "comfort": null,
-       "control": 5,
-       "power": null,
-       "durability": 5,
-       "stiffness": null
-      },
-      "note": "Brand copy: maximum precision, durability and tension maintenance is unmatched. Marketing claims.",
-      "gauge_mismatch": false
-     }
-    ],
-    "conflicts": [
-     {
-      "criterion": "durability",
-      "testers": 5.0,
-      "lab": 2,
-      "sites": [
-       "toroline.com (brand)"
-      ]
-     }
-    ]
-   },
-   "catalog_only": false,
-   "model_id": "toroline-caviar",
-   "derived": {
-    "subscores": {
-     "spin": null,
-     "durability": 36.7,
-     "affinity": 95
-    },
-    "lab_subscores": {
-     "spin": null,
-     "durability": 36.7,
-     "stiffness": 41.1
-    },
-    "judgments": {
-     "stiffness": {
-      "score": 41.1,
-      "level": 3,
-      "word": "media",
-      "lab_share": 1.0
-     },
-     "spin": {
-      "score": 83.0,
-      "level": 5,
-      "word": "molto alto",
-      "lab_share": 0.0,
-      "modelled": true
-     },
-     "durability": {
-      "score": 36.7,
-      "level": 2,
-      "word": "basso",
-      "lab_share": 1.0
-     }
-    },
-    "similarity_liked": {
-     "confidential": 95,
-     "otoro": 48
-    },
-    "similarity_disliked": {
-     "confidential_soft": null,
-     "rpm_blast": 63
-    },
-    "similarity_basis": {
-     "confidential": 3,
-     "otoro": 3
-    },
-    "disliked_warning": false,
-    "disliked_reason": null,
-    "sources_disagree": false,
-    "profile_score": null,
-    "twu_flag": null,
-    "tension_start": {
-     "kg": [
-      22.0,
-      21.0
-     ],
-     "lbs": [
-      48.5,
-      46.5
-     ],
-     "from": "solinco-confidential-16l",
-     "indicative": true,
-     "note": "da Confidential 1,25 corretta di +0,0 kg per la differenza di rigidità (Racketpedia convertita, ±11 lb/in; pendenza -0,32 kg ogni 15 lb/in, dalle tue due preferite)",
-     "slope_kg_per_15": -0.32,
-     "slope_kg_per_lbin": -0.021551724137931032,
-     "range_kg": 1.0,
-     "estimable_from_twu": true,
-     "source": "twu"
-    },
-    "dims": {
-     "stiffness": 41.1,
-     "durability": 36.7,
-     "elasticity": 86.4,
-     "spin": null
-    },
-    "dim_inputs": {
-     "durability": 3
-    },
-    "excel_measures": {
-     "stretch50": 2.222,
-     "elasticity": 0.4801980198019802,
-     "cedimento": 2.222,
-     "tl6": 17.0,
-     "tl12": 25.0,
-     "creep24": 0.13
-    },
-    "hybrid_role": {
-     "role": "flessibile",
-     "score": 0.01,
-     "confidence": "alta",
-     "basis": [
-      {
-       "signal": "rigidità a riposo",
-       "value": 1,
-       "points": 0.1,
-       "reading": "rigida"
-      },
-      {
-       "signal": "forma",
-       "value": "HEX",
-       "points": -0.05,
-       "reading": "tonda"
-      },
-      {
-       "signal": "elasticità",
-       "value": 0.48,
-       "points": -0.15,
-       "reading": "molto elastica"
-      },
-      {
-       "signal": "allungamento",
-       "value": 2.222,
-       "points": 0.11,
-       "reading": "poco allungabile"
-      }
-     ],
-     "conflicts": [],
-     "descr": {
-      "stiff_index_avg": 2.222,
-      "tl6": 17.0,
-      "tl12": 25.0,
-      "creep_24h": 0.13
-     },
-     "note": ""
-    },
-    "pairing": {
-     "score": 32,
-     "band": "Poco adatta",
-     "n_dims": 3,
-     "missing": [
-      "spin"
-     ],
-     "no_spin": true,
-     "best_ref": "re-string-zero-17",
-     "penalized": true,
-     "fits": {
-      "stiffness": {
-       "fit": 89.5,
-       "dir": "below"
-      },
-      "durability": {
-       "fit": 39.5,
-       "dir": "below"
-      },
-      "elasticity": {
-       "fit": 0.0,
-       "dir": "above"
-      },
-      "spin": {
-       "fit": null,
-       "dir": null
-      }
-     }
-    }
-   },
-   "notes": {
-    "feel": "Senza dati TWU: il giudizio si basa sul test Ektelon (Stiff Index 2.22) e su Racketpedia, quindi è meno preciso. Profilo esagonale. Spin stimato ≈ 7.55 (da un modello su rigidità e forma, bassa affidabilità, tra 6.11 e 8.98).",
-    "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
-    "for_your_style": "Rotazione nella media: lascia spazio sia al topspin sia al colpo piatto. Cala come la media delle poliestere.",
-    "vs_favorites": "Somiglianza 95/100 con Confidential e 48/100 con O-Toro. Calcolata su sole 3 misure (mancano TWU): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
-   },
-   "prov": {
-    "stiffness": {
-     "source": "Racketpedia",
-     "fetched": "2026-10-28",
-     "conditions": "rigidità statica (carico lento), convertita sulla scala TWU",
-     "kind": "da Racketpedia convertita",
-     "margin": 12.6,
-     "url": "https://www.racketpedia.com/en-GB/tennis-string/toroline-caviar-neon-yellow-124"
-    },
-    "spin": {
-     "source": "stima da rigidità e forma",
-     "fetched": null,
-     "conditions": null,
-     "kind": "stima da modello",
-     "margin": 1.44,
-     "url": null
-    },
-    "excel": {
-     "source": "Test Ektelon (tuo file String chart Aug 262026.xlsx)",
-     "fetched": "2026-08-26",
-     "conditions": "trazione 40–65 lbs su un tratto di 11,25″",
-     "kind": "misurato",
-     "margin": null,
-     "url": null
-    }
-   },
-   "lab": {
-    "twu": null,
-    "rp": {
-     "kgmm": 1,
-     "date": "2026-10-28",
-     "url": "https://www.racketpedia.com/en-GB/tennis-string/toroline-caviar-neon-yellow-124"
-    },
-    "excel": {
-     "stretch50": 2.222,
-     "recover50": 1.067,
-     "creep24": 0.13,
      "date": "2026-08-26"
     },
     "est": {
@@ -14250,12 +13706,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 76.1,
+     "durability": 75.8,
      "affinity": 89
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 76.1,
+     "durability": 75.8,
      "stiffness": 32.1
     },
     "judgments": {
@@ -14273,7 +13729,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 76.1,
+      "score": 75.8,
       "level": 4,
       "word": "alto",
       "lab_share": 1.0
@@ -14281,7 +13737,7 @@
     },
     "similarity_liked": {
      "confidential": 89,
-     "otoro": 30
+     "otoro": 31
     },
     "similarity_disliked": {
      "confidential_soft": null,
@@ -14316,8 +13772,8 @@
     },
     "dims": {
      "stiffness": 32.1,
-     "durability": 76.1,
-     "elasticity": 73.9,
+     "durability": 75.8,
+     "elasticity": 75.6,
      "spin": null
     },
     "dim_inputs": {
@@ -14345,13 +13801,13 @@
       {
        "signal": "elasticità",
        "value": 0.39,
-       "points": -0.16,
+       "points": -0.17,
        "reading": "molto elastica"
       },
       {
        "signal": "allungamento",
        "value": 2.756,
-       "points": 0.07,
+       "points": 0.08,
        "reading": "poco allungabile"
       }
      ],
@@ -14365,7 +13821,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 55,
+     "score": 54,
      "band": "Attenzione",
      "n_dims": 3,
      "missing": [
@@ -14384,7 +13840,7 @@
        "dir": "above"
       },
       "elasticity": {
-       "fit": 62.5,
+       "fit": 61.0,
        "dir": "above"
       },
       "spin": {
@@ -14398,7 +13854,7 @@
     "feel": "Senza dati TWU: il giudizio si basa sul test Ektelon (Stiff Index 2.07) e su Racketpedia, quindi è meno preciso. Profilo tonda. Spin stimato ≈ 6.18 (da un modello su rigidità e forma, bassa affidabilità, tra 4.74 e 7.61).",
     "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
     "for_your_style": "Rotazione nella media: lascia spazio sia al topspin sia al colpo piatto. Tiene bene la tensione: resta giocabile più a lungo della media.",
-    "vs_favorites": "Somiglianza 89/100 con Confidential e 30/100 con O-Toro. Calcolata su sole 3 misure (mancano TWU): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
+    "vs_favorites": "Somiglianza 89/100 con Confidential e 31/100 con O-Toro. Calcolata su sole 3 misure (mancano TWU): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
    },
    "prov": {
     "stiffness": {
@@ -14653,12 +14109,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 33.3,
+     "durability": 32.8,
      "affinity": 86
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 33.3,
+     "durability": 32.8,
      "stiffness": 32.1
     },
     "judgments": {
@@ -14676,7 +14132,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 33.3,
+      "score": 32.8,
       "level": 2,
       "word": "basso",
       "lab_share": 1.0
@@ -14684,7 +14140,7 @@
     },
     "similarity_liked": {
      "confidential": 86,
-     "otoro": 34
+     "otoro": 35
     },
     "similarity_disliked": {
      "confidential_soft": null,
@@ -14719,8 +14175,8 @@
     },
     "dims": {
      "stiffness": 32.1,
-     "durability": 33.3,
-     "elasticity": 69.3,
+     "durability": 32.8,
+     "elasticity": 70.9,
      "spin": null
     },
     "dim_inputs": {
@@ -14736,7 +14192,7 @@
     },
     "hybrid_role": {
      "role": "cross",
-     "score": -0.3,
+     "score": -0.31,
      "confidence": "bassa",
      "basis": [
       {
@@ -14748,7 +14204,7 @@
       {
        "signal": "elasticità",
        "value": 0.33,
-       "points": -0.13,
+       "points": -0.14,
        "reading": "molto elastica"
       },
       {
@@ -14783,11 +14239,11 @@
        "dir": "below"
       },
       "durability": {
-       "fit": 22.5,
+       "fit": 23.0,
        "dir": "below"
       },
       "elasticity": {
-       "fit": 85.5,
+       "fit": 84.5,
        "dir": "above"
       },
       "spin": {
@@ -14801,7 +14257,7 @@
     "feel": "Senza dati TWU: il giudizio si basa sul test Ektelon (Stiff Index 2.04) e su Racketpedia, quindi è meno preciso. Profilo tonda. Spin stimato ≈ 6.18 (da un modello su rigidità e forma, bassa affidabilità, tra 4.74 e 7.61).",
     "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
     "for_your_style": "Rotazione nella media: lascia spazio sia al topspin sia al colpo piatto. Perde tensione più della media: rincordala prima delle altre, appena senti il piatto spegnersi.",
-    "vs_favorites": "Somiglianza 86/100 con Confidential e 34/100 con O-Toro. Calcolata su sole 3 misure (mancano TWU): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
+    "vs_favorites": "Somiglianza 86/100 con Confidential e 35/100 con O-Toro. Calcolata su sole 3 misure (mancano TWU): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
    },
    "prov": {
     "stiffness": {
@@ -15056,12 +14512,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 46.6,
-     "affinity": 71
+     "durability": 46.0,
+     "affinity": 72
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 46.6,
+     "durability": 46.0,
      "stiffness": 26.8
     },
     "judgments": {
@@ -15079,14 +14535,14 @@
       "modelled": true
      },
      "durability": {
-      "score": 46.6,
+      "score": 46.0,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
      }
     },
     "similarity_liked": {
-     "confidential": 71,
+     "confidential": 72,
      "otoro": 48
     },
     "similarity_disliked": {
@@ -15122,8 +14578,8 @@
     },
     "dims": {
      "stiffness": 26.8,
-     "durability": 46.6,
-     "elasticity": 39.8,
+     "durability": 46.0,
+     "elasticity": 40.7,
      "spin": null
     },
     "dim_inputs": {
@@ -15163,7 +14619,7 @@
       {
        "signal": "allungamento",
        "value": 2.756,
-       "points": 0.04,
+       "points": 0.05,
        "reading": "poco allungabile"
       }
      ],
@@ -15177,7 +14633,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 89,
+     "score": 86,
      "band": "Ottimo",
      "n_dims": 3,
      "missing": [
@@ -15192,11 +14648,11 @@
        "dir": "above"
       },
       "durability": {
-       "fit": 79.5,
+       "fit": 70.0,
        "dir": "below"
       },
       "elasticity": {
-       "fit": 91.0,
+       "fit": 90.0,
        "dir": "above"
       },
       "spin": {
@@ -15210,7 +14666,7 @@
     "feel": "Senza dati TWU: il giudizio si basa sul test Ektelon (Stiff Index 2.62) e su Racketpedia, quindi è meno preciso. Profilo tonda. Spin stimato ≈ 6.3 (da un modello su rigidità e forma, bassa affidabilità, tra 4.86 e 7.73).",
     "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
     "for_your_style": "Rotazione nella media: lascia spazio sia al topspin sia al colpo piatto. Cala come la media delle poliestere.",
-    "vs_favorites": "Somiglianza 71/100 con Confidential e 48/100 con O-Toro. Calcolata su sole 3 misure (mancano TWU): prendila come indicazione. Parti da 22.5/21.5 kg (49.5/47.5 lbs)."
+    "vs_favorites": "Somiglianza 72/100 con Confidential e 48/100 con O-Toro. Calcolata su sole 3 misure (mancano TWU): prendila come indicazione. Parti da 22.5/21.5 kg (49.5/47.5 lbs)."
    },
    "prov": {
     "stiffness": {
@@ -15467,12 +14923,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 72.2,
+     "durability": 71.3,
      "affinity": 100
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 72.2,
+     "durability": 71.3,
      "stiffness": 37.5
     },
     "judgments": {
@@ -15490,7 +14946,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 72.2,
+      "score": 71.3,
       "level": 4,
       "word": "alto",
       "lab_share": 1.0
@@ -15498,11 +14954,11 @@
     },
     "similarity_liked": {
      "confidential": 100,
-     "otoro": 39
+     "otoro": 40
     },
     "similarity_disliked": {
      "confidential_soft": null,
-     "rpm_blast": 45
+     "rpm_blast": 46
     },
     "similarity_basis": {
      "confidential": 3,
@@ -15533,8 +14989,8 @@
     },
     "dims": {
      "stiffness": 37.5,
-     "durability": 72.2,
-     "elasticity": 14.8,
+     "durability": 71.3,
+     "elasticity": 15.1,
      "spin": null
     },
     "dim_inputs": {
@@ -15556,7 +15012,7 @@
       {
        "signal": "rigidità a riposo",
        "value": 0.95,
-       "points": 0.02,
+       "points": 0.03,
        "reading": "rigida"
       },
       {
@@ -15621,7 +15077,7 @@
     "feel": "Senza dati TWU: il giudizio si basa sul test Ektelon (Stiff Index 2.20) e su Racketpedia, quindi è meno preciso. Profilo quadrata. Spin stimato ≈ 6.12 (da un modello su rigidità e forma, bassa affidabilità, tra 4.68 e 7.55).",
     "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
     "for_your_style": "Rotazione nella media: lascia spazio sia al topspin sia al colpo piatto. Tiene bene la tensione: resta giocabile più a lungo della media.",
-    "vs_favorites": "Somiglianza 100/100 con Confidential e 39/100 con O-Toro. Calcolata su sole 3 misure (mancano TWU): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
+    "vs_favorites": "Somiglianza 100/100 con Confidential e 40/100 con O-Toro. Calcolata su sole 3 misure (mancano TWU): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
    },
    "prov": {
     "stiffness": {
@@ -15963,12 +15419,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 65.3,
+     "durability": 65.1,
      "affinity": 87
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 65.3,
+     "durability": 65.1,
      "stiffness": null
     },
     "judgments": {
@@ -15987,7 +15443,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 65.3,
+      "score": 65.1,
       "level": 4,
       "word": "alto",
       "lab_share": 1.0
@@ -15999,7 +15455,7 @@
     },
     "similarity_disliked": {
      "confidential_soft": null,
-     "rpm_blast": 34
+     "rpm_blast": 35
     },
     "similarity_basis": {
      "confidential": 2,
@@ -16030,8 +15486,8 @@
     },
     "dims": {
      "stiffness": null,
-     "durability": 65.3,
-     "elasticity": 98.9,
+     "durability": 65.1,
+     "elasticity": 98.8,
      "spin": null
     },
     "dim_inputs": {
@@ -16359,12 +15815,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 67.7,
+     "durability": 67.2,
      "affinity": 73
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 67.7,
+     "durability": 67.2,
      "stiffness": 41.1
     },
     "judgments": {
@@ -16382,7 +15838,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 67.7,
+      "score": 67.2,
       "level": 4,
       "word": "alto",
       "lab_share": 1.0
@@ -16390,7 +15846,7 @@
     },
     "similarity_liked": {
      "confidential": 73,
-     "otoro": 18
+     "otoro": 19
     },
     "similarity_disliked": {
      "confidential_soft": null,
@@ -16425,8 +15881,8 @@
     },
     "dims": {
      "stiffness": 41.1,
-     "durability": 67.7,
-     "elasticity": 61.4,
+     "durability": 67.2,
+     "elasticity": 62.8,
      "spin": null
     },
     "dim_inputs": {
@@ -16466,7 +15922,7 @@
       {
        "signal": "allungamento",
        "value": 3.289,
-       "points": -0.04,
+       "points": -0.03,
        "reading": "molto allungabile"
       }
      ],
@@ -16513,7 +15969,7 @@
     "feel": "Senza dati TWU: il giudizio si basa sul test Ektelon (Stiff Index 2.22) e su Racketpedia, quindi è meno preciso. Profilo quadrata. Spin stimato ≈ 6.06 (da un modello su rigidità e forma, bassa affidabilità, tra 4.62 e 7.49).",
     "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
     "for_your_style": "Rotazione nella media: lascia spazio sia al topspin sia al colpo piatto. Tiene bene la tensione: resta giocabile più a lungo della media.",
-    "vs_favorites": "Somiglianza 73/100 con Confidential e 18/100 con O-Toro. Calcolata su sole 3 misure (mancano TWU): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
+    "vs_favorites": "Somiglianza 73/100 con Confidential e 19/100 con O-Toro. Calcolata su sole 3 misure (mancano TWU): prendila come indicazione. Parti da 22/21 kg (48.5/46.5 lbs)."
    },
    "prov": {
     "stiffness": {
@@ -16781,12 +16237,12 @@
    "derived": {
     "subscores": {
      "spin": 87.7,
-     "durability": 43.9,
+     "durability": 43.2,
      "affinity": 48
     },
     "lab_subscores": {
      "spin": 87.7,
-     "durability": 43.9,
+     "durability": 43.2,
      "stiffness": 13.4
     },
     "judgments": {
@@ -16803,7 +16259,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 43.9,
+      "score": 43.2,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
@@ -16846,8 +16302,8 @@
     },
     "dims": {
      "stiffness": 13.4,
-     "durability": 43.9,
-     "elasticity": 14.8,
+     "durability": 43.2,
+     "elasticity": 15.1,
      "spin": 87.7
     },
     "dim_inputs": {
@@ -16869,7 +16325,7 @@
       {
        "signal": "rigidità a riposo",
        "value": 0.9,
-       "points": -0.06,
+       "points": -0.05,
        "reading": "morbida"
       },
       {
@@ -16918,7 +16374,7 @@
        "dir": "in"
       },
       "elasticity": {
-       "fit": 45.5,
+       "fit": 43.5,
        "dir": "below"
       },
       "spin": {
@@ -17327,12 +16783,12 @@
    "derived": {
     "subscores": {
      "spin": 99.1,
-     "durability": 39.2,
+     "durability": 39.4,
      "affinity": 100
     },
     "lab_subscores": {
      "spin": 99.1,
-     "durability": 39.2,
+     "durability": 39.4,
      "stiffness": 0.9
     },
     "judgments": {
@@ -17349,7 +16805,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 39.2,
+      "score": 39.4,
       "level": 2,
       "word": "basso",
       "lab_share": 1.0
@@ -17392,8 +16848,8 @@
     },
     "dims": {
      "stiffness": 0.9,
-     "durability": 39.2,
-     "elasticity": 30.7,
+     "durability": 39.4,
+     "elasticity": 31.4,
      "spin": 99.1
     },
     "dim_inputs": {
@@ -17415,7 +16871,7 @@
       {
        "signal": "rigidità a riposo",
        "value": 0.95,
-       "points": 0.02,
+       "points": 0.03,
        "reading": "rigida"
       },
       {
@@ -17427,7 +16883,7 @@
       {
        "signal": "elasticità",
        "value": 0.14,
-       "points": 0.08,
+       "points": 0.07,
        "reading": "poco elastica"
       },
       {
@@ -17866,12 +17322,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 54.5,
+     "durability": 54.1,
      "affinity": 96
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 54.5,
+     "durability": 54.1,
      "stiffness": 37.5
     },
     "judgments": {
@@ -17889,7 +17345,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 54.5,
+      "score": 54.1,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
@@ -17932,8 +17388,8 @@
     },
     "dims": {
      "stiffness": 37.5,
-     "durability": 54.5,
-     "elasticity": 39.8,
+     "durability": 54.1,
+     "elasticity": 40.7,
      "spin": null
     },
     "dim_inputs": {
@@ -17961,13 +17417,13 @@
       {
        "signal": "elasticità",
        "value": 0.19,
-       "points": 0.07,
+       "points": 0.06,
        "reading": "poco elastica"
       },
       {
        "signal": "allungamento",
        "value": 2.756,
-       "points": 0.07,
+       "points": 0.08,
        "reading": "poco allungabile"
       }
      ],
@@ -18000,7 +17456,7 @@
        "dir": "in"
       },
       "elasticity": {
-       "fit": 91.0,
+       "fit": 90.0,
        "dir": "above"
       },
       "spin": {
@@ -18267,12 +17723,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 64.3,
+     "durability": 64.2,
      "affinity": 96
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 64.3,
+     "durability": 64.2,
      "stiffness": 37.5
     },
     "judgments": {
@@ -18290,7 +17746,7 @@
       "modelled": true
      },
      "durability": {
-      "score": 64.3,
+      "score": 64.2,
       "level": 4,
       "word": "alto",
       "lab_share": 1.0
@@ -18333,8 +17789,8 @@
     },
     "dims": {
      "stiffness": 37.5,
-     "durability": 64.3,
-     "elasticity": 39.8,
+     "durability": 64.2,
+     "elasticity": 40.7,
      "spin": null
     },
     "dim_inputs": {
@@ -18350,13 +17806,13 @@
     },
     "hybrid_role": {
      "role": "flessibile",
-     "score": 0.05,
+     "score": 0.06,
      "confidence": "alta",
      "basis": [
       {
        "signal": "rigidità a riposo",
        "value": 0.95,
-       "points": 0.02,
+       "points": 0.03,
        "reading": "rigida"
       },
       {
@@ -18374,7 +17830,7 @@
       {
        "signal": "allungamento",
        "value": 2.756,
-       "points": 0.04,
+       "points": 0.05,
        "reading": "poco allungabile"
       }
      ],
@@ -18407,7 +17863,7 @@
        "dir": "above"
       },
       "elasticity": {
-       "fit": 91.0,
+       "fit": 90.0,
        "dir": "above"
       },
       "spin": {
@@ -18670,12 +18126,12 @@
    "derived": {
     "subscores": {
      "spin": null,
-     "durability": 60.0,
+     "durability": 59.7,
      "affinity": 58
     },
     "lab_subscores": {
      "spin": null,
-     "durability": 60.0,
+     "durability": 59.7,
      "stiffness": 37.5
     },
     "judgments": {
@@ -18693,9 +18149,9 @@
       "modelled": true
      },
      "durability": {
-      "score": 60.0,
-      "level": 4,
-      "word": "alto",
+      "score": 59.7,
+      "level": 3,
+      "word": "medio",
       "lab_share": 1.0
      }
     },
@@ -18736,8 +18192,8 @@
     },
     "dims": {
      "stiffness": 37.5,
-     "durability": 60.0,
-     "elasticity": 39.8,
+     "durability": 59.7,
+     "elasticity": 40.7,
      "spin": null
     },
     "dim_inputs": {
@@ -18765,13 +18221,13 @@
       {
        "signal": "elasticità",
        "value": 0.19,
-       "points": 0.07,
+       "points": 0.06,
        "reading": "poco elastica"
       },
       {
        "signal": "allungamento",
        "value": 2.756,
-       "points": 0.07,
+       "points": 0.08,
        "reading": "poco allungabile"
       }
      ],
@@ -18804,7 +18260,7 @@
        "dir": "in"
       },
       "elasticity": {
-       "fit": 91.0,
+       "fit": 90.0,
        "dir": "above"
       },
       "spin": {
@@ -18996,12 +18452,12 @@
    "derived": {
     "subscores": {
      "spin": 72.6,
-     "durability": 59.1,
+     "durability": 58.9,
      "affinity": 45
     },
     "lab_subscores": {
      "spin": 72.6,
-     "durability": 59.1,
+     "durability": 58.9,
      "stiffness": 20.5
     },
     "judgments": {
@@ -19018,7 +18474,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 59.1,
+      "score": 58.9,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
@@ -19061,8 +18517,8 @@
     },
     "dims": {
      "stiffness": 20.5,
-     "durability": 59.1,
-     "elasticity": 14.8,
+     "durability": 58.9,
+     "elasticity": 15.1,
      "spin": 72.6
     },
     "dim_inputs": {
@@ -19078,7 +18534,7 @@
     },
     "hybrid_role": {
      "role": "flessibile",
-     "score": 0.02,
+     "score": 0.03,
      "confidence": "media",
      "basis": [
       {
@@ -19118,7 +18574,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 67,
+     "score": 66,
      "band": "Buono",
      "n_dims": 4,
      "missing": [],
@@ -19135,7 +18591,7 @@
        "dir": "in"
       },
       "elasticity": {
-       "fit": 34.0,
+       "fit": 32.0,
        "dir": "below"
       },
       "spin": {
@@ -19383,12 +18839,12 @@
    "derived": {
     "subscores": {
      "spin": 61.3,
-     "durability": 58.8,
+     "durability": 58.7,
      "affinity": 81
     },
     "lab_subscores": {
      "spin": 61.3,
-     "durability": 58.8,
+     "durability": 58.7,
      "stiffness": 34.8
     },
     "judgments": {
@@ -19405,7 +18861,7 @@
       "lab_share": 1.0
      },
      "durability": {
-      "score": 58.8,
+      "score": 58.7,
       "level": 3,
       "word": "medio",
       "lab_share": 1.0
@@ -19448,8 +18904,8 @@
     },
     "dims": {
      "stiffness": 34.8,
-     "durability": 58.8,
-     "elasticity": 14.8,
+     "durability": 58.7,
+     "elasticity": 15.1,
      "spin": 61.3
     },
     "dim_inputs": {
@@ -19496,7 +18952,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 52,
+     "score": 51,
      "band": "Attenzione",
      "n_dims": 4,
      "missing": [],
@@ -19513,7 +18969,7 @@
        "dir": "in"
       },
       "elasticity": {
-       "fit": 34.0,
+       "fit": 32.0,
        "dir": "below"
       },
       "spin": {
@@ -22584,7 +22040,7 @@
     "excel_measures": null,
     "hybrid_role": {
      "role": "flessibile",
-     "score": 0.06,
+     "score": 0.05,
      "confidence": "media",
      "basis": [
       {
@@ -23336,13 +22792,13 @@
     "excel_measures": null,
     "hybrid_role": {
      "role": "cross",
-     "score": -0.27,
+     "score": -0.26,
      "confidence": "media",
      "basis": [
       {
        "signal": "rigidità a riposo",
        "value": 0.85,
-       "points": -0.27,
+       "points": -0.26,
        "reading": "morbida"
       },
       {
@@ -23694,7 +23150,7 @@
       {
        "signal": "rigidità a riposo",
        "value": 1.05,
-       "points": 0.31,
+       "points": 0.3,
        "reading": "rigida"
       },
       {
@@ -24216,7 +23672,7 @@
     "subscores": {
      "spin": 67.0,
      "durability": 49.3,
-     "affinity": 34
+     "affinity": 35
     },
     "lab_subscores": {
      "spin": 67.0,
@@ -24244,7 +23700,7 @@
      }
     },
     "similarity_liked": {
-     "confidential": 34,
+     "confidential": 35,
      "otoro": 29
     },
     "similarity_disliked": {
@@ -24258,7 +23714,7 @@
     "disliked_warning": true,
     "disliked_reason": "somiglianza",
     "sources_disagree": false,
-    "profile_score": 38,
+    "profile_score": 39,
     "twu_flag": null,
     "tension_start": {
      "kg": [
@@ -24311,7 +23767,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 76,
+     "score": 73,
      "band": "Buono",
      "n_dims": 3,
      "missing": [
@@ -24326,7 +23782,7 @@
        "dir": "above"
       },
       "durability": {
-       "fit": 93.0,
+       "fit": 86.5,
        "dir": "below"
       },
       "elasticity": {
@@ -24344,7 +23800,7 @@
     "feel": "Poly morbida (198 lb/in), spin alto (6.9), profilo tonda; cala nella media.",
     "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
     "for_your_style": "Per il gioco in rotazione è un punto di forza: le verticali tornano in sede e aiutano il topspin anche su swing medi. Cala come la media delle poliestere.",
-    "vs_favorites": "Somiglianza 34/100 con Confidential e 29/100 con O-Toro. Attenzione: assomiglia molto a Confidential Soft (78/100), che non ti è piaciuta. Parti da 22.5/21.5 kg (49.5/47.5 lbs)."
+    "vs_favorites": "Somiglianza 35/100 con Confidential e 29/100 con O-Toro. Attenzione: assomiglia molto a Confidential Soft (78/100), che non ti è piaciuta. Parti da 22.5/21.5 kg (49.5/47.5 lbs)."
    },
    "prov": {
     "stiffness": {
@@ -24692,13 +24148,13 @@
     "excel_measures": null,
     "hybrid_role": {
      "role": "flessibile",
-     "score": 0.18,
+     "score": 0.19,
      "confidence": "media",
      "basis": [
       {
        "signal": "rigidità a riposo",
        "value": 0.9,
-       "points": -0.09,
+       "points": -0.08,
        "reading": "morbida"
       },
       {
@@ -25153,7 +24609,7 @@
     "subscores": {
      "spin": 65.1,
      "durability": 81.6,
-     "affinity": 65
+     "affinity": 66
     },
     "lab_subscores": {
      "spin": 65.1,
@@ -25181,7 +24637,7 @@
      }
     },
     "similarity_liked": {
-     "confidential": 65,
+     "confidential": 66,
      "otoro": 22
     },
     "similarity_disliked": {
@@ -25195,7 +24651,7 @@
     "disliked_warning": false,
     "disliked_reason": null,
     "sources_disagree": false,
-    "profile_score": 69,
+    "profile_score": 70,
     "twu_flag": null,
     "tension_start": {
      "kg": [
@@ -25233,7 +24689,7 @@
       {
        "signal": "rigidità a riposo",
        "value": 0.85,
-       "points": -0.27,
+       "points": -0.26,
        "reading": "morbida"
       },
       {
@@ -26603,7 +26059,7 @@
     "excel_measures": null,
     "hybrid_role": {
      "role": "flessibile",
-     "score": 0.06,
+     "score": 0.05,
      "confidence": "media",
      "basis": [
       {
@@ -26626,7 +26082,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 28,
+     "score": 29,
      "band": "Poco adatta",
      "n_dims": 3,
      "missing": [
@@ -26641,7 +26097,7 @@
        "dir": "below"
       },
       "durability": {
-       "fit": 14.0,
+       "fit": 17.0,
        "dir": "below"
       },
       "elasticity": {
@@ -27536,7 +26992,7 @@
      "note": "servono almeno due tra Racketpedia esatta, forma e test Excel"
     },
     "pairing": {
-     "score": 20,
+     "score": 21,
      "band": "Poco adatta",
      "n_dims": 3,
      "missing": [
@@ -27551,7 +27007,7 @@
        "dir": "above"
       },
       "durability": {
-       "fit": 34.0,
+       "fit": 37.5,
        "dir": "below"
       },
       "elasticity": {
@@ -27824,13 +27280,13 @@
     "excel_measures": null,
     "hybrid_role": {
      "role": "flessibile",
-     "score": -0.15,
+     "score": -0.16,
      "confidence": "media",
      "basis": [
       {
        "signal": "rigidità a riposo",
        "value": 1.03,
-       "points": 0.24,
+       "points": 0.23,
        "reading": "rigida"
       },
       {
@@ -28214,13 +27670,13 @@
     "excel_measures": null,
     "hybrid_role": {
      "role": "cross",
-     "score": -0.48,
+     "score": -0.47,
      "confidence": "media",
      "basis": [
       {
        "signal": "rigidità a riposo",
        "value": 0.9,
-       "points": -0.09,
+       "points": -0.08,
        "reading": "morbida"
       },
       {
@@ -28445,7 +27901,7 @@
     },
     "similarity_disliked": {
      "confidential_soft": 20,
-     "rpm_blast": 27
+     "rpm_blast": 28
     },
     "similarity_basis": {
      "confidential": 4,
@@ -29291,7 +28747,7 @@
      "otoro": 15
     },
     "similarity_disliked": {
-     "confidential_soft": 51,
+     "confidential_soft": 52,
      "rpm_blast": 19
     },
     "similarity_basis": {
@@ -30561,7 +30017,7 @@
     "excel_measures": null,
     "hybrid_role": {
      "role": "cross",
-     "score": -0.88,
+     "score": -0.87,
      "confidence": "media",
      "basis": [
       {
@@ -30597,7 +30053,7 @@
        "dir": "above"
       },
       "durability": {
-       "fit": 76.0,
+       "fit": 75.0,
        "dir": "below"
       },
       "elasticity": {
@@ -31006,7 +30462,7 @@
     "subscores": {
      "spin": 18.9,
      "durability": 19.1,
-     "affinity": 20
+     "affinity": 21
     },
     "lab_subscores": {
      "spin": 18.9,
@@ -31034,12 +30490,12 @@
      }
     },
     "similarity_liked": {
-     "confidential": 20,
+     "confidential": 21,
      "otoro": 6
     },
     "similarity_disliked": {
      "confidential_soft": 37,
-     "rpm_blast": 21
+     "rpm_blast": 22
     },
     "similarity_basis": {
      "confidential": 4,
@@ -31048,7 +30504,7 @@
     "disliked_warning": false,
     "disliked_reason": null,
     "sources_disagree": false,
-    "profile_score": 19,
+    "profile_score": 20,
     "twu_flag": null,
     "tension_start": {
      "kg": [
@@ -31134,7 +30590,7 @@
     "feel": "Poly di rigidità media (214 lb/in), poco spin (4.8), profilo tonda; cala in fretta (44.3% di perdita su TWU).",
     "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
     "for_your_style": "Sulle rotazioni rende meno della media: va bene se cerchi stabilità nei colpi piatti, meno se vivi di topspin. Perde tensione più della media: rincordala prima delle altre, appena senti il piatto spegnersi.",
-    "vs_favorites": "Somiglianza 20/100 con Confidential e 6/100 con O-Toro. Parti da 22/21 kg (48.5/46.5 lbs)."
+    "vs_favorites": "Somiglianza 21/100 con Confidential e 6/100 con O-Toro. Parti da 22/21 kg (48.5/46.5 lbs)."
    },
    "prov": {
     "stiffness": {
@@ -31374,7 +30830,7 @@
        "dir": "above"
       },
       "durability": {
-       "fit": 98.0,
+       "fit": 97.0,
        "dir": "below"
       },
       "elasticity": {
@@ -31774,13 +31230,13 @@
     "excel_measures": null,
     "hybrid_role": {
      "role": "main",
-     "score": 0.61,
+     "score": 0.6,
      "confidence": "media",
      "basis": [
       {
        "signal": "rigidità a riposo",
        "value": 1.25,
-       "points": 0.61,
+       "points": 0.6,
        "reading": "rigida"
       },
       {
@@ -32417,7 +31873,7 @@
       {
        "signal": "rigidità a riposo",
        "value": 1.05,
-       "points": 0.31,
+       "points": 0.3,
        "reading": "rigida"
       },
       {
@@ -32434,7 +31890,7 @@
      "note": ""
     },
     "pairing": {
-     "score": 34,
+     "score": 35,
      "band": "Poco adatta",
      "n_dims": 3,
      "missing": [
@@ -32449,7 +31905,7 @@
        "dir": "above"
       },
       "durability": {
-       "fit": 43.5,
+       "fit": 46.5,
        "dir": "below"
       },
       "elasticity": {
@@ -32950,7 +32406,7 @@
        "dir": "above"
       },
       "durability": {
-       "fit": 98.0,
+       "fit": 97.0,
        "dir": "below"
       },
       "elasticity": {
@@ -33107,7 +32563,7 @@
     "subscores": {
      "spin": 2.8,
      "durability": 29.4,
-     "affinity": 21
+     "affinity": 22
     },
     "lab_subscores": {
      "spin": 2.8,
@@ -33135,12 +32591,12 @@
      }
     },
     "similarity_liked": {
-     "confidential": 21,
+     "confidential": 22,
      "otoro": 7
     },
     "similarity_disliked": {
      "confidential_soft": 43,
-     "rpm_blast": 25
+     "rpm_blast": 26
     },
     "similarity_basis": {
      "confidential": 4,
@@ -33235,7 +32691,7 @@
     "feel": "Poly morbida (202 lb/in), poco spin (4.2), profilo tonda; cala in fretta (42.6% di perdita su TWU).",
     "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
     "for_your_style": "Sulle rotazioni rende meno della media: va bene se cerchi stabilità nei colpi piatti, meno se vivi di topspin. Perde tensione più della media: rincordala prima delle altre, appena senti il piatto spegnersi.",
-    "vs_favorites": "Somiglianza 21/100 con Confidential e 7/100 con O-Toro. Parti da 22/21 kg (48.5/46.5 lbs)."
+    "vs_favorites": "Somiglianza 22/100 con Confidential e 7/100 con O-Toro. Parti da 22/21 kg (48.5/46.5 lbs)."
    },
    "prov": {
     "stiffness": {
@@ -34455,13 +33911,13 @@
     "excel_measures": null,
     "hybrid_role": {
      "role": "flessibile",
-     "score": 0.0,
+     "score": 0.01,
      "confidence": "media",
      "basis": [
       {
        "signal": "rigidità a riposo",
        "value": 0.85,
-       "points": -0.27,
+       "points": -0.26,
        "reading": "morbida"
       },
       {
@@ -34797,7 +34253,7 @@
     "excel_measures": null,
     "hybrid_role": {
      "role": "cross",
-     "score": -0.32,
+     "score": -0.31,
      "confidence": "media",
      "basis": [
       {
@@ -35602,288 +35058,6 @@
       "n": 1
      }
     ],
-    "scope": "model"
-   }
-  },
-  {
-   "id": "toroline-o-toro-tour-1-20",
-   "brand": "Toroline",
-   "model": "O-Toro Tour",
-   "gauge_label": "1.20",
-   "gauge_mm": 1.2,
-   "shape": "HEX",
-   "shape_source": "https://toroline.com/products/o-toro-tour",
-   "material": "copoly",
-   "is_target": true,
-   "excel": null,
-   "twu": null,
-   "rpedia": null,
-   "catalog_only": true,
-   "preference": null,
-   "coverage": 0,
-   "extra_source": "https://toroline.com/products/o-toro-tour",
-   "production": {
-    "status": "current",
-    "successor": null,
-    "year": 2025,
-    "year_confidence": "exact",
-    "reason": null,
-    "urls": [
-     "https://www.toroline.com/collections/single-sets",
-     "https://www.toroline.com/",
-     "https://www.tennis-warehouse.com/Toroline_Tennis_Strings/catpage-TOROLSTR.html",
-     "https://www.tenniswarehouse-europe.com/catpage-TOROLINE-EN.html"
-    ]
-   },
-   "stiffness": {
-    "value_lbin": 210.5,
-    "low": 195.4,
-    "high": 225.6,
-    "kind": "parente"
-   },
-   "spin": {
-    "value": 7.7,
-    "low": 7.2,
-    "high": 8.2,
-    "kind": "parente",
-    "basis_n": 1
-   },
-   "reviews": {
-    "agg": null,
-    "sources": [],
-    "conflicts": []
-   },
-   "model_id": "toroline-o-toro-tour",
-   "derived": {
-    "subscores": {
-     "spin": 85.8,
-     "durability": null,
-     "affinity": null
-    },
-    "lab_subscores": {
-     "spin": 85.8,
-     "durability": null,
-     "stiffness": 53.6
-    },
-    "judgments": {
-     "stiffness": {
-      "score": 53.6,
-      "level": 3,
-      "word": "media",
-      "lab_share": 1.0
-     },
-     "spin": {
-      "score": 85.8,
-      "level": 5,
-      "word": "molto alto",
-      "lab_share": 1.0
-     },
-     "durability": {
-      "score": null,
-      "level": null,
-      "word": null,
-      "lab_share": null
-     }
-    },
-    "similarity_liked": {
-     "confidential": null,
-     "otoro": null
-    },
-    "similarity_disliked": {
-     "confidential_soft": null,
-     "rpm_blast": null
-    },
-    "similarity_basis": {
-     "confidential": 0,
-     "otoro": 0
-    },
-    "disliked_warning": false,
-    "disliked_reason": null,
-    "sources_disagree": false,
-    "profile_score": null,
-    "twu_flag": null,
-    "tension_start": {
-     "kg": [
-      22.0,
-      21.0
-     ],
-     "lbs": [
-      48.5,
-      46.5
-     ],
-     "from": "solinco-confidential-16l",
-     "indicative": true,
-     "note": "da Confidential 1,25 corretta di +0,0 kg per la differenza di rigidità (TWU di un calibro gemello; pendenza -0,32 kg ogni 15 lb/in, dalle tue due preferite)",
-     "slope_kg_per_15": -0.32,
-     "slope_kg_per_lbin": -0.021551724137931032,
-     "range_kg": 1.0,
-     "estimable_from_twu": true,
-     "source": "twu"
-    },
-    "dims": {
-     "stiffness": 53.6,
-     "durability": null,
-     "elasticity": null,
-     "spin": 85.8
-    },
-    "dim_inputs": {
-     "durability": 0
-    },
-    "excel_measures": null,
-    "hybrid_role": {
-     "role": "non valutabile",
-     "score": null,
-     "confidence": null,
-     "basis": [],
-     "conflicts": [],
-     "descr": {},
-     "note": "servono almeno due tra Racketpedia esatta, forma e test Excel"
-    },
-    "pairing": {
-     "score": null,
-     "band": "Non valutabile",
-     "n_dims": 2,
-     "missing": [
-      "durability",
-      "elasticity"
-     ],
-     "no_spin": false,
-     "best_ref": null,
-     "penalized": false,
-     "fits": {
-      "stiffness": {
-       "fit": null,
-       "dir": null
-      },
-      "durability": {
-       "fit": null,
-       "dir": null
-      },
-      "elasticity": {
-       "fit": null,
-       "dir": null
-      },
-      "spin": {
-       "fit": null,
-       "dir": null
-      }
-     }
-    }
-   },
-   "notes": {
-    "feel": "Nessun test di laboratorio su questa corda, quindi non la giudichiamo. Le recensioni nella scheda (0 fonti) sono solo un riferimento. Profilo esagonale. Spin stimato ≈ 7.7 (da un calibro o colore gemello, tra 7.2 e 8.2).",
-    "on_blade_100_v9": "Nessun test misura il comportamento di questa corda sulla Blade 100 v9 (angolo di uscita, profondità, direzione): i valori sopra sono misure di laboratorio e indici. Parti dalla tensione suggerita, che è una regola empirica, e prova; se vuoi un confronto vero registra i voti nel diario.",
-    "for_your_style": "Per il gioco in rotazione è un punto di forza: le verticali tornano in sede e aiutano il topspin anche su swing medi.",
-    "vs_favorites": "Dati insufficienti per misurare la somiglianza con le tue preferite. Parti da 22/21 kg (48.5/46.5 lbs)."
-   },
-   "prov": {
-    "stiffness": {
-     "source": "TWU",
-     "fetched": "2026-10-28",
-     "conditions": null,
-     "kind": "da calibro gemello, corretto per il diametro",
-     "margin": 15.1,
-     "url": "https://twu.tennis-warehouse.com/learning_center/reporter2.php"
-    },
-    "spin": {
-     "source": "TWU",
-     "fetched": "2026-10-28",
-     "conditions": null,
-     "kind": "da calibro o colore gemello",
-     "margin": 0.5,
-     "url": "https://twu.tennis-warehouse.com/learning_center/reporter2.php"
-    }
-   },
-   "lab": {
-    "twu": null,
-    "rp": null,
-    "excel": null,
-    "est": {
-     "twu.stiffness": {
-      "kind": "ricavata",
-      "from": "twu",
-      "v": 210.5,
-      "margin": 15.1,
-      "how": "dallo stesso modello misurato da TWU in calibro  mm, corretto per il diametro"
-     },
-     "twu.spin": {
-      "kind": "ricavata",
-      "from": "twu",
-      "v": 7.7,
-      "margin": 0.5,
-      "how": "dallo stesso modello misurato da TWU in un altro calibro o colore"
-     },
-     "twu.loss": {
-      "kind": "ricavata",
-      "from": "twu",
-      "v": 25.0,
-      "margin": 6.0,
-      "how": "dallo stesso modello misurato da TWU in altri calibri (1 righe)"
-     }
-    }
-   },
-   "indep_reviews": [],
-   "community": {
-    "control": {
-     "n": 2,
-     "mean": 3.0,
-     "word": "alto",
-     "split": false,
-     "evidence": [
-      {
-       "url": "https://www.tennis-warehouse.com/learning_center/reviews/strings/toroline_otoro_tour.html",
-       "site": "tennis-warehouse.com (learning center review)",
-       "quote": "The control is great and it has some nice grip on the ball from its sharp hexagonal profile.",
-       "level": "alto"
-      },
-      {
-       "url": "https://tt.tennis-warehouse.com/index.php?threads/toroline.657779/page-58",
-       "site": "tt.tennis-warehouse.com (TalkTennis)",
-       "quote": "This combo (23/22kg) gives really nice control and feel, easy depth, and very good snapback.",
-       "level": "alto"
-      }
-     ]
-    },
-    "comfort": {
-     "n": 1,
-     "mean": 1.0,
-     "word": "basso",
-     "split": false,
-     "evidence": [
-      {
-       "url": "https://tt.tennis-warehouse.com/index.php?threads/toroline.657779/page-59",
-       "site": "tt.tennis-warehouse.com (TalkTennis)",
-       "quote": "after about 4 hours of wear, the bed settles in a way that becomes jarring and I have a lot of trouble with consistent spin on my serves.",
-       "level": "basso"
-      }
-     ]
-    },
-    "durability": {
-     "n": 3,
-     "mean": 1.33,
-     "word": "basso",
-     "split": false,
-     "evidence": [
-      {
-       "url": "https://www.tennis-warehouse.com/learning_center/reviews/strings/toroline_otoro_tour.html",
-       "site": "tennis-warehouse.com (learning center review)",
-       "quote": "The control is great and it has some nice grip on the ball from its sharp hexagonal profile.",
-       "level": "medio"
-      },
-      {
-       "url": "https://tt.tennis-warehouse.com/index.php?threads/toroline-in-the-house.804933/",
-       "site": "tt.tennis-warehouse.com (TalkTennis)",
-       "quote": "Otoro tour is cooked in 45 minutes.",
-       "level": "basso"
-      },
-      {
-       "url": "https://tt.tennis-warehouse.com/index.php?threads/toroline.657779/page-59",
-       "site": "tt.tennis-warehouse.com (TalkTennis)",
-       "quote": "initial playability is good but it notches quite fast",
-       "level": "basso"
-      }
-     ]
-    },
     "scope": "model"
    }
   },
@@ -36969,7 +36143,7 @@
       {
        "signal": "rigidità a riposo",
        "value": 0.2,
-       "points": -0.61,
+       "points": -0.6,
        "reading": "morbida"
       },
       {
@@ -37207,13 +36381,13 @@
     "excel_measures": null,
     "hybrid_role": {
      "role": "cross",
-     "score": -0.48,
+     "score": -0.47,
      "confidence": "media",
      "basis": [
       {
        "signal": "rigidità a riposo",
        "value": 0.9,
-       "points": -0.09,
+       "points": -0.08,
        "reading": "morbida"
       },
       {
@@ -39283,7 +38457,7 @@
       {
        "signal": "rigidità a riposo",
        "value": 1.05,
-       "points": 0.31,
+       "points": 0.3,
        "reading": "rigida"
       },
       {
@@ -39624,7 +38798,7 @@
       {
        "signal": "rigidità a riposo",
        "value": 1.0,
-       "points": 0.15,
+       "points": 0.16,
        "reading": "rigida"
       },
       {
@@ -40071,13 +39245,13 @@
     "excel_measures": null,
     "hybrid_role": {
      "role": "cross",
-     "score": -0.35,
+     "score": -0.34,
      "confidence": "media",
      "basis": [
       {
        "signal": "rigidità a riposo",
        "value": 0.95,
-       "points": 0.03,
+       "points": 0.04,
        "reading": "rigida"
       },
       {
@@ -41311,13 +40485,13 @@
     "excel_measures": null,
     "hybrid_role": {
      "role": "main",
-     "score": 0.29,
+     "score": 0.3,
      "confidence": "media",
      "basis": [
       {
        "signal": "rigidità a riposo",
        "value": 0.9,
-       "points": -0.09,
+       "points": -0.08,
        "reading": "morbida"
       },
       {
@@ -41725,7 +40899,7 @@
       {
        "signal": "rigidità a riposo",
        "value": 0.85,
-       "points": -0.27,
+       "points": -0.26,
        "reading": "morbida"
       },
       {
@@ -42180,7 +41354,7 @@
       {
        "signal": "rigidità a riposo",
        "value": 1.05,
-       "points": 0.31,
+       "points": 0.3,
        "reading": "rigida"
       },
       {
@@ -42943,7 +42117,7 @@
       {
        "signal": "rigidità a riposo",
        "value": 0.85,
-       "points": -0.27,
+       "points": -0.26,
        "reading": "morbida"
       },
       {
@@ -43303,7 +42477,7 @@
       {
        "signal": "rigidità a riposo",
        "value": 0.85,
-       "points": -0.27,
+       "points": -0.26,
        "reading": "morbida"
       },
       {

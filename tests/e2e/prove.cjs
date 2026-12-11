@@ -50,6 +50,19 @@ test('Prove sincronizzata con Oggi: la full bed montata da «Cambia corda» è r
   await ctx.close();
 });
 
+test('Corde tolte come doppioni: la mezza salvata come «Tour 1,20» diventa Tour 1,23 e la scorta del piano torna', async () => {
+  const st = JSON.parse(MOUNTED_TOUR['banco-corde:state']);
+  st.stock = [{ id: 'toroline-o-toro-tour-17', size: 'mezza', n: 1 }, { id: 'toroline-o-toro-tour-1-20', size: 'mezza', n: 1 }, { id: 'toroline-caviar-17', size: 'mezza', n: 1 }, { id: 'toroline-caviar-17l', size: 'mezza', n: 3 }];
+  const { page, ctx, errors } = await openPage({ hash: '#prove', storage: { 'banco-corde:state': JSON.stringify(st) } });
+  await page.waitForSelector('#prove:not([hidden])');
+  // la scorta non si legge in Prove: se la mezza fosse andata persa, la Tour (2 mezze per Dreddy e onTour) e la Caviar 17L (4) risulterebbero mancanti
+  const miss = (await page.locator('#prove .callout.warn').allInnerTexts()).join(' ');
+  assert.doesNotMatch(miss, /O-Toro Tour 1,23, \d|Caviar 17L? 1,23, \d/);
+  assert.doesNotMatch(await page.locator('#prove').innerText(), /Tour 1,20|O-Toro Tour 1,2\b/);
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
 test('Prove: montata non in piano, ma con la corda di ibridi del piano → una domanda, «fuori piano» la spegne', async () => {
   const st = JSON.parse(MOUNTED_TOUR['banco-corde:state']);
   st.equipped = { id: 'toroline-o-toro-octa-16l', kg: [23, 22], since: '2026-12-03T10:00:00.000Z', hours0: 0 }; st.sessions = [];

@@ -114,12 +114,36 @@ export const kgToLbs = (kg) => Math.round(kg * 2.2046 * 2) / 2;
 // Le vite salvate prima dell'introduzione di `lid` ne ricevono uno stabile dalla data di inizio.
 const legacyLid = (from) => (Number.isFinite(Date.parse(from)) ? String(Date.parse(from)) : `x${String(from).replace(/[^A-Za-z0-9]/g, '').slice(0, 40)}`);
 
+// Corde tolte dal banco come doppioni (defaults.id_alias, da catalog_extra.json): gli id già salvati passano al record che resta,
+// senza perdere scorta, preferite, vite e schede. Mezze o matassine dello stesso tipo si sommano.
+export function remapIds(obj, alias) {
+  if (!alias || !Object.keys(alias).length) return obj;
+  const m = (id) => (isStr(id) && Object.prototype.hasOwnProperty.call(alias, id) ? alias[id] : id);
+  const out = { ...obj };
+  if (obj.equipped && typeof obj.equipped === 'object') out.equipped = { ...obj.equipped, id: m(obj.equipped.id) };
+  if (Array.isArray(obj.liked)) out.liked = obj.liked.map(m);
+  if (Array.isArray(obj.disliked)) out.disliked = obj.disliked.map(m);
+  if (Array.isArray(obj.lives)) out.lives = obj.lives.map((l) => (l && typeof l === 'object' ? { ...l, id: m(l.id) } : l));
+  if (Array.isArray(obj.fieldTests)) out.fieldTests = obj.fieldTests.map((t) => (t && typeof t === 'object' ? { ...t, mains: m(t.mains), cross: m(t.cross) } : t));
+  if (Array.isArray(obj.stock)) {
+    const st = [];
+    for (const x of obj.stock) {
+      if (!x || typeof x !== 'object') { st.push(x); continue; }
+      const id = m(x.id), i = st.findIndex((y) => y && y.id === id && y.size === x.size);
+      if (i >= 0 && isNum(st[i].n) && isNum(x.n)) st[i] = { ...st[i], n: Math.min(99, st[i].n + x.n) }; else st.push({ ...x, id });
+    }
+    out.stock = st;
+  }
+  return out;
+}
+
 export function sanitizeState(raw, defaults, knownIds) {
   const warnings = [], known = new Set(knownIds), base = defaultState(defaults);
   if (raw === null || raw === undefined) return { state: base, warnings };
   let obj = raw;
   if (isStr(raw)) { try { obj = JSON.parse(raw); } catch { obj = null; } }
   if (!obj || typeof obj !== 'object' || Array.isArray(obj)) return { state: base, warnings: ['Lo stato salvato non è leggibile: riparto dalle impostazioni iniziali.'] };
+  obj = remapIds(obj, defaults && defaults.id_alias);
   const e = obj.equipped;
   let equipped = base.equipped;
   if (e !== undefined) {
